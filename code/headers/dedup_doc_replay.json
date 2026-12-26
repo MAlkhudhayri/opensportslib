@@ -1,0 +1,184 @@
+{
+ "requests": [
+  {
+   "replaceAllText": {
+    "containsText": {
+     "text": "We tested the consequence directly. Among detections produced by our models more than 1 s away from every candidate of the most permissive rule variant (38 for B1, 34 for B2 at their operating thresholds), none is scored as correct, as must be the case if no event outside the rule's candidate set was ever annotated.\n",
+     "matchCase": true
+    },
+    "replaceText": ""
+   }
+  },
+  {
+   "replaceAllText": {
+    "containsText": {
+     "text": "Section 3.5 introduces a third label source that lifts the bound, and Section 7.6 uses it to show that the rule's candidate set does in fact cover 97.5% of independently annotated headers, so the construction was not hiding a large population of missed events.",
+     "matchCase": true
+    },
+    "replaceText": "Section 3.5 introduces a third label source that lifts the bound and Section 7.6 measures what it was hiding."
+   }
+  },
+  {
+   "replaceAllText": {
+    "containsText": {
+     "text": "Section 7.6 removes the limitation rather than working around it, by scoring against the PFF event feed, and in doing so shows the rule's candidate set genuinely does cover 97.5% of independently annotated headers. What remains is that PFF is a commercial feed rather than ground truth marked for this task: it stamps the possession event, not the contact instant, its own error rate is unaudited, and it is the parent of this tracking dataset rather than a second opinion from an unrelated source.",
+     "matchCase": true
+    },
+    "replaceText": "Section 7.6 removes the limitation rather than working around it, by scoring against the PFF event feed. What it replaces the limitation with is stated in Section 3.5."
+   }
+  },
+  {
+   "replaceAllText": {
+    "containsText": {
+     "text": " The remaining exposure is that the PFF ladder is single-seed, so its differences under about two points are not interpretable.",
+     "matchCase": true
+    },
+    "replaceText": " The PFF ladder's own seed exposure is noted in Section 7.6."
+   }
+  },
+  {
+   "replaceAllText": {
+    "containsText": {
+     "text": " Section 7.6 repeats this comparison against labels independent of the rule and the margin widens from +1.9 to +4.3.",
+     "matchCase": true
+    },
+    "replaceText": " Section 7.6 repeats this comparison against labels independent of the rule and the margin widens."
+   }
+  },
+  {
+   "replaceAllText": {
+    "containsText": {
+     "text": " Section 7.6 supersedes this subsection: on 10 matches and 867 independently annotated headers the same comparison gives +18.5 with a 95% interval from +15.6 to +21.7, and the best model is +22.3 while winning every match.",
+     "matchCase": true
+    },
+    "replaceText": " Section 7.6 supersedes this subsection, on a test set eight times larger and labels independent of the rule."
+   }
+  },
+  {
+   "replaceAllText": {
+    "containsText": {
+     "text": "Section 7.6 shows that reading was wrong, and wrong for an instructive reason: against labels independent of the rule, temporal convolution is worth 11.5 points at full data. The rule is a per-frame geometric test, so a model trained to imitate it has no use for temporal context, and the null result measured the labels rather than the architecture.",
+     "matchCase": true
+    },
+    "replaceText": "Section 7.6 shows that reading was wrong, and why: the null result measured the labels rather than the architecture."
+   }
+  },
+  {
+   "replaceAllText": {
+    "containsText": {
+     "text": "Every row is a single seed, so differences under about two points are not interpretable: the +4.3 edge gap and the +22.3 best-model gap are, the 1.3 points between B4 and B6 are not.",
+     "matchCase": true
+    },
+    "replaceText": "Every row is a single seed, so differences under about two points are not interpretable; the +4.3 edge gap and the +22.3 best-model gap are."
+   }
+  },
+  {
+   "replaceAllText": {
+    "containsText": {
+     "text": "The protocol trains on 44 matches and 3,986 headers, validates on 9 matches and 870, and tests on 10 matches and 867, so the test set is eight times the size of the one used above.",
+     "matchCase": true
+    },
+    "replaceText": "The protocol trains on 44 matches and 3,986 headers, validates on 9 matches and 870, and tests on 10 matches and 867, so the test set is eight times the size of the one used above. The labels are PFF alone: we do not merge them with the rule's 11,435 pseudo-labels, because a union would reintroduce the dependence this protocol exists to remove, turning the rule's false positives into training targets. The human annotations are not merged either, and enter only once, in Section 3.5, to calibrate the timing offset. One match is consequently unused here: the final, game 128083, falls in the feed's own train split, and we hold it out so that the results of Sections 7.1 to 7.5 keep an untouched point of comparison, which is why there are 44 training matches rather than 45."
+   }
+  },
+  {
+   "replaceAllText": {
+    "containsText": {
+     "text": "Two caveats. Every row is a single seed, so differences under about two points are not interpretable; the +4.3 edge gap and the +22.3 best-model gap are. And only skeleton_recall could be rescored, because the other six variants need the joints tables the feature extraction deletes.",
+     "matchCase": true
+    },
+    "replaceText": "The spatial operator barely matters; the temporal design does. B4, B5 and B6 use three very different spatial operators, masked attention over nodes, channel-wise topology refinement, and pooling through learned hyperedges, and they land within 1.3 points of each other (83.4, 82.1, 82.1), which is inside seed noise. All three share a per-node temporal convolution. B3, whose spatial operator is the simplest of the four but which pools nodes before its recurrent head, sits 2.5 points below the group even with edges removed. And the step that bought the most, 11.5 points, was simply giving a flat model temporal context at all (B1 to B2). The ordering of this ladder is therefore explained by how much temporal structure survives to the readout, not by which graph operator is used. Section 9 revisits the taxonomy claim in that light.\n\nB5 deserves a separate note on cost. It reaches the group's score with 63k parameters, 3.7 times fewer than B4, the best precision of any configuration (87.7%) and the smallest spread across matches (\u00b13.9), and it had the highest validation AP of all seven runs (0.9245). It is also by far the slowest to train, 501 minutes against B4's 193, because its channel-wise topology materialises a tensor of shape [B\u00b7L, N, N, C].\n\nTwo caveats. Every row is a single seed, so differences under about two points are not interpretable; the +4.3 edge gap and the +22.3 best-model gap are, the 1.3 points separating B4, B5 and B6 are not. And only skeleton_recall could be rescored, because the other six variants need the joints tables the feature extraction deletes."
+   }
+  },
+  {
+   "replaceAllText": {
+    "containsText": {
+     "text": "Holding the temporal design fixed, selection beats aggregation by only 1.3 points (B4 83.4 against B6 82.1), which is inside seed noise. The experiment the claim actually requires gives B3 a per-node temporal head, or B6 a pooled recurrent one, so that the spatial operator varies alone.",
+     "matchCase": true
+    },
+    "replaceText": "Holding the temporal design fixed, the three spatial operators we tried are indistinguishable: masked attention 83.4, channel-wise topology refinement 82.1, hyperedge pooling 82.1, a spread of 1.3 points inside seed noise (Section 7.6). On this evidence the claim as stated is not supported. What the data does support is a weaker and more useful statement: for this event class the spatial operator is close to irrelevant, and what decides the ladder is whether nodes stay individuated while time is processed. The experiment that would still separate selection from aggregation gives B3 a per-node temporal head, or B6 a pooled recurrent one, so that the spatial operator varies alone."
+   }
+  },
+  {
+   "replaceAllText": {
+    "containsText": {
+     "text": "Splits are by match; the test match never enters training in the main protocol. Three seeds (0, 1, 2) per configuration; we report mean \u00b1 standard deviation.",
+     "matchCase": true
+    },
+    "replaceText": "Splits are by match and the test match never enters training. Each protocol draws its labels from exactly one source: we never take the union of two, because mixing the PFF feed with the rule's output would reintroduce the rule's false positives as training targets, which is the dependence the third protocol exists to remove. What the PFF protocol does merge is the feed's labels onto our tracking features, through the per-period clock alignment of Section 3.5. The first two protocols use three seeds (0, 1, 2) per configuration and we report mean \u00b1 standard deviation; the PFF results in Section 7.6 are single-seed, so differences there under about two points should not be read as real."
+   }
+  },
+  {
+   "replaceAllText": {
+    "containsText": {
+     "text": "The labels are PFF alone: we do not merge them with the rule's 11,435 pseudo-labels, because a union would reintroduce the dependence this protocol exists to remove, turning the rule's false positives into training targets. The human annotations are not merged either, and enter only once, in Section 3.5, to calibrate the timing offset. One match is consequently unused here:",
+     "matchCase": true
+    },
+    "replaceText": "The labels are PFF alone, never a union with the rule's output (Section 5); the human annotations enter only as the timing calibration of Section 3.5. One match is consequently unused here:"
+   }
+  },
+  {
+   "replaceAllText": {
+    "containsText": {
+     "text": "Holding the temporal design fixed, the three spatial operators we tried are indistinguishable: masked attention 83.4, channel-wise topology refinement 82.1, hyperedge pooling 82.1, a spread of 1.3 points inside seed noise (Section 7.6). On this evidence the claim as stated is not supported.",
+     "matchCase": true
+    },
+    "replaceText": "Holding the temporal design fixed, the three spatial operators we tried are indistinguishable (Section 7.6). On this evidence the claim as stated is not supported."
+   }
+  },
+  {
+   "replaceAllText": {
+    "containsText": {
+     "text": "; the PFF results in Section 7.6 are single-seed, so differences there under about two points should not be read as real.",
+     "matchCase": true
+    },
+    "replaceText": "; the PFF protocol is single-seed."
+   }
+  },
+  {
+   "replaceAllText": {
+    "containsText": {
+     "text": "Every row is a single seed, so differences under about two points are not interpretable; the +4.3 edge gap and the +22.3 best-model gap are, the 1.3 points separating B4, B5 and B6 are not.",
+     "matchCase": true
+    },
+    "replaceText": "Every row is a single seed, so differences under about two points are not interpretable; the +4.3 edge gap and the +22.3 best-model gap are."
+   }
+  },
+  {
+   "replaceAllText": {
+    "containsText": {
+     "text": "Two claims made under the old labels do not survive: the flat per-frame model does not beat the rule, and temporal convolution is an information gain rather than a sample-efficiency prior.",
+     "matchCase": true
+    },
+    "replaceText": "Two claims made under the old labels do not survive: the flat per-frame model does not beat the rule, and temporal convolution is an information gain rather than a sample-efficiency prior. Pushing the single-entity thesis to its end, we find that every model improves when 21 of the 22 players are removed from the input, and that the skeleton of the one remaining player, read by CTR-GCN over its bone graph, is the best detector we measured at 86.6, while events defined by context rather than by one body are better served by the field graph."
+   }
+  },
+  {
+   "replaceAllText": {
+    "containsText": {
+     "text": "B5 is a more selective aggregator and B6 a more aggregative one, so Section 9 predicts B5 above a plain graph convolution above B6.",
+     "matchCase": true
+    },
+    "replaceText": "B5 is a more selective aggregator and B6 a more aggregative one, so Section 9 predicts B5 above a plain graph convolution above B6. Two further models apply to the skeleton graph of Section 7.7. B7 learns which player's skeleton to read: a per-frame self-attention over the four nearest players scores each candidate, and a straight-through Gumbel-softmax picks one, so the choice is hard but the selector is trained end to end, after the part-level selection of IIP-Transformer [arXiv 2110.13385]. B8 is an Adaptive Hyper-GCN [arXiv 2411.14796]: joints are embedded, each joint's k nearest in that space form a soft hyperedge, propagation is D_v\u207b\u00b9 H W D_e\u207b\u00b9 H\u1d40 fused per head with the bone topology, and three learnable virtual hyper-joints connect to every real joint under a divergence loss."
+   }
+  },
+  {
+   "replaceAllText": {
+    "containsText": {
+     "text": "What the data does support is a weaker and more useful statement: for this event class the spatial operator is close to irrelevant, and what decides the ladder is whether nodes stay individuated while time is processed.",
+     "matchCase": true
+    },
+    "replaceText": "Section 7.7 settles it: removing the other 21 players improves every model, so for this event class the relevant spatial structure is not between players at all but within one player's body, where a bone graph and CTR-GCN give the best result in this work. We withdraw the taxonomy claim. The replacement is narrower: select the entity that owns the event, keep it individuated through time, and model its internal structure; relations between entities matter only for events that are themselves relational, and there the field graph wins."
+   }
+  },
+  {
+   "replaceAllText": {
+    "containsText": {
+     "text": "Node identity is not maintained over time.",
+     "matchCase": true
+    },
+    "replaceText": "Node identity is not maintained over time (now measured and mostly resolved, Section 7.7)."
+   }
+  }
+ ]
+}

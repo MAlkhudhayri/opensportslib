@@ -1,0 +1,40 @@
+Quadro P6000
+/ibex/user/alkhudmk/envs/osl/lib/python3.12/site-packages/torch/cuda/__init__.py:228: UserWarning: CUDA initialization: The NVIDIA driver on your system is too old (found version 12080). Please update your GPU driver by downloading and installing a new version from the URL: http://www.nvidia.com/Download/index.aspx Alternatively, go to: https://pytorch.org to install a PyTorch version that has been compiled with your version of the CUDA driver. (Triggered internally at /__w/pytorch/pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+[data] train 56 games, 9888 headers | val 7 games | load 26s
+/ibex/user/alkhudmk/envs/osl/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[train] it 200 loss 0.2311 (877s)
+[train] it 400 loss 0.1397 (1688s)
+[train] it 600 loss 0.1853 (2484s)
+[train] it 800 loss 0.1366 (3276s)
+[train] it 1000 loss 0.1361 (4069s)
+[val] it 1000 AP@1s vs pseudo-labels 0.8340
+[train] it 1200 loss 0.1751 (5354s)
+[train] it 1400 loss 0.1343 (6147s)
+[train] it 1600 loss 0.1317 (6941s)
+[train] it 1800 loss 0.0840 (7738s)
+[train] it 2000 loss 0.1314 (8531s)
+[val] it 2000 AP@1s vs pseudo-labels 0.8673
+[train] it 2200 loss 0.0908 (9812s)
+[train] it 2400 loss 0.1304 (10599s)
+[train] it 2600 loss 0.1138 (11393s)
+[train] it 2800 loss 0.0716 (12185s)
+[train] it 3000 loss 0.1399 (12977s)
+[val] it 3000 AP@1s vs pseudo-labels 0.8821
+[train] it 3200 loss 0.0738 (14264s)
+[train] it 3400 loss 0.1303 (15051s)
+[train] it 3600 loss 0.1293 (15837s)
+[train] it 3800 loss 0.1154 (16626s)
+[train] it 4000 loss 0.1000 (17419s)
+[val] it 4000 AP@1s vs pseudo-labels 0.8949
+[train] it 4200 loss 0.0976 (18700s)
+[train] it 4400 loss 0.1028 (19481s)
+[train] it 4600 loss 0.0816 (20265s)
+[train] it 4800 loss 0.0898 (21057s)
+[train] it 5000 loss 0.0942 (21845s)
+[val] it 5000 AP@1s vs pseudo-labels 0.9019
+[train] it 5200 loss 0.1007 (23130s)
+[train] it 5400 loss 0.0984 (23916s)
+[train] it 5600 loss 0.0567 (24699s)
+[2026-09-21T23:44:02.071] error: *** JOB 52198960 ON dgpu609-10 CANCELLED AT 2026-09-21T23:44:02 DUE TO TIME LIMIT ***

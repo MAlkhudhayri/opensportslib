@@ -1,0 +1,92 @@
+NVIDIA GeForce RTX 2080 Ti
+/ibex/user/alkhudmk/envs/osl/lib/python3.12/site-packages/torch/cuda/__init__.py:228: UserWarning: CUDA initialization: The NVIDIA driver on your system is too old (found version 12080). Please update your GPU driver by downloading and installing a new version from the URL: http://www.nvidia.com/Download/index.aspx Alternatively, go to: https://pytorch.org to install a PyTorch version that has been compiled with your version of the CUDA driver. (Triggered internally at /__w/pytorch/pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+[data] train 56 games, 9888 headers | val 7 games | load 19s
+/ibex/user/alkhudmk/envs/osl/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[train] it 200 loss 0.2555 (140s)
+[train] it 400 loss 0.1641 (243s)
+[train] it 600 loss 0.1923 (346s)
+[train] it 800 loss 0.1769 (450s)
+[train] it 1000 loss 0.1887 (556s)
+[val] it 1000 AP@1s vs pseudo-labels 0.7965
+[train] it 1200 loss 0.2023 (722s)
+[train] it 1400 loss 0.1409 (828s)
+[train] it 1600 loss 0.1432 (932s)
+[train] it 1800 loss 0.1250 (1036s)
+[train] it 2000 loss 0.1632 (1142s)
+[val] it 2000 AP@1s vs pseudo-labels 0.7996
+[train] it 2200 loss 0.0915 (1308s)
+[train] it 2400 loss 0.2019 (1414s)
+[train] it 2600 loss 0.1542 (1520s)
+[train] it 2800 loss 0.1186 (1624s)
+[train] it 3000 loss 0.1466 (1729s)
+[val] it 3000 AP@1s vs pseudo-labels 0.8165
+[train] it 3200 loss 0.1122 (1898s)
+[train] it 3400 loss 0.1550 (2004s)
+[train] it 3600 loss 0.1674 (2110s)
+[train] it 3800 loss 0.1702 (2214s)
+[train] it 4000 loss 0.1425 (2319s)
+[val] it 4000 AP@1s vs pseudo-labels 0.8350
+[train] it 4200 loss 0.1362 (2486s)
+[train] it 4400 loss 0.1080 (2591s)
+[train] it 4600 loss 0.1271 (2696s)
+[train] it 4800 loss 0.1091 (2800s)
+[train] it 5000 loss 0.1351 (2904s)
+[val] it 5000 AP@1s vs pseudo-labels 0.8330
+[train] it 5200 loss 0.1430 (3072s)
+[train] it 5400 loss 0.1364 (3176s)
+[train] it 5600 loss 0.0898 (3280s)
+[train] it 5800 loss 0.1240 (3385s)
+[train] it 6000 loss 0.1256 (3488s)
+[val] it 6000 AP@1s vs pseudo-labels 0.8388
+[eval] ground truth headers: 139 total | in play: 105 | excluded: 34
+  0%|          | 0/5 [00:00<?, ?it/s] 80%|████████  | 4/5 [00:00<00:00, 35.90it/s]100%|██████████| 5/5 [00:00<00:00, 35.89it/s]
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 55.20it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+abl_b3_edge_distance       1217    78.39%    80.46%    78.97%    80.86%    79.48%      79.64%   100.0%     8.6%
+abl_b3_edge_distance@thr    156    78.39%    79.32%    77.43%    79.32%    77.94%      78.48%    95.2%    64.1%
+
+(105 in-play headers of 139 annotated; 50 fps bins)
+[eval] results saved -> runs/abl_b3_edge_distance/eval/map_results.json
+{
+ "model": "b3",
+ "protocol": "pseudo",
+ "params": 159489,
+ "iters": 6000,
+ "best_val_iter": 6000,
+ "best_val_ap1s_pseudo": 0.8388331359914314,
+ "val_f1_pseudo": 0.7343283582089553,
+ "threshold": 0.85,
+ "train_time_s": 3551.5639173984528,
+ "test": {
+  "abl_b3_edge_distance": {
+   "num_predictions": 1217,
+   "mAP_per_delta": {
+    "1s": 0.7839105712689091,
+    "2s": 0.8046433048891436,
+    "3s": 0.7897217282916977,
+    "4s": 0.8086323894311771,
+    "5s": 0.7948445106432982
+   },
+   "tight_avg_mAP": 0.7963505009048452,
+   "recall_at_1s": 1.0,
+   "precision_at_1s": 0.08627773212818406
+  },
+  "abl_b3_edge_distance@thr": {
+   "num_predictions": 156,
+   "mAP_per_delta": {
+    "1s": 0.7839105712689091,
+    "2s": 0.7932116227987788,
+    "3s": 0.7743009616592995,
+    "4s": 0.7932116227987788,
+    "5s": 0.7794237440109
+   },
+   "tight_avg_mAP": 0.7848117045073332,
+   "recall_at_1s": 0.9523809523809523,
+   "precision_at_1s": 0.6410256410256411
+  }
+ }
+}

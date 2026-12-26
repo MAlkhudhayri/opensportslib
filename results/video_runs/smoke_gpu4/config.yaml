@@ -1,0 +1,194 @@
+DATA:
+  common:
+    classes:
+      CROSS: 5
+      FREE KICK: 9
+      GOAL: 10
+      HEADER: 2
+      HIGH PASS: 3
+      OUT: 4
+      PASS: 1
+      PLAYER SUCCESSFUL TACKLE: 8
+      SHOT: 7
+      THROW IN: 6
+    data_root: /ibex/scratch/alkhudmk/fdp_video
+    dataset_name: FDP-2022-GAR10-video
+    num_classes: 10
+    runtime:
+      inference_class_source: local
+      inference_model_classes_authoritative: false
+      loader_backend: opencv
+    splits:
+      test:
+        annotation_path: /ibex/scratch/alkhudmk/fdp_video/smoke/annotations_test.json
+        dataloader:
+          batch_size: 4
+          num_workers: 8
+          pin_memory: true
+          shuffle: false
+        metric: tight
+        nms_window: 2
+        output_map:
+        - data
+        - label
+        overlap_len: 50
+        results: results_spotting_test
+        source_path: /ibex/scratch/alkhudmk/fdp_video
+        type: VideoGameWithOpencvVideo
+      train:
+        annotation_path: /ibex/scratch/alkhudmk/fdp_video/smoke/annotations_train.json
+        dataloader:
+          batch_size: 4
+          num_workers: 8
+          pin_memory: true
+          prefetch_factor: 2
+          shuffle: true
+        output_map:
+        - data
+        - label
+        source_path: /ibex/scratch/alkhudmk/fdp_video
+        type: VideoGameWithOpencv
+      valid:
+        annotation_path: /ibex/scratch/alkhudmk/fdp_video/smoke/annotations_valid.json
+        dataloader:
+          batch_size: 4
+          num_workers: 8
+          pin_memory: true
+          prefetch_factor: 2
+          shuffle: false
+        output_map:
+        - data
+        - label
+        source_path: /ibex/scratch/alkhudmk/fdp_video
+        type: VideoGameWithOpencv
+      valid_data_frames:
+        annotation_path: /ibex/scratch/alkhudmk/fdp_video/smoke/annotations_valid.json
+        dataloader:
+          batch_size: 4
+          num_workers: 8
+          pin_memory: true
+          prefetch_factor: 2
+          shuffle: false
+        output_map:
+        - data
+        - label
+        overlap_len: 0
+        source_path: /ibex/scratch/alkhudmk/fdp_video
+        type: VideoGameWithOpencvVideo
+  inputs:
+    video:
+      augmentations: {}
+      modality: video
+      params:
+        color_mode: rgb
+        crop_dim: -1
+        dilate_len: 0
+        mixup: true
+      representation: raw
+      sampling:
+        clip_len: 100
+        epoch_num_frames: 16000
+        extract_fps: 2
+        input_fps: 25
+      source:
+        format: mp4
+      transform:
+        normalization:
+          mean:
+          - 0.485
+          - 0.456
+          - 0.406
+          std:
+          - 0.229
+          - 0.224
+          - 0.225
+        resize:
+          height: 224
+          width: 398
+IO:
+  inputs:
+    label: task_head
+    video: video_encoder
+  outputs:
+    logits: task_head
+MODEL:
+  components:
+    task_head:
+      kind: head
+      overrides: {}
+      params: {}
+      source:
+        name: gru
+        provider: opensportslib
+        registry: head
+    video_encoder:
+      kind: encoder
+      overrides: {}
+      params: {}
+      source:
+        name: rny008_gsm
+        provider: opensportslib
+        registry: backbone
+  load:
+    checkpoint_path: null
+    format: auto
+    map_location: null
+    pretrained: false
+    strict: true
+  metadata:
+    family: E2E
+    runner:
+      type: runner_e2e
+  runtime:
+    compile: false
+    device: auto
+    dtype: fp32
+    freeze: false
+  topology:
+  - from: video_encoder
+    to: task_head
+SYSTEM:
+  device: cuda
+  gpu:
+    count: 1
+    id: 0
+  paths:
+    log_dir: /ibex/user/alkhudmk/fdp_video_runs/smoke/logs
+    save_dir: /ibex/user/alkhudmk/fdp_video_runs/smoke/rny008_gsm/smoke_gpu4
+    work_dir: /ibex/user/alkhudmk/fdp_video_runs/smoke/rny008_gsm/smoke_gpu4
+  reproducibility:
+    seed: 42
+    use_seed: true
+TASK: localization
+TRAIN:
+  checkpoint:
+    save_best: true
+  criterion:
+    type: CrossEntropyLoss
+  epochs: 2
+  execution:
+    acc_grad_iter: 2
+    base_num_valid_epochs: 2
+    criterion_valid: map
+    enabled: true
+    multi_gpu: false
+    repartitions:
+    - - 0
+    - - 0
+    start_valid_epoch: 0
+    valid_map_every: 1
+  optimizer:
+    lr: 0.01
+    type: AdamWithScaler
+  sampling: {}
+  scheduler:
+    acc_grad_iter: 2
+    num_epochs: 2
+    type: ChainedSchedulerE2E
+    warm_up_epochs: 1
+  selection:
+    mode: min
+    monitor: valid_loss
+  trainer:
+    type: trainer_e2e
+VERSION: 2

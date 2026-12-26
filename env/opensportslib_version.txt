@@ -1,0 +1,5 @@
+fork branch: alkhudmk/fwc2022-events
+commit 06150f29bcaae917cbb2454c1e03c33a7cfea4de Mon Nov 2 14:26:35 2026 +0300
+upstream base: 4757f4f7f7b8b017cc5e84d58036e58a163e57b2
+origin	https://github.com/OpenSportsLab/opensportslib.git (fetch)
+origin	git@github.com:OpenSportsLab/opensportslib.git (push)

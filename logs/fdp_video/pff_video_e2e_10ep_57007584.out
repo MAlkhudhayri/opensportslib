@@ -1,0 +1,14 @@
+Tesla V100-SXM2-32GB, 32768 MiB
+torch 2.9.1+cu128 cuda True cv2 5.0.0
+2026-12-03 15:38:10,993 | INFO | Save directory: /ibex/user/alkhudmk/fdp_video_runs/ocv_e2e_pff/rny008_gsm/pff_10ep
+Traceback (most recent call last):
+  File "/home/alkhudmk/ai4sports_semester2/opensportslib/tools/training/localization.py", line 43, in <module>
+    main()
+  File "/home/alkhudmk/ai4sports_semester2/opensportslib/tools/training/localization.py", line 24, in main
+    my_model.train(
+  File "/home/alkhudmk/ai4sports_semester2/opensportslib/opensportslib/apis/localization.py", line 334, in train
+    check_config(self.config, split="train")
+  File "/home/alkhudmk/ai4sports_semester2/opensportslib/opensportslib/core/utils/load_annotations.py", line 897, in check_config
+    classes = task_data.get("labels", {})
+              ^^^^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'get'

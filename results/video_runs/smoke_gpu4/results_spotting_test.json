@@ -1,0 +1,22 @@
+{
+    "version": "2.0",
+    "date": "2026-12-01",
+    "task": "localization",
+    "metadata": {
+        "type": "predictions",
+        "created_by": "model",
+        "split": "infer"
+    },
+    "data": [
+        {
+            "inputs": [
+                {
+                    "type": "video",
+                    "path": "224p/128083.mp4",
+                    "fps": 2.0833333333333335
+                }
+            ],
+            "events": []
+        }
+    ]
+}

@@ -1,0 +1,2552 @@
+{
+  "game_id": "128083",
+  "home": "Argentina",
+  "away": "France",
+  "variant": "distance_speed_angle",
+  "track_start": "2022-12-18 14:59:30.005000",
+  "track_end": "2022-12-18 17:57:34.445000",
+  "kickoffs": [
+    [
+      1,
+      "2022-12-18 15:00:08.873000"
+    ],
+    [
+      2,
+      "2022-12-18 16:07:44.234000"
+    ],
+    [
+      3,
+      "2022-12-18 17:06:25.405000"
+    ],
+    [
+      4,
+      "2022-12-18 17:24:49.080000"
+    ],
+    [
+      5,
+      "2022-12-18 17:48:43.890000"
+    ]
+  ],
+  "events": [
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 185200,
+      "timestamp_utc": "2022-12-18 15:02:35.205000",
+      "confidence_score": 0.6170083744132986,
+      "metadata": {
+        "distance_m": 0.1914958127933507,
+        "joint": "nose",
+        "player_id": "player_id=297105;jersey_number=1;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 15:02:35.205000",
+        "ball_y": -0.31015553100990445,
+        "sideline_distance_m": 49.689844468990096,
+        "trajectory_angle_deg": 103.55859486419503,
+        "trajectory_speed_before_mps": 4.097582847580844,
+        "trajectory_speed_after_mps": 250.15123008515147,
+        "trajectory_speed_delta_ratio": 60.04848623935384,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 263860,
+      "timestamp_utc": "2022-12-18 15:03:53.865000",
+      "confidence_score": 0.5199514223509343,
+      "metadata": {
+        "distance_m": 0.24002428882453283,
+        "joint": "l_ear",
+        "player_id": "player_id=402047;jersey_number=14;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 15:03:53.865000",
+        "ball_y": -20.52907061195565,
+        "sideline_distance_m": 29.47092938804435,
+        "trajectory_angle_deg": 82.79859869152955,
+        "trajectory_speed_before_mps": 10.669435540288253,
+        "trajectory_speed_after_mps": 7.560192479627428,
+        "trajectory_speed_delta_ratio": 0.29141589064577855,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 265580,
+      "timestamp_utc": "2022-12-18 15:03:55.585000",
+      "confidence_score": 0.7117058262041291,
+      "metadata": {
+        "distance_m": 0.1441470868979354,
+        "joint": "nose",
+        "player_id": "player_id=229397;jersey_number=10;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 15:03:55.585000",
+        "ball_y": -18.986530825198354,
+        "sideline_distance_m": 31.013469174801646,
+        "trajectory_angle_deg": 80.8466462201557,
+        "trajectory_speed_before_mps": 7.311675611946966,
+        "trajectory_speed_after_mps": 5.320713129407197,
+        "trajectory_speed_delta_ratio": 0.2722990718142119,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 273400,
+      "timestamp_utc": "2022-12-18 15:04:03.405000",
+      "confidence_score": 0.6508308792720857,
+      "metadata": {
+        "distance_m": 0.17458456036395714,
+        "joint": "nose",
+        "player_id": "player_id=266800;jersey_number=11;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 15:04:03.405000",
+        "ball_y": 33.43370920780079,
+        "sideline_distance_m": 16.56629079219921,
+        "trajectory_angle_deg": 145.61075779774538,
+        "trajectory_speed_before_mps": 15.782922156243503,
+        "trajectory_speed_after_mps": 2.4596556428107843,
+        "trajectory_speed_delta_ratio": 0.8441571453966921,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 288520,
+      "timestamp_utc": "2022-12-18 15:04:18.525000",
+      "confidence_score": 0.6558761460304254,
+      "metadata": {
+        "distance_m": 0.17206192698478728,
+        "joint": "nose",
+        "player_id": "player_id=430628;jersey_number=20;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 15:04:18.525000",
+        "ball_y": 27.412402307732176,
+        "sideline_distance_m": 22.587597692267824,
+        "trajectory_angle_deg": 38.207109499144984,
+        "trajectory_speed_before_mps": 5.365930343667219,
+        "trajectory_speed_after_mps": 3.173590599601415,
+        "trajectory_speed_delta_ratio": 0.40856656789314577,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 305900,
+      "timestamp_utc": "2022-12-18 15:04:35.905000",
+      "confidence_score": 0.6478976400032774,
+      "metadata": {
+        "distance_m": 0.17605117999836126,
+        "joint": "r_eye",
+        "player_id": "player_id=430707;jersey_number=5;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 15:04:35.905000",
+        "ball_y": 20.943995359551778,
+        "sideline_distance_m": 29.056004640448222,
+        "trajectory_angle_deg": 98.11024769643666,
+        "trajectory_speed_before_mps": 14.254335531348003,
+        "trajectory_speed_after_mps": 8.872020515722193,
+        "trajectory_speed_delta_ratio": 0.3775914355172202,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 307380,
+      "timestamp_utc": "2022-12-18 15:04:37.385000",
+      "confidence_score": 0.5711400594931514,
+      "metadata": {
+        "distance_m": 0.2144299702534243,
+        "joint": "r_eye",
+        "player_id": "player_id=398680;jersey_number=11;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 15:04:37.385000",
+        "ball_y": 24.76201333609096,
+        "sideline_distance_m": 25.23798666390904,
+        "trajectory_angle_deg": 120.03569597849842,
+        "trajectory_speed_before_mps": 5.148529097598547,
+        "trajectory_speed_after_mps": 9.236777451572028,
+        "trajectory_speed_delta_ratio": 0.7940614254040794,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 457320,
+      "timestamp_utc": "2022-12-18 15:07:07.325000",
+      "confidence_score": 0.7195555377431198,
+      "metadata": {
+        "distance_m": 0.1402222311284401,
+        "joint": "l_eye",
+        "player_id": "player_id=428882;jersey_number=7;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 15:07:07.325000",
+        "ball_y": -26.190126472404916,
+        "sideline_distance_m": 23.809873527595084,
+        "trajectory_angle_deg": 104.68536044918334,
+        "trajectory_speed_before_mps": 13.545144594681698,
+        "trajectory_speed_after_mps": 5.031870601459465,
+        "trajectory_speed_delta_ratio": 0.6285111195169408,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 703040,
+      "timestamp_utc": "2022-12-18 15:11:13.045000",
+      "confidence_score": 0.6549586940444428,
+      "metadata": {
+        "distance_m": 0.17252065297777858,
+        "joint": "l_eye",
+        "player_id": "player_id=308322;jersey_number=3;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 15:11:13.045000",
+        "ball_y": 22.83933908051348,
+        "sideline_distance_m": 27.16066091948652,
+        "trajectory_angle_deg": 136.46317208317527,
+        "trajectory_speed_before_mps": 8.240266039592028,
+        "trajectory_speed_after_mps": 13.571085590424815,
+        "trajectory_speed_delta_ratio": 0.6469232334514183,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 824480,
+      "timestamp_utc": "2022-12-18 15:13:14.485000",
+      "confidence_score": 0.6612836038900552,
+      "metadata": {
+        "distance_m": 0.16935819805497238,
+        "joint": "nose",
+        "player_id": "player_id=308300;jersey_number=23;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 15:13:14.485000",
+        "ball_y": -9.150667439206387,
+        "sideline_distance_m": 40.84933256079361,
+        "trajectory_angle_deg": 110.58254844560494,
+        "trajectory_speed_before_mps": 246.75852608617734,
+        "trajectory_speed_after_mps": 3.2390144827836744,
+        "trajectory_speed_delta_ratio": 0.9868737484610663,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 851300,
+      "timestamp_utc": "2022-12-18 15:13:41.305000",
+      "confidence_score": 0.6187950990997948,
+      "metadata": {
+        "distance_m": 0.1906024504501026,
+        "joint": "r_eye",
+        "player_id": "player_id=229397;jersey_number=10;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 15:13:41.305000",
+        "ball_y": -13.01516582093687,
+        "sideline_distance_m": 36.98483417906313,
+        "trajectory_angle_deg": 106.35889730693366,
+        "trajectory_speed_before_mps": 11.655517770806423,
+        "trajectory_speed_after_mps": 6.600221175809616,
+        "trajectory_speed_delta_ratio": 0.43372561343081717,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 853400,
+      "timestamp_utc": "2022-12-18 15:13:43.405000",
+      "confidence_score": 0.616411316536907,
+      "metadata": {
+        "distance_m": 0.19179434173154652,
+        "joint": "nose",
+        "player_id": "player_id=402047;jersey_number=14;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 15:13:43.405000",
+        "ball_y": -14.357821255381314,
+        "sideline_distance_m": 35.64217874461869,
+        "trajectory_angle_deg": 141.51235018879754,
+        "trajectory_speed_before_mps": 6.0945741298867695,
+        "trajectory_speed_after_mps": 9.114157026831178,
+        "trajectory_speed_delta_ratio": 0.4954542897651995,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 957300,
+      "timestamp_utc": "2022-12-18 15:15:27.305000",
+      "confidence_score": 0.6303243530599117,
+      "metadata": {
+        "distance_m": 0.18483782347004413,
+        "joint": "nose",
+        "player_id": "player_id=266800;jersey_number=11;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 15:15:27.305000",
+        "ball_y": 33.158856309251966,
+        "sideline_distance_m": 16.841143690748034,
+        "trajectory_angle_deg": 100.46768532875193,
+        "trajectory_speed_before_mps": 11.400516038740216,
+        "trajectory_speed_after_mps": 3.1325208932783166,
+        "trajectory_speed_delta_ratio": 0.7252299033979108,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 1287340,
+      "timestamp_utc": "2022-12-18 15:20:57.345000",
+      "confidence_score": 0.636903363654612,
+      "metadata": {
+        "distance_m": 0.181548318172694,
+        "joint": "l_ear",
+        "player_id": "player_id=266800;jersey_number=11;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 15:20:57.345000",
+        "ball_y": 12.474711380791671,
+        "sideline_distance_m": 37.525288619208325,
+        "trajectory_angle_deg": 34.28051448464716,
+        "trajectory_speed_before_mps": 5.257078988736253,
+        "trajectory_speed_after_mps": 2.0994288710460918,
+        "trajectory_speed_delta_ratio": 0.6006472652314526,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 1314560,
+      "timestamp_utc": "2022-12-18 15:21:24.565000",
+      "confidence_score": 0.8155423121713576,
+      "metadata": {
+        "distance_m": 0.0922288439143212,
+        "joint": "l_eye",
+        "player_id": "player_id=229397;jersey_number=10;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 15:21:24.565000",
+        "ball_y": -1.095607636237815,
+        "sideline_distance_m": 48.904392363762184,
+        "trajectory_angle_deg": 95.26240677997532,
+        "trajectory_speed_before_mps": 1.7089779267783307,
+        "trajectory_speed_after_mps": 2.6047362397832052,
+        "trajectory_speed_delta_ratio": 0.5241485562622262,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 1319840,
+      "timestamp_utc": "2022-12-18 15:21:29.845000",
+      "confidence_score": 0.5970690078060786,
+      "metadata": {
+        "distance_m": 0.20146549609696068,
+        "joint": "r_eye",
+        "player_id": "player_id=229397;jersey_number=10;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 15:21:29.845000",
+        "ball_y": -4.968899935279567,
+        "sideline_distance_m": 45.031100064720434,
+        "trajectory_angle_deg": 46.64674304397058,
+        "trajectory_speed_before_mps": 1.262857547979879,
+        "trajectory_speed_after_mps": 7.16999271143576,
+        "trajectory_speed_delta_ratio": 4.677594217103257,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 1322420,
+      "timestamp_utc": "2022-12-18 15:21:32.425000",
+      "confidence_score": 0.5437875655278716,
+      "metadata": {
+        "distance_m": 0.22810621723606422,
+        "joint": "l_eye",
+        "player_id": "player_id=229397;jersey_number=10;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 15:21:32.425000",
+        "ball_y": -4.541665031564146,
+        "sideline_distance_m": 45.45833496843586,
+        "trajectory_angle_deg": 89.57825419058236,
+        "trajectory_speed_before_mps": 176.836400203315,
+        "trajectory_speed_after_mps": 6.89473678649026,
+        "trajectory_speed_delta_ratio": 0.9610106472504353,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 1478040,
+      "timestamp_utc": "2022-12-18 15:24:08.045000",
+      "confidence_score": 0.5616020588722971,
+      "metadata": {
+        "distance_m": 0.21919897056385146,
+        "joint": "nose",
+        "player_id": "player_id=402047;jersey_number=14;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 15:24:08.045000",
+        "ball_y": -30.227129896823616,
+        "sideline_distance_m": 19.772870103176384,
+        "trajectory_angle_deg": 175.773637542875,
+        "trajectory_speed_before_mps": 5.871493856388719,
+        "trajectory_speed_after_mps": 3.6951572551793888,
+        "trajectory_speed_delta_ratio": 0.3706614797597511,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 1645440,
+      "timestamp_utc": "2022-12-18 15:26:55.445000",
+      "confidence_score": 0.6518609228128711,
+      "metadata": {
+        "distance_m": 0.17406953859356444,
+        "joint": "r_eye",
+        "player_id": "player_id=408042;jersey_number=22;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 15:26:55.445000",
+        "ball_y": -2.9601833965957667,
+        "sideline_distance_m": 47.03981660340423,
+        "trajectory_angle_deg": 141.81460452150262,
+        "trajectory_speed_before_mps": 10.657196711612457,
+        "trajectory_speed_after_mps": 13.88786465168924,
+        "trajectory_speed_delta_ratio": 0.30314425336228745,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 1735100,
+      "timestamp_utc": "2022-12-18 15:28:25.105000",
+      "confidence_score": 0.503771593501387,
+      "metadata": {
+        "distance_m": 0.2481142032493065,
+        "joint": "r_eye",
+        "player_id": "player_id=408042;jersey_number=22;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 15:28:25.105000",
+        "ball_y": -20.393219859394012,
+        "sideline_distance_m": 29.606780140605988,
+        "trajectory_angle_deg": 135.66354848535892,
+        "trajectory_speed_before_mps": 15.015004032698586,
+        "trajectory_speed_after_mps": 10.675897419664324,
+        "trajectory_speed_delta_ratio": 0.288984711797937,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 1774800,
+      "timestamp_utc": "2022-12-18 15:29:04.805000",
+      "confidence_score": 0.6249966493120712,
+      "metadata": {
+        "distance_m": 0.1875016753439644,
+        "joint": "neck",
+        "player_id": "player_id=359440;jersey_number=4;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 15:29:04.805000",
+        "ball_y": 0.6561773334338645,
+        "sideline_distance_m": 49.34382266656613,
+        "trajectory_angle_deg": 58.85699627160445,
+        "trajectory_speed_before_mps": 7.814077325565951,
+        "trajectory_speed_after_mps": 208.9317088820802,
+        "trajectory_speed_delta_ratio": 25.73786042512036,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 1776740,
+      "timestamp_utc": "2022-12-18 15:29:06.745000",
+      "confidence_score": 0.5123585351692385,
+      "metadata": {
+        "distance_m": 0.24382073241538077,
+        "joint": "l_ear",
+        "player_id": "player_id=430628;jersey_number=20;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 15:29:06.745000",
+        "ball_y": -6.182655446685394,
+        "sideline_distance_m": 43.817344553314605,
+        "trajectory_angle_deg": 152.7026812603739,
+        "trajectory_speed_before_mps": 18.98435170645395,
+        "trajectory_speed_after_mps": 8.21337617276106,
+        "trajectory_speed_delta_ratio": 0.5673607242553967,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 1814780,
+      "timestamp_utc": "2022-12-18 15:29:44.785000",
+      "confidence_score": 0.5690973820801521,
+      "metadata": {
+        "distance_m": 0.21545130895992395,
+        "joint": "r_ear",
+        "player_id": "player_id=430707;jersey_number=5;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 15:29:44.785000",
+        "ball_y": 3.1197638234086846,
+        "sideline_distance_m": 46.88023617659132,
+        "trajectory_angle_deg": 67.88576990695401,
+        "trajectory_speed_before_mps": 15.834177754198386,
+        "trajectory_speed_after_mps": 11.32301616833979,
+        "trajectory_speed_delta_ratio": 0.2849002743235262,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 1860360,
+      "timestamp_utc": "2022-12-18 15:30:30.365000",
+      "confidence_score": 0.6402265344051534,
+      "metadata": {
+        "distance_m": 0.17988673279742326,
+        "joint": "l_ear",
+        "player_id": "player_id=358015;jersey_number=9;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 15:30:30.365000",
+        "ball_y": -28.566759891126075,
+        "sideline_distance_m": 21.433240108873925,
+        "trajectory_angle_deg": 89.44789561796196,
+        "trajectory_speed_before_mps": 13.391478027131589,
+        "trajectory_speed_after_mps": 9.116267817808295,
+        "trajectory_speed_delta_ratio": 0.31924856992346723,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 1865980,
+      "timestamp_utc": "2022-12-18 15:30:35.985000",
+      "confidence_score": 0.6680217743650223,
+      "metadata": {
+        "distance_m": 0.16598911281748888,
+        "joint": "r_ear",
+        "player_id": "player_id=448252;jersey_number=24;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 15:30:35.985000",
+        "ball_y": -17.610152654483834,
+        "sideline_distance_m": 32.389847345516166,
+        "trajectory_angle_deg": 31.09201414537928,
+        "trajectory_speed_before_mps": 4.876106074578829,
+        "trajectory_speed_after_mps": 9.18633841533165,
+        "trajectory_speed_delta_ratio": 0.8839496669737877,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 1976800,
+      "timestamp_utc": "2022-12-18 15:32:26.805000",
+      "confidence_score": 0.5698895747681281,
+      "metadata": {
+        "distance_m": 0.21505521261593596,
+        "joint": "r_eye",
+        "player_id": "player_id=430707;jersey_number=5;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 15:32:26.805000",
+        "ball_y": 9.857757252008685,
+        "sideline_distance_m": 40.14224274799132,
+        "trajectory_angle_deg": 118.73147712167876,
+        "trajectory_speed_before_mps": 17.302164008416955,
+        "trajectory_speed_after_mps": 8.987936649933015,
+        "trajectory_speed_delta_ratio": 0.4805310685090797,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 2014580,
+      "timestamp_utc": "2022-12-18 15:33:04.585000",
+      "confidence_score": 0.7594204061276015,
+      "metadata": {
+        "distance_m": 0.12028979693619922,
+        "joint": "l_eye",
+        "player_id": "player_id=308322;jersey_number=3;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 15:33:04.585000",
+        "ball_y": 30.074840561923235,
+        "sideline_distance_m": 19.925159438076765,
+        "trajectory_angle_deg": 123.63190591998999,
+        "trajectory_speed_before_mps": 13.123059599362232,
+        "trajectory_speed_after_mps": 8.79496850717324,
+        "trajectory_speed_delta_ratio": 0.32980808015223323,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 2030000,
+      "timestamp_utc": "2022-12-18 15:33:20.005000",
+      "confidence_score": 0.7141713856562062,
+      "metadata": {
+        "distance_m": 0.14291430717189693,
+        "joint": "r_eye",
+        "player_id": "player_id=431196;jersey_number=13;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 15:33:20.005000",
+        "ball_y": -8.704363547639293,
+        "sideline_distance_m": 41.29563645236071,
+        "trajectory_angle_deg": 62.65564402819349,
+        "trajectory_speed_before_mps": 7.3539899687312245,
+        "trajectory_speed_after_mps": 14.104142823805077,
+        "trajectory_speed_delta_ratio": 0.9178898643831641,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 2087660,
+      "timestamp_utc": "2022-12-18 15:34:17.665000",
+      "confidence_score": 0.6098578975708371,
+      "metadata": {
+        "distance_m": 0.19507105121458146,
+        "joint": "nose",
+        "player_id": "player_id=266800;jersey_number=11;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 15:34:17.665000",
+        "ball_y": 26.169239669862325,
+        "sideline_distance_m": 23.830760330137675,
+        "trajectory_angle_deg": 39.87782941949947,
+        "trajectory_speed_before_mps": 12.161198250941059,
+        "trajectory_speed_after_mps": 1.8737218686675388,
+        "trajectory_speed_delta_ratio": 0.845926213025715,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 2111720,
+      "timestamp_utc": "2022-12-18 15:34:41.725000",
+      "confidence_score": 0.6460315550764781,
+      "metadata": {
+        "distance_m": 0.1769842224617609,
+        "joint": "nose",
+        "player_id": "player_id=431196;jersey_number=13;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 15:34:41.725000",
+        "ball_y": -0.17990262237059507,
+        "sideline_distance_m": 49.8200973776294,
+        "trajectory_angle_deg": 98.32010481963319,
+        "trajectory_speed_before_mps": 11.034121549468598,
+        "trajectory_speed_after_mps": 2.7771765113790945,
+        "trajectory_speed_delta_ratio": 0.7483101396945511,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 2275240,
+      "timestamp_utc": "2022-12-18 15:37:25.245000",
+      "confidence_score": 0.5893417522667084,
+      "metadata": {
+        "distance_m": 0.20532912386664584,
+        "joint": "nose",
+        "player_id": "player_id=430628;jersey_number=20;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 15:37:25.245000",
+        "ball_y": 23.214356932855544,
+        "sideline_distance_m": 26.785643067144456,
+        "trajectory_angle_deg": 159.95140446631368,
+        "trajectory_speed_before_mps": 9.513058806041673,
+        "trajectory_speed_after_mps": 2.6240347775214445,
+        "trajectory_speed_delta_ratio": 0.7241649787915807,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 2405460,
+      "timestamp_utc": "2022-12-18 15:39:35.465000",
+      "confidence_score": 0.6206881239221893,
+      "metadata": {
+        "distance_m": 0.18965593803890532,
+        "joint": "nose",
+        "player_id": "player_id=402925;jersey_number=26;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 15:39:35.465000",
+        "ball_y": -30.25521643304193,
+        "sideline_distance_m": 19.74478356695807,
+        "trajectory_angle_deg": 118.53363830006919,
+        "trajectory_speed_before_mps": 9.627682494844246,
+        "trajectory_speed_after_mps": 2.9886011388842415,
+        "trajectory_speed_delta_ratio": 0.6895824991648116,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 2409120,
+      "timestamp_utc": "2022-12-18 15:39:39.125000",
+      "confidence_score": 0.5635306810596419,
+      "metadata": {
+        "distance_m": 0.21823465947017906,
+        "joint": "l_eye",
+        "player_id": "player_id=405893;jersey_number=8;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 15:39:39.125000",
+        "ball_y": -9.645551452986188,
+        "sideline_distance_m": 40.35444854701381,
+        "trajectory_angle_deg": 172.42267055892455,
+        "trajectory_speed_before_mps": 6.022956846911756,
+        "trajectory_speed_after_mps": 8.83652135434381,
+        "trajectory_speed_delta_ratio": 0.46714007404431224,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 2524220,
+      "timestamp_utc": "2022-12-18 15:41:34.225000",
+      "confidence_score": 0.6226013929775784,
+      "metadata": {
+        "distance_m": 0.1886993035112108,
+        "joint": "nose",
+        "player_id": "player_id=402925;jersey_number=26;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 15:41:34.225000",
+        "ball_y": -12.677138594654172,
+        "sideline_distance_m": 37.322861405345826,
+        "trajectory_angle_deg": 57.40554347032573,
+        "trajectory_speed_before_mps": 8.748125102859786,
+        "trajectory_speed_after_mps": 1.5199507190880923,
+        "trajectory_speed_delta_ratio": 0.8262541171717794,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 2620800,
+      "timestamp_utc": "2022-12-18 15:43:10.805000",
+      "confidence_score": 0.6483698062529522,
+      "metadata": {
+        "distance_m": 0.17581509687352392,
+        "joint": "l_eye",
+        "player_id": "player_id=448252;jersey_number=24;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 15:43:10.805000",
+        "ball_y": -9.68677180839606,
+        "sideline_distance_m": 40.31322819160394,
+        "trajectory_angle_deg": 75.87000533936617,
+        "trajectory_speed_before_mps": 15.768308217989947,
+        "trajectory_speed_after_mps": 10.7024656618036,
+        "trajectory_speed_delta_ratio": 0.3212673475272867,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 2689780,
+      "timestamp_utc": "2022-12-18 15:44:19.785000",
+      "confidence_score": 0.555525701648999,
+      "metadata": {
+        "distance_m": 0.22223714917550055,
+        "joint": "r_ear",
+        "player_id": "player_id=229397;jersey_number=10;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 15:44:19.785000",
+        "ball_y": -14.505426237798284,
+        "sideline_distance_m": 35.49457376220172,
+        "trajectory_angle_deg": 25.085277627742972,
+        "trajectory_speed_before_mps": 1.0178574254186712,
+        "trajectory_speed_after_mps": 1.3989911864205424,
+        "trajectory_speed_delta_ratio": 0.37444709984318386,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 2690840,
+      "timestamp_utc": "2022-12-18 15:44:20.845000",
+      "confidence_score": 0.5358492770831208,
+      "metadata": {
+        "distance_m": 0.2320753614584396,
+        "joint": "r_eye",
+        "player_id": "player_id=229397;jersey_number=10;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 15:44:20.845000",
+        "ball_y": -15.780885377164472,
+        "sideline_distance_m": 34.21911462283553,
+        "trajectory_angle_deg": 142.51964096996352,
+        "trajectory_speed_before_mps": 1.2954975843770047,
+        "trajectory_speed_after_mps": 78.07447095707194,
+        "trajectory_speed_delta_ratio": 59.26601044927257,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 2725460,
+      "timestamp_utc": "2022-12-18 15:44:55.465000",
+      "confidence_score": 0.5317149014602727,
+      "metadata": {
+        "distance_m": 0.23414254926986364,
+        "joint": "r_ear",
+        "player_id": "player_id=448252;jersey_number=24;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 15:44:55.465000",
+        "ball_y": 3.455248671254237,
+        "sideline_distance_m": 46.54475132874576,
+        "trajectory_angle_deg": 135.51321313491985,
+        "trajectory_speed_before_mps": 9.993855122334775,
+        "trajectory_speed_after_mps": 6.798062802686565,
+        "trajectory_speed_delta_ratio": 0.31977573023908373,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 2726620,
+      "timestamp_utc": "2022-12-18 15:44:56.625000",
+      "confidence_score": 0.5570551476271745,
+      "metadata": {
+        "distance_m": 0.22147242618641277,
+        "joint": "l_eye",
+        "player_id": "player_id=402047;jersey_number=14;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 15:44:56.625000",
+        "ball_y": -0.2886847732036308,
+        "sideline_distance_m": 49.71131522679637,
+        "trajectory_angle_deg": 113.32026237459203,
+        "trajectory_speed_before_mps": 5.576930137800492,
+        "trajectory_speed_after_mps": 10.881945891531531,
+        "trajectory_speed_delta_ratio": 0.9512429997595965,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 2816640,
+      "timestamp_utc": "2022-12-18 15:46:26.645000",
+      "confidence_score": 0.5982347353382743,
+      "metadata": {
+        "distance_m": 0.20088263233086284,
+        "joint": "r_ear",
+        "player_id": "player_id=448252;jersey_number=24;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 15:46:26.645000",
+        "ball_y": -16.581346189264444,
+        "sideline_distance_m": 33.418653810735556,
+        "trajectory_angle_deg": 75.53975598274313,
+        "trajectory_speed_before_mps": 20.653573793466606,
+        "trajectory_speed_after_mps": 12.572629596471968,
+        "trajectory_speed_delta_ratio": 0.3912613031431346,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 3065200,
+      "timestamp_utc": "2022-12-18 15:50:35.205000",
+      "confidence_score": 0.7629026705066463,
+      "metadata": {
+        "distance_m": 0.11854866474667687,
+        "joint": "nose",
+        "player_id": "player_id=416081;jersey_number=9;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 15:50:35.205000",
+        "ball_y": 30.219505092997434,
+        "sideline_distance_m": 19.780494907002566,
+        "trajectory_angle_deg": 114.22238303235075,
+        "trajectory_speed_before_mps": 9.46610394224665,
+        "trajectory_speed_after_mps": 4.860017832924771,
+        "trajectory_speed_delta_ratio": 0.48658731590355725,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 3104880,
+      "timestamp_utc": "2022-12-18 15:51:14.885000",
+      "confidence_score": 0.5692848709393236,
+      "metadata": {
+        "distance_m": 0.21535756453033822,
+        "joint": "l_ear",
+        "player_id": "player_id=266800;jersey_number=11;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 15:51:14.885000",
+        "ball_y": 34.37284578978935,
+        "sideline_distance_m": 15.627154210210648,
+        "trajectory_angle_deg": 157.86116022904366,
+        "trajectory_speed_before_mps": 17.42577453973787,
+        "trajectory_speed_after_mps": 197.36173880441393,
+        "trajectory_speed_delta_ratio": 10.325851734988808,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 3911440,
+      "timestamp_utc": "2022-12-18 16:04:41.445000",
+      "confidence_score": 0.8742798448644944,
+      "metadata": {
+        "distance_m": 0.06286007756775283,
+        "joint": "r_eye",
+        "player_id": "is_home=-1",
+        "ball_timestamp_utc": "2022-12-18 16:04:41.445000",
+        "ball_y": 28.16964729680871,
+        "sideline_distance_m": 21.83035270319129,
+        "trajectory_angle_deg": 50.34448317796237,
+        "trajectory_speed_before_mps": 1.81671626011414,
+        "trajectory_speed_after_mps": 147.90657659515333,
+        "trajectory_speed_delta_ratio": 80.4142416415983,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 3912640,
+      "timestamp_utc": "2022-12-18 16:04:42.645000",
+      "confidence_score": 0.9147719456958101,
+      "metadata": {
+        "distance_m": 0.04261402715209495,
+        "joint": "nose",
+        "player_id": "is_home=-1",
+        "ball_timestamp_utc": "2022-12-18 16:04:42.645000",
+        "ball_y": 28.132810110843344,
+        "sideline_distance_m": 21.867189889156656,
+        "trajectory_angle_deg": 66.6133902387509,
+        "trajectory_speed_before_mps": 147.6795051095099,
+        "trajectory_speed_after_mps": 3.7200382385597766,
+        "trajectory_speed_delta_ratio": 0.974810057524223,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 4118920,
+      "timestamp_utc": "2022-12-18 16:08:08.925000",
+      "confidence_score": 0.6339655316454861,
+      "metadata": {
+        "distance_m": 0.18301723417725696,
+        "joint": "nose",
+        "player_id": "player_id=229397;jersey_number=10;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 16:08:08.925000",
+        "ball_y": -8.858276136044722,
+        "sideline_distance_m": 41.14172386395528,
+        "trajectory_angle_deg": 81.06265831327092,
+        "trajectory_speed_before_mps": 10.111039376928058,
+        "trajectory_speed_after_mps": 7.177706077788801,
+        "trajectory_speed_delta_ratio": 0.2901119449532264,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 4227540,
+      "timestamp_utc": "2022-12-18 16:09:57.545000",
+      "confidence_score": 0.5320101037990943,
+      "metadata": {
+        "distance_m": 0.23399494810045285,
+        "joint": "l_eye",
+        "player_id": "player_id=431196;jersey_number=13;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 16:09:57.545000",
+        "ball_y": 20.86097433975642,
+        "sideline_distance_m": 29.13902566024358,
+        "trajectory_angle_deg": 127.46971063614558,
+        "trajectory_speed_before_mps": 13.363170399141119,
+        "trajectory_speed_after_mps": 8.064105699095618,
+        "trajectory_speed_delta_ratio": 0.39654247770320156,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 4229260,
+      "timestamp_utc": "2022-12-18 16:09:59.265000",
+      "confidence_score": 0.6250464784926617,
+      "metadata": {
+        "distance_m": 0.18747676075366915,
+        "joint": "l_eye",
+        "player_id": "player_id=428882;jersey_number=7;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 16:09:59.265000",
+        "ball_y": 24.523903378662606,
+        "sideline_distance_m": 25.476096621337394,
+        "trajectory_angle_deg": 113.95712170541216,
+        "trajectory_speed_before_mps": 8.017830129700306,
+        "trajectory_speed_after_mps": 10.341655312604312,
+        "trajectory_speed_delta_ratio": 0.2898321796935934,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 4363240,
+      "timestamp_utc": "2022-12-18 16:12:13.245000",
+      "confidence_score": 0.5986031508623896,
+      "metadata": {
+        "distance_m": 0.2006984245688052,
+        "joint": "r_ear",
+        "player_id": "player_id=402047;jersey_number=14;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 16:12:13.245000",
+        "ball_y": 15.210112497114332,
+        "sideline_distance_m": 34.78988750288567,
+        "trajectory_angle_deg": 100.7963086432376,
+        "trajectory_speed_before_mps": 14.432581535580988,
+        "trajectory_speed_after_mps": 9.05552120012986,
+        "trajectory_speed_delta_ratio": 0.3725640019559171,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 4364940,
+      "timestamp_utc": "2022-12-18 16:12:14.945000",
+      "confidence_score": 0.6062551727478454,
+      "metadata": {
+        "distance_m": 0.1968724136260773,
+        "joint": "r_eye",
+        "player_id": "player_id=336435;jersey_number=7;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 16:12:14.945000",
+        "ball_y": 16.030343240273897,
+        "sideline_distance_m": 33.96965675972611,
+        "trajectory_angle_deg": 95.89685334146345,
+        "trajectory_speed_before_mps": 7.224340124103349,
+        "trajectory_speed_after_mps": 9.160673605123456,
+        "trajectory_speed_delta_ratio": 0.26802911376773475,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 4421360,
+      "timestamp_utc": "2022-12-18 16:13:11.365000",
+      "confidence_score": 0.5773095117515754,
+      "metadata": {
+        "distance_m": 0.2113452441242123,
+        "joint": "r_ear",
+        "player_id": "player_id=430696;jersey_number=12;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 16:13:11.365000",
+        "ball_y": -26.74567077864702,
+        "sideline_distance_m": 23.25432922135298,
+        "trajectory_angle_deg": 72.26871811852806,
+        "trajectory_speed_before_mps": 3.068574145465132,
+        "trajectory_speed_after_mps": 7.181483416558055,
+        "trajectory_speed_delta_ratio": 1.3403323746213378,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 4455620,
+      "timestamp_utc": "2022-12-18 16:13:45.625000",
+      "confidence_score": 0.6920268342252038,
+      "metadata": {
+        "distance_m": 0.1539865828873981,
+        "joint": "l_eye",
+        "player_id": "player_id=308300;jersey_number=23;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 16:13:45.625000",
+        "ball_y": -0.11589217472197788,
+        "sideline_distance_m": 49.88410782527802,
+        "trajectory_angle_deg": 44.52177031851069,
+        "trajectory_speed_before_mps": 4.301610137837524,
+        "trajectory_speed_after_mps": 238.53648764914809,
+        "trajectory_speed_delta_ratio": 54.45283742730427,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 4642820,
+      "timestamp_utc": "2022-12-18 16:16:52.825000",
+      "confidence_score": 0.8861518070705248,
+      "metadata": {
+        "distance_m": 0.0569240964647376,
+        "joint": "l_ear",
+        "player_id": "player_id=402047;jersey_number=14;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 16:16:52.825000",
+        "ball_y": 32.37742437674392,
+        "sideline_distance_m": 17.622575623256083,
+        "trajectory_angle_deg": 117.03156413868483,
+        "trajectory_speed_before_mps": 1.7246203577125723,
+        "trajectory_speed_after_mps": 1.0301031353487817,
+        "trajectory_speed_delta_ratio": 0.4027073084565431,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 4749700,
+      "timestamp_utc": "2022-12-18 16:18:39.705000",
+      "confidence_score": 0.7155447374584075,
+      "metadata": {
+        "distance_m": 0.14222763127079624,
+        "joint": "r_eye",
+        "player_id": "player_id=430707;jersey_number=5;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 16:18:39.705000",
+        "ball_y": -16.94566005108814,
+        "sideline_distance_m": 33.05433994891186,
+        "trajectory_angle_deg": 98.11219982807867,
+        "trajectory_speed_before_mps": 13.951630027872882,
+        "trajectory_speed_after_mps": 9.626405826442742,
+        "trajectory_speed_delta_ratio": 0.3100156894061203,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 4814640,
+      "timestamp_utc": "2022-12-18 16:19:44.645000",
+      "confidence_score": 0.6266672400120634,
+      "metadata": {
+        "distance_m": 0.1866663799939683,
+        "joint": "nose",
+        "player_id": "player_id=430696;jersey_number=12;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 16:19:44.645000",
+        "ball_y": -22.522918930570384,
+        "sideline_distance_m": 27.477081069429616,
+        "trajectory_angle_deg": 66.95189986425135,
+        "trajectory_speed_before_mps": 9.75238402100968,
+        "trajectory_speed_after_mps": 3.4038315369714636,
+        "trajectory_speed_delta_ratio": 0.6509744151134177,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 4962020,
+      "timestamp_utc": "2022-12-18 16:22:12.025000",
+      "confidence_score": 0.6084019418400373,
+      "metadata": {
+        "distance_m": 0.19579902907998134,
+        "joint": "r_eye",
+        "player_id": "player_id=430707;jersey_number=5;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 16:22:12.025000",
+        "ball_y": -29.689802478991375,
+        "sideline_distance_m": 20.310197521008625,
+        "trajectory_angle_deg": 164.79605868651353,
+        "trajectory_speed_before_mps": 14.643103021696932,
+        "trajectory_speed_after_mps": 8.602138472816952,
+        "trajectory_speed_delta_ratio": 0.4125467491370498,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 5013240,
+      "timestamp_utc": "2022-12-18 16:23:03.245000",
+      "confidence_score": 0.5562390791490825,
+      "metadata": {
+        "distance_m": 0.22188046042545875,
+        "joint": "r_eye",
+        "player_id": "player_id=308322;jersey_number=3;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 16:23:03.245000",
+        "ball_y": -21.15706712502474,
+        "sideline_distance_m": 28.84293287497526,
+        "trajectory_angle_deg": 113.37121674600401,
+        "trajectory_speed_before_mps": 7.825127584577476,
+        "trajectory_speed_after_mps": 5.776462177388965,
+        "trajectory_speed_delta_ratio": 0.26180600700060414,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 5021300,
+      "timestamp_utc": "2022-12-18 16:23:11.305000",
+      "confidence_score": 0.6047797888591461,
+      "metadata": {
+        "distance_m": 0.19761010557042696,
+        "joint": "nose",
+        "player_id": "player_id=405893;jersey_number=8;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 16:23:11.305000",
+        "ball_y": -18.02236740906026,
+        "sideline_distance_m": 31.97763259093974,
+        "trajectory_angle_deg": 38.41494296769116,
+        "trajectory_speed_before_mps": 9.533819193732793,
+        "trajectory_speed_after_mps": 1.6830134702636184,
+        "trajectory_speed_delta_ratio": 0.8234691222831272,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 5182560,
+      "timestamp_utc": "2022-12-18 16:25:52.565000",
+      "confidence_score": 0.7100668490368458,
+      "metadata": {
+        "distance_m": 0.14496657548157713,
+        "joint": "nose",
+        "player_id": "player_id=430707;jersey_number=5;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 16:25:52.565000",
+        "ball_y": -22.47048689515391,
+        "sideline_distance_m": 27.52951310484609,
+        "trajectory_angle_deg": 32.73264441800349,
+        "trajectory_speed_before_mps": 13.405691877133776,
+        "trajectory_speed_after_mps": 4.084230217189517,
+        "trajectory_speed_delta_ratio": 0.6953361113605758,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 5241760,
+      "timestamp_utc": "2022-12-18 16:26:51.765000",
+      "confidence_score": 0.5745900404006581,
+      "metadata": {
+        "distance_m": 0.21270497979967098,
+        "joint": "nose",
+        "player_id": "player_id=308322;jersey_number=3;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 16:26:51.765000",
+        "ball_y": -24.773066528336372,
+        "sideline_distance_m": 25.226933471663628,
+        "trajectory_angle_deg": 107.75646418281542,
+        "trajectory_speed_before_mps": 3.740959465037034,
+        "trajectory_speed_after_mps": 1.0501412781795258,
+        "trajectory_speed_delta_ratio": 0.719285576870283,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 5274200,
+      "timestamp_utc": "2022-12-18 16:27:24.205000",
+      "confidence_score": 0.5673734597870632,
+      "metadata": {
+        "distance_m": 0.2163132701064684,
+        "joint": "l_ear",
+        "player_id": "player_id=308322;jersey_number=3;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 16:27:24.205000",
+        "ball_y": -21.772972456479593,
+        "sideline_distance_m": 28.227027543520407,
+        "trajectory_angle_deg": 152.55692124193365,
+        "trajectory_speed_before_mps": 15.862743193185254,
+        "trajectory_speed_after_mps": 21.719451416025752,
+        "trajectory_speed_delta_ratio": 0.3692115639466811,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 5313900,
+      "timestamp_utc": "2022-12-18 16:28:03.905000",
+      "confidence_score": 0.6287859653367129,
+      "metadata": {
+        "distance_m": 0.1856070173316435,
+        "joint": "l_eye",
+        "player_id": "player_id=310116;jersey_number=19;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 16:28:03.905000",
+        "ball_y": -15.489024290482313,
+        "sideline_distance_m": 34.51097570951769,
+        "trajectory_angle_deg": 148.3701673409135,
+        "trajectory_speed_before_mps": 7.653893829380071,
+        "trajectory_speed_after_mps": 11.498435870507393,
+        "trajectory_speed_delta_ratio": 0.5022988464211178,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 5315520,
+      "timestamp_utc": "2022-12-18 16:28:05.525000",
+      "confidence_score": 0.809883514614081,
+      "metadata": {
+        "distance_m": 0.09505824269295945,
+        "joint": "l_eye",
+        "player_id": "player_id=405893;jersey_number=8;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 16:28:05.525000",
+        "ball_y": -11.954213354373053,
+        "sideline_distance_m": 38.04578664562695,
+        "trajectory_angle_deg": 112.99487147405712,
+        "trajectory_speed_before_mps": 9.573739066135845,
+        "trajectory_speed_after_mps": 13.833182941050552,
+        "trajectory_speed_delta_ratio": 0.44490912542009614,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 5334940,
+      "timestamp_utc": "2022-12-18 16:28:24.945000",
+      "confidence_score": 0.662484547902036,
+      "metadata": {
+        "distance_m": 0.16875772604898198,
+        "joint": "r_ear",
+        "player_id": "player_id=402925;jersey_number=26;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 16:28:24.945000",
+        "ball_y": 19.662177944761762,
+        "sideline_distance_m": 30.337822055238238,
+        "trajectory_angle_deg": 131.62034486764833,
+        "trajectory_speed_before_mps": 13.534362306945162,
+        "trajectory_speed_after_mps": 4.987124041091567,
+        "trajectory_speed_delta_ratio": 0.6315213138241155,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 5336720,
+      "timestamp_utc": "2022-12-18 16:28:26.725000",
+      "confidence_score": 0.677144916605394,
+      "metadata": {
+        "distance_m": 0.16142754169730303,
+        "joint": "r_eye",
+        "player_id": "player_id=428882;jersey_number=7;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 16:28:26.725000",
+        "ball_y": 21.562418566966453,
+        "sideline_distance_m": 28.437581433033547,
+        "trajectory_angle_deg": 104.13764885515592,
+        "trajectory_speed_before_mps": 4.472769324171461,
+        "trajectory_speed_after_mps": 12.384936829713977,
+        "trajectory_speed_delta_ratio": 1.7689639085083317,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 5368280,
+      "timestamp_utc": "2022-12-18 16:28:58.285000",
+      "confidence_score": 0.7842201975680123,
+      "metadata": {
+        "distance_m": 0.10788990121599382,
+        "joint": "nose",
+        "player_id": "player_id=405893;jersey_number=8;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 16:28:58.285000",
+        "ball_y": -20.14219927089,
+        "sideline_distance_m": 29.85780072911,
+        "trajectory_angle_deg": 135.70054002975735,
+        "trajectory_speed_before_mps": 12.116015900213656,
+        "trajectory_speed_after_mps": 5.460082142415153,
+        "trajectory_speed_delta_ratio": 0.5493500349137979,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 5424100,
+      "timestamp_utc": "2022-12-18 16:29:54.105000",
+      "confidence_score": 0.5660274563431396,
+      "metadata": {
+        "distance_m": 0.21698627182843022,
+        "joint": "r_ear",
+        "player_id": "player_id=430696;jersey_number=12;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 16:29:54.105000",
+        "ball_y": 4.810090257273643,
+        "sideline_distance_m": 45.18990974272636,
+        "trajectory_angle_deg": 122.40604833306084,
+        "trajectory_speed_before_mps": 17.548943879844646,
+        "trajectory_speed_after_mps": 11.019991030121922,
+        "trajectory_speed_delta_ratio": 0.3720424940911329,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 5474760,
+      "timestamp_utc": "2022-12-18 16:30:44.765000",
+      "confidence_score": 0.7239581905226091,
+      "metadata": {
+        "distance_m": 0.1380209047386954,
+        "joint": "l_eye",
+        "player_id": "player_id=405893;jersey_number=8;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 16:30:44.765000",
+        "ball_y": -13.26961910266539,
+        "sideline_distance_m": 36.73038089733461,
+        "trajectory_angle_deg": 97.60895525896164,
+        "trajectory_speed_before_mps": 14.211309487917436,
+        "trajectory_speed_after_mps": 17.94223584196428,
+        "trajectory_speed_delta_ratio": 0.26253220065461985,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 5477620,
+      "timestamp_utc": "2022-12-18 16:30:47.625000",
+      "confidence_score": 0.8163770502828286,
+      "metadata": {
+        "distance_m": 0.0918114748585857,
+        "joint": "neck",
+        "player_id": "player_id=428882;jersey_number=7;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 16:30:47.625000",
+        "ball_y": 1.7999148532221123,
+        "sideline_distance_m": 48.20008514677789,
+        "trajectory_angle_deg": 67.20758316847039,
+        "trajectory_speed_before_mps": 11.525676629303998,
+        "trajectory_speed_after_mps": 7.249419073445518,
+        "trajectory_speed_delta_ratio": 0.37102008787806073,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 5480320,
+      "timestamp_utc": "2022-12-18 16:30:50.325000",
+      "confidence_score": 0.5389917579368497,
+      "metadata": {
+        "distance_m": 0.2305041210315751,
+        "joint": "neck",
+        "player_id": "player_id=389867;jersey_number=10;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 16:30:50.325000",
+        "ball_y": 18.925190466181313,
+        "sideline_distance_m": 31.074809533818687,
+        "trajectory_angle_deg": 69.82745398889914,
+        "trajectory_speed_before_mps": 6.368526508239594,
+        "trajectory_speed_after_mps": 2.2041646382796496,
+        "trajectory_speed_delta_ratio": 0.6538972342459588,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 5579500,
+      "timestamp_utc": "2022-12-18 16:32:29.505000",
+      "confidence_score": 0.6623084726097752,
+      "metadata": {
+        "distance_m": 0.16884576369511237,
+        "joint": "r_eye",
+        "player_id": "player_id=431196;jersey_number=13;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 16:32:29.505000",
+        "ball_y": 21.84459670604896,
+        "sideline_distance_m": 28.15540329395104,
+        "trajectory_angle_deg": 163.83783807939247,
+        "trajectory_speed_before_mps": 15.377245183735976,
+        "trajectory_speed_after_mps": 9.839668408489558,
+        "trajectory_speed_delta_ratio": 0.36011500818776937,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 5788160,
+      "timestamp_utc": "2022-12-18 16:35:58.165000",
+      "confidence_score": 0.6849100648399866,
+      "metadata": {
+        "distance_m": 0.15754496758000666,
+        "joint": "nose",
+        "player_id": "player_id=448252;jersey_number=24;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 16:35:58.165000",
+        "ball_y": 13.874416146899636,
+        "sideline_distance_m": 36.125583853100366,
+        "trajectory_angle_deg": 52.051249668763504,
+        "trajectory_speed_before_mps": 1.2011382957315904,
+        "trajectory_speed_after_mps": 1.8449314764326346,
+        "trajectory_speed_delta_ratio": 0.5359858918734434,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 6021040,
+      "timestamp_utc": "2022-12-18 16:39:51.045000",
+      "confidence_score": 0.7233044613029501,
+      "metadata": {
+        "distance_m": 0.13834776934852494,
+        "joint": "r_ear",
+        "player_id": "player_id=310116;jersey_number=19;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 16:39:51.045000",
+        "ball_y": -14.566371835010777,
+        "sideline_distance_m": 35.43362816498922,
+        "trajectory_angle_deg": 165.16973954523476,
+        "trajectory_speed_before_mps": 17.192280699676065,
+        "trajectory_speed_after_mps": 10.526597227071523,
+        "trajectory_speed_delta_ratio": 0.38771374136126896,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 6193320,
+      "timestamp_utc": "2022-12-18 16:42:43.325000",
+      "confidence_score": 0.6643922016090866,
+      "metadata": {
+        "distance_m": 0.16780389919545668,
+        "joint": "l_ear",
+        "player_id": "player_id=430707;jersey_number=5;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 16:42:43.325000",
+        "ball_y": -31.11809613362742,
+        "sideline_distance_m": 18.88190386637258,
+        "trajectory_angle_deg": 103.29800995230359,
+        "trajectory_speed_before_mps": 13.80284134548667,
+        "trajectory_speed_after_mps": 9.04773577282476,
+        "trajectory_speed_delta_ratio": 0.34450193649561583,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 6245860,
+      "timestamp_utc": "2022-12-18 16:43:35.865000",
+      "confidence_score": 0.6428796740998409,
+      "metadata": {
+        "distance_m": 0.17856016295007954,
+        "joint": "l_ear",
+        "player_id": "player_id=389867;jersey_number=10;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 16:43:35.865000",
+        "ball_y": 10.210450124010608,
+        "sideline_distance_m": 39.789549875989394,
+        "trajectory_angle_deg": 123.69503821320822,
+        "trajectory_speed_before_mps": 12.962396508880826,
+        "trajectory_speed_after_mps": 7.842141189909313,
+        "trajectory_speed_delta_ratio": 0.3950083856379113,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 6296080,
+      "timestamp_utc": "2022-12-18 16:44:26.085000",
+      "confidence_score": 0.9796715385269502,
+      "metadata": {
+        "distance_m": 0.010164230736524919,
+        "joint": "l_eye",
+        "player_id": "is_home=-1",
+        "ball_timestamp_utc": "2022-12-18 16:44:26.085000",
+        "ball_y": 4.234226010923211,
+        "sideline_distance_m": 45.76577398907679,
+        "trajectory_angle_deg": 120.02013791730278,
+        "trajectory_speed_before_mps": 166.12537737606436,
+        "trajectory_speed_after_mps": 11.88720558326449,
+        "trajectory_speed_delta_ratio": 0.9284443727320784,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 6376780,
+      "timestamp_utc": "2022-12-18 16:45:46.785000",
+      "confidence_score": 0.7048606005591084,
+      "metadata": {
+        "distance_m": 0.1475696997204458,
+        "joint": "nose",
+        "player_id": "player_id=428882;jersey_number=7;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 16:45:46.785000",
+        "ball_y": -2.9108095227117836,
+        "sideline_distance_m": 47.08919047728821,
+        "trajectory_angle_deg": 58.28056260590348,
+        "trajectory_speed_before_mps": 12.961522477287808,
+        "trajectory_speed_after_mps": 5.562989402452116,
+        "trajectory_speed_delta_ratio": 0.5708074099936932,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 6565900,
+      "timestamp_utc": "2022-12-18 16:48:55.905000",
+      "confidence_score": 0.5904030004604017,
+      "metadata": {
+        "distance_m": 0.20479849976979914,
+        "joint": "r_ear",
+        "player_id": "player_id=430628;jersey_number=20;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 16:48:55.905000",
+        "ball_y": -7.598328358589981,
+        "sideline_distance_m": 42.40167164141002,
+        "trajectory_angle_deg": 93.7834573909351,
+        "trajectory_speed_before_mps": 22.85357243880519,
+        "trajectory_speed_after_mps": 14.601329153336312,
+        "trajectory_speed_delta_ratio": 0.3610920484123801,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 6568660,
+      "timestamp_utc": "2022-12-18 16:48:58.665000",
+      "confidence_score": 0.5874117138975399,
+      "metadata": {
+        "distance_m": 0.20629414305123003,
+        "joint": "r_ear",
+        "player_id": "player_id=430696;jersey_number=12;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 16:48:58.665000",
+        "ball_y": 0.2660696464915109,
+        "sideline_distance_m": 49.73393035350849,
+        "trajectory_angle_deg": 115.07081244588974,
+        "trajectory_speed_before_mps": 11.175215762795393,
+        "trajectory_speed_after_mps": 8.034524863302805,
+        "trajectory_speed_delta_ratio": 0.2810407392713256,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 6570940,
+      "timestamp_utc": "2022-12-18 16:49:00.945000",
+      "confidence_score": 0.6567917450847844,
+      "metadata": {
+        "distance_m": 0.17160412745760778,
+        "joint": "l_eye",
+        "player_id": "player_id=430696;jersey_number=12;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 16:49:00.945000",
+        "ball_y": 4.020021490495212,
+        "sideline_distance_m": 45.97997850950479,
+        "trajectory_angle_deg": 114.61891635785281,
+        "trajectory_speed_before_mps": 6.084540232465428,
+        "trajectory_speed_after_mps": 8.798501583425121,
+        "trajectory_speed_delta_ratio": 0.4460421407814422,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 6628360,
+      "timestamp_utc": "2022-12-18 16:49:58.365000",
+      "confidence_score": 0.6275747500364102,
+      "metadata": {
+        "distance_m": 0.18621262498179492,
+        "joint": "r_eye",
+        "player_id": "player_id=402047;jersey_number=14;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 16:49:58.365000",
+        "ball_y": 24.34310901691506,
+        "sideline_distance_m": 25.65689098308494,
+        "trajectory_angle_deg": 156.9514129512534,
+        "trajectory_speed_before_mps": 15.492340191180304,
+        "trajectory_speed_after_mps": 10.642859746228597,
+        "trajectory_speed_delta_ratio": 0.31302439690244394,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 6650740,
+      "timestamp_utc": "2022-12-18 16:50:20.745000",
+      "confidence_score": 0.8529067965412971,
+      "metadata": {
+        "distance_m": 0.07354660172935146,
+        "joint": "r_ear",
+        "player_id": "player_id=402047;jersey_number=14;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 16:50:20.745000",
+        "ball_y": 25.702835505962188,
+        "sideline_distance_m": 24.297164494037812,
+        "trajectory_angle_deg": 72.48935172073742,
+        "trajectory_speed_before_mps": 1.2320138202266975,
+        "trajectory_speed_after_mps": 166.7176327491288,
+        "trajectory_speed_delta_ratio": 134.3212358595554,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 6806240,
+      "timestamp_utc": "2022-12-18 16:52:56.245000",
+      "confidence_score": 0.5785904742065879,
+      "metadata": {
+        "distance_m": 0.21070476289670603,
+        "joint": "nose",
+        "player_id": "player_id=416081;jersey_number=9;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 16:52:56.245000",
+        "ball_y": -11.282251417727313,
+        "sideline_distance_m": 38.71774858227269,
+        "trajectory_angle_deg": 63.36330731256653,
+        "trajectory_speed_before_mps": 16.381827876745966,
+        "trajectory_speed_after_mps": 3.979334612048909,
+        "trajectory_speed_delta_ratio": 0.7570884859742922,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 6880800,
+      "timestamp_utc": "2022-12-18 16:54:10.805000",
+      "confidence_score": 0.767693087499812,
+      "metadata": {
+        "distance_m": 0.116153456250094,
+        "joint": "r_eye",
+        "player_id": "player_id=403109;jersey_number=26;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 16:54:10.805000",
+        "ball_y": 12.643081252546088,
+        "sideline_distance_m": 37.35691874745391,
+        "trajectory_angle_deg": 26.635748552657653,
+        "trajectory_speed_before_mps": 7.202426765598775,
+        "trajectory_speed_after_mps": 4.691075266785745,
+        "trajectory_speed_delta_ratio": 0.3486812959776409,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 6926540,
+      "timestamp_utc": "2022-12-18 16:54:56.545000",
+      "confidence_score": 0.5242454137321745,
+      "metadata": {
+        "distance_m": 0.23787729313391276,
+        "joint": "r_eye",
+        "player_id": "player_id=402925;jersey_number=26;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 16:54:56.545000",
+        "ball_y": 4.397581270555804,
+        "sideline_distance_m": 45.602418729444196,
+        "trajectory_angle_deg": 86.19983931298569,
+        "trajectory_speed_before_mps": 20.60353713099808,
+        "trajectory_speed_after_mps": 14.111771964905817,
+        "trajectory_speed_delta_ratio": 0.31508013040757865,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 7084980,
+      "timestamp_utc": "2022-12-18 16:57:34.985000",
+      "confidence_score": 0.5399125360320212,
+      "metadata": {
+        "distance_m": 0.2300437319839894,
+        "joint": "nose",
+        "player_id": "player_id=229397;jersey_number=10;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 16:57:34.985000",
+        "ball_y": 22.40402287083547,
+        "sideline_distance_m": 27.59597712916453,
+        "trajectory_angle_deg": 53.126482444137466,
+        "trajectory_speed_before_mps": 8.758660191964342,
+        "trajectory_speed_after_mps": 5.4174394859915305,
+        "trajectory_speed_delta_ratio": 0.38147623412062776,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 7169940,
+      "timestamp_utc": "2022-12-18 16:58:59.945000",
+      "confidence_score": 0.5037689308523587,
+      "metadata": {
+        "distance_m": 0.24811553457382066,
+        "joint": "r_eye",
+        "player_id": "player_id=448252;jersey_number=24;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 16:58:59.945000",
+        "ball_y": 10.641550460783485,
+        "sideline_distance_m": 39.358449539216515,
+        "trajectory_angle_deg": 114.44286780609163,
+        "trajectory_speed_before_mps": 8.6955213117178,
+        "trajectory_speed_after_mps": 12.369047343645097,
+        "trajectory_speed_delta_ratio": 0.422461851364446,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 7239660,
+      "timestamp_utc": "2022-12-18 17:00:09.665000",
+      "confidence_score": 0.5873492740558817,
+      "metadata": {
+        "distance_m": 0.2063253629720592,
+        "joint": "l_eye",
+        "player_id": "player_id=403109;jersey_number=26;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 17:00:09.665000",
+        "ball_y": -7.428099858229172,
+        "sideline_distance_m": 42.571900141770826,
+        "trajectory_angle_deg": 75.01928278857429,
+        "trajectory_speed_before_mps": 17.89002714715294,
+        "trajectory_speed_after_mps": 13.231023800762191,
+        "trajectory_speed_delta_ratio": 0.26042461020704444,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 7301240,
+      "timestamp_utc": "2022-12-18 17:01:11.245000",
+      "confidence_score": 0.5106415830593487,
+      "metadata": {
+        "distance_m": 0.24467920847032568,
+        "joint": "l_ear",
+        "player_id": "player_id=430691;jersey_number=25;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 17:01:11.245000",
+        "ball_y": -4.137667262465214,
+        "sideline_distance_m": 45.862332737534786,
+        "trajectory_angle_deg": 78.84809465003627,
+        "trajectory_speed_before_mps": 3.6111608123105654,
+        "trajectory_speed_after_mps": 7.519519798770474,
+        "trajectory_speed_delta_ratio": 1.082299900114164,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 7303440,
+      "timestamp_utc": "2022-12-18 17:01:13.445000",
+      "confidence_score": 0.6551247344442035,
+      "metadata": {
+        "distance_m": 0.17243763277789825,
+        "joint": "r_eye",
+        "player_id": "player_id=428882;jersey_number=7;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 17:01:13.445000",
+        "ball_y": 5.440235442961107,
+        "sideline_distance_m": 44.55976455703889,
+        "trajectory_angle_deg": 104.93310643231244,
+        "trajectory_speed_before_mps": 4.254330344607734,
+        "trajectory_speed_after_mps": 8.260162638056814,
+        "trajectory_speed_delta_ratio": 0.941589385160553,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 7471420,
+      "timestamp_utc": "2022-12-18 17:04:01.425000",
+      "confidence_score": 0.7430444007183815,
+      "metadata": {
+        "distance_m": 0.12847779964080924,
+        "joint": "neck",
+        "player_id": "player_id=297105;jersey_number=1;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 17:04:01.425000",
+        "ball_y": -29.266925589700666,
+        "sideline_distance_m": 20.733074410299334,
+        "trajectory_angle_deg": 79.61663277074189,
+        "trajectory_speed_before_mps": 143.7370696678668,
+        "trajectory_speed_after_mps": 7.125130081606825,
+        "trajectory_speed_delta_ratio": 0.9504294188126219,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 7628760,
+      "timestamp_utc": "2022-12-18 17:06:38.765000",
+      "confidence_score": 0.6084729508901002,
+      "metadata": {
+        "distance_m": 0.19576352455494989,
+        "joint": "r_eye",
+        "player_id": "player_id=308322;jersey_number=3;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 17:06:38.765000",
+        "ball_y": 30.515483013077574,
+        "sideline_distance_m": 19.484516986922426,
+        "trajectory_angle_deg": 77.65304734698258,
+        "trajectory_speed_before_mps": 13.682713440667941,
+        "trajectory_speed_after_mps": 8.709550896833536,
+        "trajectory_speed_delta_ratio": 0.36346318041369674,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 7645420,
+      "timestamp_utc": "2022-12-18 17:06:55.425000",
+      "confidence_score": 0.5753025398535796,
+      "metadata": {
+        "distance_m": 0.21234873007321023,
+        "joint": "nose",
+        "player_id": "player_id=431196;jersey_number=13;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 17:06:55.425000",
+        "ball_y": -1.324840266604727,
+        "sideline_distance_m": 48.675159733395276,
+        "trajectory_angle_deg": 156.24917455552742,
+        "trajectory_speed_before_mps": 11.052278103635548,
+        "trajectory_speed_after_mps": 8.284298351089003,
+        "trajectory_speed_delta_ratio": 0.25044427280888293,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 7699980,
+      "timestamp_utc": "2022-12-18 17:07:49.985000",
+      "confidence_score": 0.8200496832836862,
+      "metadata": {
+        "distance_m": 0.08997515835815689,
+        "joint": "r_eye",
+        "player_id": "player_id=403109;jersey_number=26;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 17:07:49.985000",
+        "ball_y": -28.361434210260022,
+        "sideline_distance_m": 21.638565789739978,
+        "trajectory_angle_deg": 85.24715802868783,
+        "trajectory_speed_before_mps": 2.574432785064975,
+        "trajectory_speed_after_mps": 190.44042206808294,
+        "trajectory_speed_delta_ratio": 72.97374022459728,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 7832800,
+      "timestamp_utc": "2022-12-18 17:10:02.805000",
+      "confidence_score": 0.6624599096966416,
+      "metadata": {
+        "distance_m": 0.1687700451516792,
+        "joint": "r_eye",
+        "player_id": "player_id=310116;jersey_number=19;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 17:10:02.805000",
+        "ball_y": -3.7254178085920486,
+        "sideline_distance_m": 46.27458219140795,
+        "trajectory_angle_deg": 142.362779851526,
+        "trajectory_speed_before_mps": 8.45448992125616,
+        "trajectory_speed_after_mps": 11.103437744630439,
+        "trajectory_speed_delta_ratio": 0.31331846723411794,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 7885700,
+      "timestamp_utc": "2022-12-18 17:10:55.705000",
+      "confidence_score": 0.7406533030971625,
+      "metadata": {
+        "distance_m": 0.12967334845141873,
+        "joint": "l_eye",
+        "player_id": "player_id=430707;jersey_number=5;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 17:10:55.705000",
+        "ball_y": 27.10896754440391,
+        "sideline_distance_m": 22.89103245559609,
+        "trajectory_angle_deg": 101.36479904278202,
+        "trajectory_speed_before_mps": 14.726799977063862,
+        "trajectory_speed_after_mps": 8.674104136766111,
+        "trajectory_speed_delta_ratio": 0.4109987132115921,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 8076980,
+      "timestamp_utc": "2022-12-18 17:14:06.985000",
+      "confidence_score": 0.7048752186170761,
+      "metadata": {
+        "distance_m": 0.14756239069146193,
+        "joint": "l_eye",
+        "player_id": "player_id=310116;jersey_number=19;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 17:14:06.985000",
+        "ball_y": 8.633034348228849,
+        "sideline_distance_m": 41.36696565177115,
+        "trajectory_angle_deg": 87.49535213097815,
+        "trajectory_speed_before_mps": 8.172506953289973,
+        "trajectory_speed_after_mps": 11.271247942262145,
+        "trajectory_speed_delta_ratio": 0.37916651606209073,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 8085180,
+      "timestamp_utc": "2022-12-18 17:14:15.185000",
+      "confidence_score": 0.6518018984302805,
+      "metadata": {
+        "distance_m": 0.17409905078485974,
+        "joint": "l_ear",
+        "player_id": "player_id=431196;jersey_number=13;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 17:14:15.185000",
+        "ball_y": 2.6209181674253346,
+        "sideline_distance_m": 47.37908183257466,
+        "trajectory_angle_deg": 92.31901710079501,
+        "trajectory_speed_before_mps": 15.029098183464813,
+        "trajectory_speed_after_mps": 10.40755925744523,
+        "trajectory_speed_delta_ratio": 0.3075060705308488,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 8209080,
+      "timestamp_utc": "2022-12-18 17:16:19.085000",
+      "confidence_score": 0.7038465655963855,
+      "metadata": {
+        "distance_m": 0.1480767172018073,
+        "joint": "l_ear",
+        "player_id": "player_id=229397;jersey_number=10;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 17:16:19.085000",
+        "ball_y": -18.259967277550793,
+        "sideline_distance_m": 31.740032722449207,
+        "trajectory_angle_deg": 48.86969726670402,
+        "trajectory_speed_before_mps": 4.570424170922194,
+        "trajectory_speed_after_mps": 8.36476004364224,
+        "trajectory_speed_delta_ratio": 0.8301933761116197,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 8232500,
+      "timestamp_utc": "2022-12-18 17:16:42.505000",
+      "confidence_score": 0.6398904780846701,
+      "metadata": {
+        "distance_m": 0.18005476095766493,
+        "joint": "l_ear",
+        "player_id": "player_id=448252;jersey_number=24;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 17:16:42.505000",
+        "ball_y": -7.766172164707108,
+        "sideline_distance_m": 42.23382783529289,
+        "trajectory_angle_deg": 70.22802623529272,
+        "trajectory_speed_before_mps": 20.272695768100053,
+        "trajectory_speed_after_mps": 14.689448928828607,
+        "trajectory_speed_delta_ratio": 0.27540722275608365,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 8241300,
+      "timestamp_utc": "2022-12-18 17:16:51.305000",
+      "confidence_score": 0.8272977801306166,
+      "metadata": {
+        "distance_m": 0.08635110993469171,
+        "joint": "l_ear",
+        "player_id": "player_id=401204;jersey_number=8;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 17:16:51.305000",
+        "ball_y": 15.056649622231546,
+        "sideline_distance_m": 34.94335037776845,
+        "trajectory_angle_deg": 109.52634001277737,
+        "trajectory_speed_before_mps": 4.405357442370222,
+        "trajectory_speed_after_mps": 9.351409139939758,
+        "trajectory_speed_delta_ratio": 1.1227356150488446,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 8249460,
+      "timestamp_utc": "2022-12-18 17:16:59.465000",
+      "confidence_score": 0.6684598659532828,
+      "metadata": {
+        "distance_m": 0.16577006702335864,
+        "joint": "r_ear",
+        "player_id": "player_id=229397;jersey_number=10;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 17:16:59.465000",
+        "ball_y": 7.539821453251201,
+        "sideline_distance_m": 42.4601785467488,
+        "trajectory_angle_deg": 27.280019369824156,
+        "trajectory_speed_before_mps": 2.973133393214843,
+        "trajectory_speed_after_mps": 3.918337201942568,
+        "trajectory_speed_delta_ratio": 0.31791503566063617,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 8315060,
+      "timestamp_utc": "2022-12-18 17:18:05.065000",
+      "confidence_score": 0.5646418601513757,
+      "metadata": {
+        "distance_m": 0.21767906992431213,
+        "joint": "l_eye",
+        "player_id": "player_id=448252;jersey_number=24;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 17:18:05.065000",
+        "ball_y": -12.712552346403927,
+        "sideline_distance_m": 37.287447653596075,
+        "trajectory_angle_deg": 34.907052337771596,
+        "trajectory_speed_before_mps": 0.9638613215254214,
+        "trajectory_speed_after_mps": 2.1029437003690634,
+        "trajectory_speed_delta_ratio": 1.1817907342115492,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 8396180,
+      "timestamp_utc": "2022-12-18 17:19:26.185000",
+      "confidence_score": 0.5836617429599993,
+      "metadata": {
+        "distance_m": 0.20816912852000036,
+        "joint": "r_eye",
+        "player_id": "player_id=430707;jersey_number=5;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 17:19:26.185000",
+        "ball_y": 18.2505337727619,
+        "sideline_distance_m": 31.7494662272381,
+        "trajectory_angle_deg": 142.63925333612056,
+        "trajectory_speed_before_mps": 15.674617736469235,
+        "trajectory_speed_after_mps": 10.959882496150792,
+        "trajectory_speed_delta_ratio": 0.3007878928587164,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 8456620,
+      "timestamp_utc": "2022-12-18 17:20:26.625000",
+      "confidence_score": 0.7253093362872338,
+      "metadata": {
+        "distance_m": 0.13734533185638306,
+        "joint": "l_ear",
+        "player_id": "player_id=430628;jersey_number=20;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 17:20:26.625000",
+        "ball_y": -10.430204715576078,
+        "sideline_distance_m": 39.56979528442392,
+        "trajectory_angle_deg": 173.158078748567,
+        "trajectory_speed_before_mps": 14.487110476425032,
+        "trajectory_speed_after_mps": 10.385331219981415,
+        "trajectory_speed_delta_ratio": 0.2831330142141505,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 8588600,
+      "timestamp_utc": "2022-12-18 17:22:38.605000",
+      "confidence_score": 0.9102245960279689,
+      "metadata": {
+        "distance_m": 0.044887701986015556,
+        "joint": "nose",
+        "player_id": "is_home=-1",
+        "ball_timestamp_utc": "2022-12-18 17:22:38.605000",
+        "ball_y": -30.555333944298486,
+        "sideline_distance_m": 19.444666055701514,
+        "trajectory_angle_deg": 137.36538298229218,
+        "trajectory_speed_before_mps": 1.4676504899758105,
+        "trajectory_speed_after_mps": 7.836071269020921,
+        "trajectory_speed_delta_ratio": 4.339194394402494,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9069380,
+      "timestamp_utc": "2022-12-18 17:30:39.385000",
+      "confidence_score": 0.5729968197532773,
+      "metadata": {
+        "distance_m": 0.2135015901233613,
+        "joint": "l_eye",
+        "player_id": "player_id=403109;jersey_number=26;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 17:30:39.385000",
+        "ball_y": 24.592505755214248,
+        "sideline_distance_m": 25.407494244785752,
+        "trajectory_angle_deg": 88.07175191384901,
+        "trajectory_speed_before_mps": 15.379908628735159,
+        "trajectory_speed_after_mps": 11.029636809380202,
+        "trajectory_speed_delta_ratio": 0.28285420442791814,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9075700,
+      "timestamp_utc": "2022-12-18 17:30:45.705000",
+      "confidence_score": 0.6572303666843948,
+      "metadata": {
+        "distance_m": 0.17138481665780256,
+        "joint": "l_ear",
+        "player_id": "player_id=402926;jersey_number=4;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 17:30:45.705000",
+        "ball_y": 30.49575188749117,
+        "sideline_distance_m": 19.50424811250883,
+        "trajectory_angle_deg": 58.83908515134991,
+        "trajectory_speed_before_mps": 16.74514972897228,
+        "trajectory_speed_after_mps": 4.183707432166703,
+        "trajectory_speed_delta_ratio": 0.7501540744704064,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9077960,
+      "timestamp_utc": "2022-12-18 17:30:47.965000",
+      "confidence_score": 0.5602957786070009,
+      "metadata": {
+        "distance_m": 0.21985211069649954,
+        "joint": "r_eye",
+        "player_id": "player_id=403109;jersey_number=26;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 17:30:47.965000",
+        "ball_y": 31.827381551740874,
+        "sideline_distance_m": 18.172618448259126,
+        "trajectory_angle_deg": 109.72697518818904,
+        "trajectory_speed_before_mps": 8.61136831500299,
+        "trajectory_speed_after_mps": 11.504078293286787,
+        "trajectory_speed_delta_ratio": 0.335917576913303,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9084820,
+      "timestamp_utc": "2022-12-18 17:30:54.825000",
+      "confidence_score": 0.5161777974985678,
+      "metadata": {
+        "distance_m": 0.24191110125071608,
+        "joint": "nose",
+        "player_id": "player_id=448252;jersey_number=24;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 17:30:54.825000",
+        "ball_y": 21.36399186102382,
+        "sideline_distance_m": 28.63600813897618,
+        "trajectory_angle_deg": 42.883041986225905,
+        "trajectory_speed_before_mps": 15.626189418469183,
+        "trajectory_speed_after_mps": 6.483866695580323,
+        "trajectory_speed_delta_ratio": 0.585064117556594,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9096540,
+      "timestamp_utc": "2022-12-18 17:31:06.545000",
+      "confidence_score": 0.661856797780539,
+      "metadata": {
+        "distance_m": 0.1690716011097305,
+        "joint": "r_eye",
+        "player_id": "player_id=389876;jersey_number=18;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 17:31:06.545000",
+        "ball_y": 14.514723604822297,
+        "sideline_distance_m": 35.485276395177706,
+        "trajectory_angle_deg": 124.84619275892071,
+        "trajectory_speed_before_mps": 2.9269439823960073,
+        "trajectory_speed_after_mps": 10.62577972067999,
+        "trajectory_speed_delta_ratio": 2.6303324507022805,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9190100,
+      "timestamp_utc": "2022-12-18 17:32:40.105000",
+      "confidence_score": 0.6694100120703241,
+      "metadata": {
+        "distance_m": 0.16529499396483796,
+        "joint": "neck",
+        "player_id": "player_id=402920;jersey_number=22;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 17:32:40.105000",
+        "ball_y": -26.802851880469433,
+        "sideline_distance_m": 23.197148119530567,
+        "trajectory_angle_deg": 125.21334326171022,
+        "trajectory_speed_before_mps": 5.161397594629642,
+        "trajectory_speed_after_mps": 2.8840108510242755,
+        "trajectory_speed_delta_ratio": 0.44123451097333677,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9226420,
+      "timestamp_utc": "2022-12-18 17:33:16.425000",
+      "confidence_score": 0.5085971810072376,
+      "metadata": {
+        "distance_m": 0.24570140949638117,
+        "joint": "r_eye",
+        "player_id": "player_id=297105;jersey_number=1;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 17:33:16.425000",
+        "ball_y": 11.916735089934024,
+        "sideline_distance_m": 38.08326491006598,
+        "trajectory_angle_deg": 113.72058247282727,
+        "trajectory_speed_before_mps": 11.90928495011531,
+        "trajectory_speed_after_mps": 163.90731581382488,
+        "trajectory_speed_delta_ratio": 12.762985477330263,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9276540,
+      "timestamp_utc": "2022-12-18 17:34:06.545000",
+      "confidence_score": 0.5575684805682005,
+      "metadata": {
+        "distance_m": 0.22121575971589974,
+        "joint": "nose",
+        "player_id": "player_id=419162;jersey_number=13;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 17:34:06.545000",
+        "ball_y": -2.2850234847577635,
+        "sideline_distance_m": 47.714976515242235,
+        "trajectory_angle_deg": 28.940326731419084,
+        "trajectory_speed_before_mps": 5.358189708584958,
+        "trajectory_speed_after_mps": 1.6299104695605728,
+        "trajectory_speed_delta_ratio": 0.6958094882401962,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9285360,
+      "timestamp_utc": "2022-12-18 17:34:15.365000",
+      "confidence_score": 0.6001352338499159,
+      "metadata": {
+        "distance_m": 0.19993238307504207,
+        "joint": "l_eye",
+        "player_id": "player_id=419162;jersey_number=13;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 17:34:15.365000",
+        "ball_y": -15.570677098290473,
+        "sideline_distance_m": 34.429322901709526,
+        "trajectory_angle_deg": 98.45565198945131,
+        "trajectory_speed_before_mps": 2.7462340017499667,
+        "trajectory_speed_after_mps": 6.541464277312086,
+        "trajectory_speed_delta_ratio": 1.3819762893998495,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9371540,
+      "timestamp_utc": "2022-12-18 17:35:41.545000",
+      "confidence_score": 0.6823280721310341,
+      "metadata": {
+        "distance_m": 0.15883596393448296,
+        "joint": "nose",
+        "player_id": "player_id=389876;jersey_number=18;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 17:35:41.545000",
+        "ball_y": -1.5151239593821337,
+        "sideline_distance_m": 48.48487604061786,
+        "trajectory_angle_deg": 48.54419236147804,
+        "trajectory_speed_before_mps": 190.09419861956056,
+        "trajectory_speed_after_mps": 1.6053931563517603,
+        "trajectory_speed_delta_ratio": 0.9915547493400119,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9373060,
+      "timestamp_utc": "2022-12-18 17:35:43.065000",
+      "confidence_score": 0.8189940217845673,
+      "metadata": {
+        "distance_m": 0.09050298910771637,
+        "joint": "r_ear",
+        "player_id": "player_id=419162;jersey_number=13;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 17:35:43.065000",
+        "ball_y": 0.9025421306232259,
+        "sideline_distance_m": 49.097457869376775,
+        "trajectory_angle_deg": 25.189829882991443,
+        "trajectory_speed_before_mps": 1.244681737907875,
+        "trajectory_speed_after_mps": 0.6664890249989928,
+        "trajectory_speed_delta_ratio": 0.4645305665693611,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9374800,
+      "timestamp_utc": "2022-12-18 17:35:44.805000",
+      "confidence_score": 0.8731012640889819,
+      "metadata": {
+        "distance_m": 0.06344936795550903,
+        "joint": "l_ear",
+        "player_id": "player_id=310116;jersey_number=19;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 17:35:44.805000",
+        "ball_y": 0.3822117413292735,
+        "sideline_distance_m": 49.61778825867073,
+        "trajectory_angle_deg": 113.95968424222393,
+        "trajectory_speed_before_mps": 2.7798985580312245,
+        "trajectory_speed_after_mps": 208.4248250095935,
+        "trajectory_speed_delta_ratio": 73.97569449340044,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9452720,
+      "timestamp_utc": "2022-12-18 17:37:02.725000",
+      "confidence_score": 0.8016949937467202,
+      "metadata": {
+        "distance_m": 0.09915250312663991,
+        "joint": "nose",
+        "player_id": "is_home=-1",
+        "ball_timestamp_utc": "2022-12-18 17:37:02.725000",
+        "ball_y": 31.414490882832187,
+        "sideline_distance_m": 18.585509117167813,
+        "trajectory_angle_deg": 117.27271237018269,
+        "trajectory_speed_before_mps": 302.0238805856207,
+        "trajectory_speed_after_mps": 4.822254611556486,
+        "trajectory_speed_delta_ratio": 0.9840335320432073,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9464180,
+      "timestamp_utc": "2022-12-18 17:37:14.185000",
+      "confidence_score": 0.9357026044329999,
+      "metadata": {
+        "distance_m": 0.03214869778350003,
+        "joint": "r_ear",
+        "player_id": "is_home=-1",
+        "ball_timestamp_utc": "2022-12-18 17:37:14.185000",
+        "ball_y": 21.995679138095028,
+        "sideline_distance_m": 28.004320861904972,
+        "trajectory_angle_deg": 87.87280681049975,
+        "trajectory_speed_before_mps": 264.70590789448806,
+        "trajectory_speed_after_mps": 2.161745228628862,
+        "trajectory_speed_delta_ratio": 0.9918334077020655,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9775280,
+      "timestamp_utc": "2022-12-18 17:42:25.285000",
+      "confidence_score": 0.6208958362808477,
+      "metadata": {
+        "distance_m": 0.1895520818595762,
+        "joint": "nose",
+        "player_id": "player_id=419166;jersey_number=24;team_id=43946;is_home=0",
+        "ball_timestamp_utc": "2022-12-18 17:42:25.285000",
+        "ball_y": -4.7017107291953115,
+        "sideline_distance_m": 45.29828927080469,
+        "trajectory_angle_deg": 59.50174568326041,
+        "trajectory_speed_before_mps": 2.6073074895003057,
+        "trajectory_speed_after_mps": 3.7145421017454074,
+        "trajectory_speed_delta_ratio": 0.424665911751477,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9780040,
+      "timestamp_utc": "2022-12-18 17:42:30.045000",
+      "confidence_score": 0.7252226904809317,
+      "metadata": {
+        "distance_m": 0.13738865475953416,
+        "joint": "r_ear",
+        "player_id": "player_id=431196;jersey_number=13;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 17:42:30.045000",
+        "ball_y": 1.7897204445055834,
+        "sideline_distance_m": 48.21027955549442,
+        "trajectory_angle_deg": 108.55019806455927,
+        "trajectory_speed_before_mps": 7.765411519199921,
+        "trajectory_speed_after_mps": 10.16661562353697,
+        "trajectory_speed_delta_ratio": 0.3092178821946642,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9794540,
+      "timestamp_utc": "2022-12-18 17:42:44.545000",
+      "confidence_score": 0.7899939125512141,
+      "metadata": {
+        "distance_m": 0.10500304372439298,
+        "joint": "neck",
+        "player_id": "player_id=402920;jersey_number=22;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 17:42:44.545000",
+        "ball_y": 1.59508687625625,
+        "sideline_distance_m": 48.40491312374375,
+        "trajectory_angle_deg": 145.43447497393345,
+        "trajectory_speed_before_mps": 13.09805246539779,
+        "trajectory_speed_after_mps": 20.57251302829589,
+        "trajectory_speed_delta_ratio": 0.5706543459528812,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 10245720,
+      "timestamp_utc": "2022-12-18 17:50:15.725000",
+      "confidence_score": 0.50901113511805,
+      "metadata": {
+        "distance_m": 0.24549443244097502,
+        "joint": "neck",
+        "player_id": "player_id=308300;jersey_number=23;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 17:50:15.725000",
+        "ball_y": -1.8500174452044398,
+        "sideline_distance_m": 48.14998255479556,
+        "trajectory_angle_deg": 98.8474233463119,
+        "trajectory_speed_before_mps": 30.263970859931437,
+        "trajectory_speed_after_mps": 8.416009771730733,
+        "trajectory_speed_delta_ratio": 0.7219132343643223,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 10312780,
+      "timestamp_utc": "2022-12-18 17:51:22.785000",
+      "confidence_score": 0.7392638006195339,
+      "metadata": {
+        "distance_m": 0.13036809969023305,
+        "joint": "neck",
+        "player_id": "player_id=308300;jersey_number=23;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 17:51:22.785000",
+        "ball_y": 1.0491796148610097,
+        "sideline_distance_m": 48.95082038513899,
+        "trajectory_angle_deg": 140.746300374532,
+        "trajectory_speed_before_mps": 1.4411815869041906,
+        "trajectory_speed_after_mps": 3.5333396720663335,
+        "trajectory_speed_delta_ratio": 1.4516963748172205,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 10314140,
+      "timestamp_utc": "2022-12-18 17:51:24.145000",
+      "confidence_score": 0.6223981524539487,
+      "metadata": {
+        "distance_m": 0.18880092377302565,
+        "joint": "nose",
+        "player_id": "player_id=308300;jersey_number=23;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 17:51:24.145000",
+        "ball_y": 0.8899131453793262,
+        "sideline_distance_m": 49.110086854620675,
+        "trajectory_angle_deg": 50.35248558448204,
+        "trajectory_speed_before_mps": 1.6679598508579419,
+        "trajectory_speed_after_mps": 2.478219340976403,
+        "trajectory_speed_delta_ratio": 0.4857787732130909,
+        "trajectory_passed": true
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 10315240,
+      "timestamp_utc": "2022-12-18 17:51:25.245000",
+      "confidence_score": 0.6552720080131146,
+      "metadata": {
+        "distance_m": 0.1723639959934427,
+        "joint": "nose",
+        "player_id": "player_id=308300;jersey_number=23;team_id=43922;is_home=1",
+        "ball_timestamp_utc": "2022-12-18 17:51:25.245000",
+        "ball_y": 0.7090065806624646,
+        "sideline_distance_m": 49.29099341933753,
+        "trajectory_angle_deg": 58.287150973549956,
+        "trajectory_speed_before_mps": 1.4076502776725048,
+        "trajectory_speed_after_mps": 2.3699376935100167,
+        "trajectory_speed_delta_ratio": 0.6836125642148964,
+        "trajectory_passed": true
+      }
+    }
+  ]
+}

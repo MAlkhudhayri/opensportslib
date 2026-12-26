@@ -1,0 +1,15 @@
+{
+  "all_skel_b4": {
+    "num_predictions": 19,
+    "mAP_per_delta": {
+      "1s": 0.25,
+      "2s": 0.25,
+      "3s": 0.25,
+      "4s": 0.25,
+      "5s": 0.25
+    },
+    "tight_avg_mAP": 0.25,
+    "recall_at_1s": 0.2413793103448276,
+    "precision_at_1s": 0.3684210526315789
+  }
+}

@@ -1,0 +1,92 @@
+NVIDIA GeForce GTX 1080 Ti
+/ibex/user/alkhudmk/envs/osl/lib/python3.12/site-packages/torch/cuda/__init__.py:228: UserWarning: CUDA initialization: The NVIDIA driver on your system is too old (found version 12080). Please update your GPU driver by downloading and installing a new version from the URL: http://www.nvidia.com/Download/index.aspx Alternatively, go to: https://pytorch.org to install a PyTorch version that has been compiled with your version of the CUDA driver. (Triggered internally at /__w/pytorch/pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+[data] train 56 games, 9888 headers | val 7 games | load 102s
+/ibex/user/alkhudmk/envs/osl/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[train] it 200 loss 0.2188 (209s)
+[train] it 400 loss 0.1610 (295s)
+[train] it 600 loss 0.2250 (382s)
+[train] it 800 loss 0.1135 (469s)
+[train] it 1000 loss 0.1082 (556s)
+[val] it 1000 AP@1s vs pseudo-labels 0.8254
+[train] it 1200 loss 0.1697 (692s)
+[train] it 1400 loss 0.1040 (783s)
+[train] it 1600 loss 0.0882 (873s)
+[train] it 1800 loss 0.1507 (960s)
+[train] it 2000 loss 0.1156 (1046s)
+[val] it 2000 AP@1s vs pseudo-labels 0.8499
+[train] it 2200 loss 0.1441 (1182s)
+[train] it 2400 loss 0.1849 (1269s)
+[train] it 2600 loss 0.0955 (1357s)
+[train] it 2800 loss 0.1151 (1443s)
+[train] it 3000 loss 0.1675 (1530s)
+[val] it 3000 AP@1s vs pseudo-labels 0.8586
+[train] it 3200 loss 0.1208 (1666s)
+[train] it 3400 loss 0.1231 (1755s)
+[train] it 3600 loss 0.0818 (1848s)
+[train] it 3800 loss 0.1036 (1942s)
+[train] it 4000 loss 0.1289 (2030s)
+[val] it 4000 AP@1s vs pseudo-labels 0.8720
+[train] it 4200 loss 0.1146 (2166s)
+[train] it 4400 loss 0.1001 (2252s)
+[train] it 4600 loss 0.1394 (2341s)
+[train] it 4800 loss 0.0765 (2429s)
+[train] it 5000 loss 0.1459 (2523s)
+[val] it 5000 AP@1s vs pseudo-labels 0.8779
+[train] it 5200 loss 0.0958 (2677s)
+[train] it 5400 loss 0.0918 (2771s)
+[train] it 5600 loss 0.0702 (2865s)
+[train] it 5800 loss 0.0856 (2954s)
+[train] it 6000 loss 0.1059 (3040s)
+[val] it 6000 AP@1s vs pseudo-labels 0.8810
+[eval] ground truth headers: 139 total | in play: 105 | excluded: 34
+  0%|          | 0/5 [00:00<?, ?it/s] 80%|████████  | 4/5 [00:00<00:00, 34.84it/s]100%|██████████| 5/5 [00:00<00:00, 34.71it/s]
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 50.51it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+abl_b3_edge_none_s2        1119    82.18%    82.18%    83.03%    83.30%    83.03%      82.74%   100.0%     9.4%
+abl_b3_edge_none_s2@thr     161    82.18%    82.18%    82.18%    82.44%    82.18%      82.23%    97.1%    63.4%
+
+(105 in-play headers of 139 annotated; 50 fps bins)
+[eval] results saved -> runs/abl_b3_edge_none_s2/eval/map_results.json
+{
+ "model": "b3",
+ "protocol": "pseudo",
+ "params": 159489,
+ "iters": 6000,
+ "best_val_iter": 6000,
+ "best_val_ap1s_pseudo": 0.8809625447752686,
+ "val_f1_pseudo": 0.7818930041152263,
+ "threshold": 0.85,
+ "train_time_s": 3089.477074623108,
+ "test": {
+  "abl_b3_edge_none_s2": {
+   "num_predictions": 1119,
+   "mAP_per_delta": {
+    "1s": 0.8217529848009453,
+    "2s": 0.8217529848009453,
+    "3s": 0.8302909584551981,
+    "4s": 0.8329558865347386,
+    "5s": 0.8302909584551981
+   },
+   "tight_avg_mAP": 0.8274087546094051,
+   "recall_at_1s": 1.0,
+   "precision_at_1s": 0.0938337801608579
+  },
+  "abl_b3_edge_none_s2@thr": {
+   "num_predictions": 161,
+   "mAP_per_delta": {
+    "1s": 0.8217529848009453,
+    "2s": 0.8217529848009453,
+    "3s": 0.8217529848009453,
+    "4s": 0.8244179128804858,
+    "5s": 0.8217529848009453
+   },
+   "tight_avg_mAP": 0.8222859704168535,
+   "recall_at_1s": 0.9714285714285714,
+   "precision_at_1s": 0.6335403726708074
+  }
+ }
+}

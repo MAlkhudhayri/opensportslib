@@ -1,0 +1,536 @@
+Tesla P100-PCIE-16GB
+/ibex/user/alkhudmk/envs/osl/lib/python3.12/site-packages/torch/cuda/__init__.py:228: UserWarning: CUDA initialization: The NVIDIA driver on your system is too old (found version 12080). Please update your GPU driver by downloading and installing a new version from the URL: http://www.nvidia.com/Download/index.aspx Alternatively, go to: https://pytorch.org to install a PyTorch version that has been compiled with your version of the CUDA driver. (Triggered internally at /__w/pytorch/pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+[data] train 44 games, 694 headers | val 9 games | load 23s
+/ibex/user/alkhudmk/envs/osl/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[train] it 200 loss 0.3082 (317s)
+[train] it 400 loss 0.1424 (581s)
+[train] it 600 loss 0.1559 (840s)
+[train] it 800 loss 0.1289 (1094s)
+[train] it 1000 loss 0.1791 (1321s)
+[val] it 1000 AP@1s vs pseudo-labels 0.4966
+[train] it 1200 loss 0.1183 (1769s)
+[train] it 1400 loss 0.1508 (2005s)
+[train] it 1600 loss 0.1259 (2245s)
+[train] it 1800 loss 0.0955 (2476s)
+[train] it 2000 loss 0.1552 (2722s)
+[val] it 2000 AP@1s vs pseudo-labels 0.4497
+[train] it 2200 loss 0.0846 (3258s)
+[train] it 2400 loss 0.1326 (3516s)
+[train] it 2600 loss 0.0988 (3774s)
+[train] it 2800 loss 0.0956 (4038s)
+[train] it 3000 loss 0.0717 (4309s)
+[val] it 3000 AP@1s vs pseudo-labels 0.6492
+[train] it 3200 loss 0.0518 (4817s)
+[train] it 3400 loss 0.0748 (5023s)
+[train] it 3600 loss 0.0634 (5228s)
+[train] it 3800 loss 0.0831 (5435s)
+[train] it 4000 loss 0.0853 (5640s)
+[val] it 4000 AP@1s vs pseudo-labels 0.5909
+[train] it 4200 loss 0.0530 (6062s)
+[train] it 4400 loss 0.0641 (6268s)
+[train] it 4600 loss 0.0778 (6473s)
+[train] it 4800 loss 0.0666 (6678s)
+[train] it 5000 loss 0.0670 (6882s)
+[val] it 5000 AP@1s vs pseudo-labels 0.6341
+[train] it 5200 loss 0.0533 (7310s)
+[train] it 5400 loss 0.0728 (7511s)
+[train] it 5600 loss 0.0482 (7709s)
+[train] it 5800 loss 0.0577 (7907s)
+[train] it 6000 loss 0.0551 (8105s)
+[val] it 6000 AP@1s vs pseudo-labels 0.6195
+[test] 133030: 290 peaks, 32 above 0.90
+[test] 133031: 246 peaks, 32 above 0.90
+[test] 133034: 358 peaks, 39 above 0.90
+[test] 133035: 196 peaks, 16 above 0.90
+[test] 133036: 122 peaks, 19 above 0.90
+[test] 133037: 239 peaks, 29 above 0.90
+[test] 133038: 253 peaks, 28 above 0.90
+[test] 133039: 212 peaks, 25 above 0.90
+[test] 133040: 251 peaks, 28 above 0.90
+[test] 133041: 208 peaks, 28 above 0.90
+[eval] ground truth headers: 23 total | in play: 23 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 47.74it/s]100%|██████████| 5/5 [00:00<00:00, 47.65it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+pff_shot_b3_full            290    68.77%    68.77%    68.77%    68.77%    68.77%      68.77%   100.0%     7.9%
+
+(23 in-play headers of 23 annotated; 50 fps bins)
+[eval] results saved -> runs/pff_shot_b3_full/eval/all/133030/map_results.json
+[eval] ground truth headers: 23 total | in play: 23 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 49.03it/s]100%|██████████| 5/5 [00:00<00:00, 48.95it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+pff_shot_b3_full            246    69.84%    69.84%    69.84%    69.84%    69.84%      69.84%    95.7%     8.9%
+
+(23 in-play headers of 23 annotated; 50 fps bins)
+[eval] results saved -> runs/pff_shot_b3_full/eval/all/133031/map_results.json
+[eval] ground truth headers: 30 total | in play: 30 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 45.61it/s]100%|██████████| 5/5 [00:00<00:00, 45.54it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+pff_shot_b3_full            358    58.83%    60.95%    62.31%    62.31%    62.31%      61.34%   100.0%     8.4%
+
+(30 in-play headers of 30 annotated; 50 fps bins)
+[eval] results saved -> runs/pff_shot_b3_full/eval/all/133034/map_results.json
+[eval] ground truth headers: 14 total | in play: 14 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 49.49it/s]100%|██████████| 5/5 [00:00<00:00, 49.41it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+pff_shot_b3_full            196    57.00%    57.00%    57.00%    57.00%    57.00%      57.00%   100.0%     7.1%
+
+(14 in-play headers of 14 annotated; 50 fps bins)
+[eval] results saved -> runs/pff_shot_b3_full/eval/all/133035/map_results.json
+[eval] ground truth headers: 6 total | in play: 6 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 51.90it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+pff_shot_b3_full            122    53.98%    53.98%    55.67%    55.67%    55.67%      54.99%   100.0%     4.9%
+
+(6 in-play headers of 6 annotated; 50 fps bins)
+[eval] results saved -> runs/pff_shot_b3_full/eval/all/133036/map_results.json
+[eval] ground truth headers: 19 total | in play: 19 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 49.32it/s]100%|██████████| 5/5 [00:00<00:00, 49.24it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+pff_shot_b3_full            239    57.08%    59.86%    59.86%    57.53%    59.86%      58.84%   100.0%     7.9%
+
+(19 in-play headers of 19 annotated; 50 fps bins)
+[eval] results saved -> runs/pff_shot_b3_full/eval/all/133037/map_results.json
+[eval] ground truth headers: 19 total | in play: 19 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 49.19it/s]100%|██████████| 5/5 [00:00<00:00, 49.11it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+pff_shot_b3_full            253    50.25%    51.06%    51.06%    51.06%    51.06%      50.90%   100.0%     7.5%
+
+(19 in-play headers of 19 annotated; 50 fps bins)
+[eval] results saved -> runs/pff_shot_b3_full/eval/all/133038/map_results.json
+[eval] ground truth headers: 16 total | in play: 16 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 49.17it/s]100%|██████████| 5/5 [00:00<00:00, 49.09it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+pff_shot_b3_full            212    55.48%    57.96%    57.96%    55.48%    57.96%      56.96%   100.0%     7.5%
+
+(16 in-play headers of 16 annotated; 50 fps bins)
+[eval] results saved -> runs/pff_shot_b3_full/eval/all/133039/map_results.json
+[eval] ground truth headers: 18 total | in play: 18 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 49.38it/s]100%|██████████| 5/5 [00:00<00:00, 49.30it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+pff_shot_b3_full            251    77.46%    77.46%    77.46%    79.02%    79.02%      78.08%   100.0%     7.2%
+
+(18 in-play headers of 18 annotated; 50 fps bins)
+[eval] results saved -> runs/pff_shot_b3_full/eval/all/133040/map_results.json
+[eval] ground truth headers: 18 total | in play: 18 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 49.02it/s]100%|██████████| 5/5 [00:00<00:00, 48.95it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+pff_shot_b3_full            208    68.01%    70.21%    70.21%    70.21%    70.21%      69.77%    94.4%     8.2%
+
+(18 in-play headers of 18 annotated; 50 fps bins)
+[eval] results saved -> runs/pff_shot_b3_full/eval/all/133041/map_results.json
+[eval] ground truth headers: 23 total | in play: 23 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 51.16it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+pff_shot_b3_full             32    54.96%    54.96%    54.96%    54.96%    54.96%      54.96%    69.6%    50.0%
+
+(23 in-play headers of 23 annotated; 50 fps bins)
+[eval] results saved -> runs/pff_shot_b3_full/eval/thr/133030/map_results.json
+[eval] ground truth headers: 23 total | in play: 23 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 51.36it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+pff_shot_b3_full             32    65.77%    65.77%    65.77%    65.77%    65.77%      65.77%    82.6%    59.4%
+
+(23 in-play headers of 23 annotated; 50 fps bins)
+[eval] results saved -> runs/pff_shot_b3_full/eval/thr/133031/map_results.json
+[eval] ground truth headers: 30 total | in play: 30 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 51.03it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+pff_shot_b3_full             39    48.93%    48.93%    49.75%    49.75%    49.75%      49.42%    60.0%    46.2%
+
+(30 in-play headers of 30 annotated; 50 fps bins)
+[eval] results saved -> runs/pff_shot_b3_full/eval/thr/133034/map_results.json
+[eval] ground truth headers: 14 total | in play: 14 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 51.47it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+pff_shot_b3_full             16    40.34%    40.34%    40.34%    40.34%    40.34%      40.34%    50.0%    43.8%
+
+(14 in-play headers of 14 annotated; 50 fps bins)
+[eval] results saved -> runs/pff_shot_b3_full/eval/thr/133035/map_results.json
+[eval] ground truth headers: 6 total | in play: 6 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 52.08it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+pff_shot_b3_full             19    40.91%    40.91%    40.91%    40.91%    40.91%      40.91%    66.7%    21.1%
+
+(6 in-play headers of 6 annotated; 50 fps bins)
+[eval] results saved -> runs/pff_shot_b3_full/eval/thr/133036/map_results.json
+[eval] ground truth headers: 19 total | in play: 19 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 51.49it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+pff_shot_b3_full             29    46.30%    46.30%    46.30%    46.30%    46.30%      46.30%    78.9%    51.7%
+
+(19 in-play headers of 19 annotated; 50 fps bins)
+[eval] results saved -> runs/pff_shot_b3_full/eval/thr/133037/map_results.json
+[eval] ground truth headers: 19 total | in play: 19 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 51.60it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+pff_shot_b3_full             28    43.70%    43.70%    43.70%    43.70%    43.70%      43.70%    68.4%    46.4%
+
+(19 in-play headers of 19 annotated; 50 fps bins)
+[eval] results saved -> runs/pff_shot_b3_full/eval/thr/133038/map_results.json
+[eval] ground truth headers: 16 total | in play: 16 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 52.30it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+pff_shot_b3_full             25    51.52%    51.52%    51.52%    51.52%    51.52%      51.52%    87.5%    56.0%
+
+(16 in-play headers of 16 annotated; 50 fps bins)
+[eval] results saved -> runs/pff_shot_b3_full/eval/thr/133039/map_results.json
+[eval] ground truth headers: 18 total | in play: 18 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 51.84it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+pff_shot_b3_full             28    71.34%    71.34%    71.34%    71.34%    71.34%      71.34%    83.3%    53.6%
+
+(18 in-play headers of 18 annotated; 50 fps bins)
+[eval] results saved -> runs/pff_shot_b3_full/eval/thr/133040/map_results.json
+[eval] ground truth headers: 18 total | in play: 18 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 51.34it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+pff_shot_b3_full             28    61.90%    61.90%    61.90%    61.90%    61.90%      61.90%    77.8%    50.0%
+
+(18 in-play headers of 18 annotated; 50 fps bins)
+[eval] results saved -> runs/pff_shot_b3_full/eval/thr/133041/map_results.json
+[test:all] mean tight 62.6 +- 8.1 | pooled AP 62.1 R 98.9 P 7.7
+[test:thr] mean tight 52.6 +- 10.2 | pooled AP 52.9 R 72.6 P 48.9
+{
+ "model": "b3",
+ "protocol": "pff",
+ "label": "SHOT",
+ "params": 159489,
+ "iters": 6000,
+ "best_val_iter": 3000,
+ "best_val_ap1s_pseudo": 0.6491960806170235,
+ "val_f1_pseudo": 0.5714285714285714,
+ "threshold": 0.9,
+ "train_time_s": 8315.877623558044,
+ "test": {
+  "all": {
+   "per_game": {
+    "133030": {
+     "num_predictions": 290,
+     "mAP_per_delta": {
+      "1s": 0.6877218246045546,
+      "2s": 0.6877218246045546,
+      "3s": 0.6877218246045546,
+      "4s": 0.6877218246045546,
+      "5s": 0.6877218246045546
+     },
+     "tight_avg_mAP": 0.6877218246045546,
+     "recall_at_1s": 1.0,
+     "precision_at_1s": 0.07931034482758621
+    },
+    "133031": {
+     "num_predictions": 246,
+     "mAP_per_delta": {
+      "1s": 0.6983576326060884,
+      "2s": 0.6983576326060884,
+      "3s": 0.6983576326060884,
+      "4s": 0.6983576326060884,
+      "5s": 0.6983576326060884
+     },
+     "tight_avg_mAP": 0.6983576326060884,
+     "recall_at_1s": 0.9565217391304348,
+     "precision_at_1s": 0.08943089430894309
+    },
+    "133034": {
+     "num_predictions": 358,
+     "mAP_per_delta": {
+      "1s": 0.588318715023441,
+      "2s": 0.6095013869455461,
+      "3s": 0.6230792550639818,
+      "4s": 0.6230792550639818,
+      "5s": 0.6230792550639818
+     },
+     "tight_avg_mAP": 0.6134115734321864,
+     "recall_at_1s": 1.0,
+     "precision_at_1s": 0.08379888268156424
+    },
+    "133035": {
+     "num_predictions": 196,
+     "mAP_per_delta": {
+      "1s": 0.569963924963925,
+      "2s": 0.569963924963925,
+      "3s": 0.569963924963925,
+      "4s": 0.569963924963925,
+      "5s": 0.569963924963925
+     },
+     "tight_avg_mAP": 0.569963924963925,
+     "recall_at_1s": 1.0,
+     "precision_at_1s": 0.07142857142857142
+    },
+    "133036": {
+     "num_predictions": 122,
+     "mAP_per_delta": {
+      "1s": 0.5397820570234362,
+      "2s": 0.5397820570234362,
+      "3s": 0.5567099567099565,
+      "4s": 0.5567099567099565,
+      "5s": 0.5567099567099565
+     },
+     "tight_avg_mAP": 0.5499387968353483,
+     "recall_at_1s": 1.0,
+     "precision_at_1s": 0.04918032786885246
+    },
+    "133037": {
+     "num_predictions": 239,
+     "mAP_per_delta": {
+      "1s": 0.5708356105023046,
+      "2s": 0.5985539705736058,
+      "3s": 0.5985539705736058,
+      "4s": 0.5753426841280015,
+      "5s": 0.5985539705736058
+     },
+     "tight_avg_mAP": 0.5883680412702247,
+     "recall_at_1s": 1.0,
+     "precision_at_1s": 0.0794979079497908
+    },
+    "133038": {
+     "num_predictions": 253,
+     "mAP_per_delta": {
+      "1s": 0.502493921490491,
+      "2s": 0.510566159017274,
+      "3s": 0.510566159017274,
+      "4s": 0.510566159017274,
+      "5s": 0.510566159017274
+     },
+     "tight_avg_mAP": 0.5089517115119173,
+     "recall_at_1s": 1.0,
+     "precision_at_1s": 0.07509881422924901
+    },
+    "133039": {
+     "num_predictions": 212,
+     "mAP_per_delta": {
+      "1s": 0.5547615667344975,
+      "2s": 0.5795571817243643,
+      "3s": 0.5795571817243643,
+      "4s": 0.5547615667344975,
+      "5s": 0.5795571817243643
+     },
+     "tight_avg_mAP": 0.5696389357284176,
+     "recall_at_1s": 1.0,
+     "precision_at_1s": 0.07547169811320754
+    },
+    "133040": {
+     "num_predictions": 251,
+     "mAP_per_delta": {
+      "1s": 0.774575738549845,
+      "2s": 0.774575738549845,
+      "3s": 0.774575738549845,
+      "4s": 0.7902347207160041,
+      "5s": 0.7902347207160041
+     },
+     "tight_avg_mAP": 0.7808393314163087,
+     "recall_at_1s": 1.0,
+     "precision_at_1s": 0.07171314741035857
+    },
+    "133041": {
+     "num_predictions": 208,
+     "mAP_per_delta": {
+      "1s": 0.6801125541125541,
+      "2s": 0.7020923520923521,
+      "3s": 0.7020923520923521,
+      "4s": 0.7020923520923521,
+      "5s": 0.7020923520923521
+     },
+     "tight_avg_mAP": 0.6976963924963926,
+     "recall_at_1s": 0.9444444444444444,
+     "precision_at_1s": 0.08173076923076923
+    }
+   },
+   "n_games": 10,
+   "mean_tight_avg_mAP": 0.6264888164865363,
+   "sd_tight_avg_mAP": 0.0809538541399697,
+   "pooled": {
+    "AP": 0.6205925680261177,
+    "recall": 0.989247311827957,
+    "precision": 0.07747368421052632,
+    "n_gt": 186,
+    "n_pred": 2375
+   }
+  },
+  "thr": {
+   "per_game": {
+    "133030": {
+     "num_predictions": 32,
+     "mAP_per_delta": {
+      "1s": 0.5495557074504442,
+      "2s": 0.5495557074504442,
+      "3s": 0.5495557074504442,
+      "4s": 0.5495557074504442,
+      "5s": 0.5495557074504442
+     },
+     "tight_avg_mAP": 0.5495557074504442,
+     "recall_at_1s": 0.6956521739130435,
+     "precision_at_1s": 0.5
+    },
+    "133031": {
+     "num_predictions": 32,
+     "mAP_per_delta": {
+      "1s": 0.6577386770935159,
+      "2s": 0.6577386770935159,
+      "3s": 0.6577386770935159,
+      "4s": 0.6577386770935159,
+      "5s": 0.6577386770935159
+     },
+     "tight_avg_mAP": 0.6577386770935159,
+     "recall_at_1s": 0.8260869565217391,
+     "precision_at_1s": 0.59375
+    },
+    "133034": {
+     "num_predictions": 39,
+     "mAP_per_delta": {
+      "1s": 0.48934096206823485,
+      "2s": 0.48934096206823485,
+      "3s": 0.4974616292798111,
+      "4s": 0.4974616292798111,
+      "5s": 0.4974616292798111
+     },
+     "tight_avg_mAP": 0.4942133623951806,
+     "recall_at_1s": 0.6,
+     "precision_at_1s": 0.46153846153846156
+    },
+    "133035": {
+     "num_predictions": 16,
+     "mAP_per_delta": {
+      "1s": 0.4034090909090909,
+      "2s": 0.4034090909090909,
+      "3s": 0.4034090909090909,
+      "4s": 0.4034090909090909,
+      "5s": 0.4034090909090909
+     },
+     "tight_avg_mAP": 0.40340909090909094,
+     "recall_at_1s": 0.5,
+     "precision_at_1s": 0.4375
+    },
+    "133036": {
+     "num_predictions": 19,
+     "mAP_per_delta": {
+      "1s": 0.4090909090909091,
+      "2s": 0.4090909090909091,
+      "3s": 0.4090909090909091,
+      "4s": 0.4090909090909091,
+      "5s": 0.4090909090909091
+     },
+     "tight_avg_mAP": 0.40909090909090906,
+     "recall_at_1s": 0.6666666666666666,
+     "precision_at_1s": 0.21052631578947367
+    },
+    "133037": {
+     "num_predictions": 29,
+     "mAP_per_delta": {
+      "1s": 0.4630432203961616,
+      "2s": 0.4630432203961616,
+      "3s": 0.4630432203961616,
+      "4s": 0.4630432203961616,
+      "5s": 0.4630432203961616
+     },
+     "tight_avg_mAP": 0.4630432203961615,
+     "recall_at_1s": 0.7894736842105263,
+     "precision_at_1s": 0.5172413793103449
+    },
+    "133038": {
+     "num_predictions": 28,
+     "mAP_per_delta": {
+      "1s": 0.4369834710743801,
+      "2s": 0.4369834710743801,
+      "3s": 0.4369834710743801,
+      "4s": 0.4369834710743801,
+      "5s": 0.4369834710743801
+     },
+     "tight_avg_mAP": 0.4369834710743802,
+     "recall_at_1s": 0.6842105263157895,
+     "precision_at_1s": 0.4642857142857143
+    },
+    "133039": {
+     "num_predictions": 25,
+     "mAP_per_delta": {
+      "1s": 0.5151515151515151,
+      "2s": 0.5151515151515151,
+      "3s": 0.5151515151515151,
+      "4s": 0.5151515151515151,
+      "5s": 0.5151515151515151
+     },
+     "tight_avg_mAP": 0.5151515151515151,
+     "recall_at_1s": 0.875,
+     "precision_at_1s": 0.56
+    },
+    "133040": {
+     "num_predictions": 28,
+     "mAP_per_delta": {
+      "1s": 0.7134175984443364,
+      "2s": 0.7134175984443364,
+      "3s": 0.7134175984443364,
+      "4s": 0.7134175984443364,
+      "5s": 0.7134175984443364
+     },
+     "tight_avg_mAP": 0.7134175984443364,
+     "recall_at_1s": 0.8333333333333334,
+     "precision_at_1s": 0.5357142857142857
+    },
+    "133041": {
+     "num_predictions": 28,
+     "mAP_per_delta": {
+      "1s": 0.6190476190476191,
+      "2s": 0.6190476190476191,
+      "3s": 0.6190476190476191,
+      "4s": 0.6190476190476191,
+      "5s": 0.6190476190476191
+     },
+     "tight_avg_mAP": 0.6190476190476191,
+     "recall_at_1s": 0.7777777777777778,
+     "precision_at_1s": 0.5
+    }
+   },
+   "n_games": 10,
+   "mean_tight_avg_mAP": 0.5261651171053152,
+   "sd_tight_avg_mAP": 0.10168812043647714,
+   "pooled": {
+    "AP": 0.5290475818687488,
+    "recall": 0.7258064516129032,
+    "precision": 0.4891304347826087,
+    "n_gt": 186,
+    "n_pred": 276
+   }
+  }
+ }
+}

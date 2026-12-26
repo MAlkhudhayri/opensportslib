@@ -1,0 +1,69 @@
+NVIDIA GeForce GTX 1080 Ti
+/ibex/user/alkhudmk/envs/osl/lib/python3.12/site-packages/torch/cuda/__init__.py:228: UserWarning: CUDA initialization: The NVIDIA driver on your system is too old (found version 12080). Please update your GPU driver by downloading and installing a new version from the URL: http://www.nvidia.com/Download/index.aspx Alternatively, go to: https://pytorch.org to install a PyTorch version that has been compiled with your version of the CUDA driver. (Triggered internally at /__w/pytorch/pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+[data] train 1 games, 48 headers | val 0 games | load 1s
+[train] it 200 loss 0.0023 (14s)
+[train] it 400 loss 0.0001 (26s)
+[train] it 600 loss 0.0001 (38s)
+[train] it 800 loss 0.0000 (50s)
+[train] it 1000 loss 0.0000 (61s)
+[train] it 1200 loss 0.0000 (73s)
+[train] it 1400 loss 0.0000 (85s)
+[train] it 1600 loss 0.0000 (96s)
+[train] it 1800 loss 0.0000 (108s)
+[train] it 2000 loss 0.0000 (120s)
+[train] it 2200 loss 0.0000 (132s)
+[train] it 2400 loss 0.0000 (143s)
+[train] it 2600 loss 0.0000 (155s)
+[train] it 2800 loss 0.0000 (167s)
+[train] it 3000 loss 0.0000 (179s)
+[eval] ground truth headers: 139 total | in play: 57 | excluded: 82
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 58.39it/s]
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 59.31it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+b1_human                     94    41.63%    46.25%    46.64%    47.18%    47.18%      45.78%    64.9%    39.4%
+b1_human@thr                 60    37.43%    42.50%    42.50%    42.50%    42.50%      41.49%    52.6%    50.0%
+
+(57 in-play headers of 139 annotated; 50 fps bins)
+[eval] results saved -> runs/b1_human_s0/eval/map_results.json
+{
+ "model": "b1",
+ "protocol": "human",
+ "params": 380417,
+ "iters": 3000,
+ "best_val_iter": null,
+ "best_val_ap1s_pseudo": -1.0,
+ "val_f1_pseudo": NaN,
+ "threshold": 0.5,
+ "train_time_s": 178.73811721801758,
+ "test": {
+  "b1_human": {
+   "num_predictions": 94,
+   "mAP_per_delta": {
+    "1s": 0.41628959276018107,
+    "2s": 0.4624640065816537,
+    "3s": 0.4663531655510265,
+    "4s": 0.4718222953517071,
+    "5s": 0.4718222953517071
+   },
+   "tight_avg_mAP": 0.4577502711192551,
+   "recall_at_1s": 0.6491228070175439,
+   "precision_at_1s": 0.39361702127659576
+  },
+  "b1_human@thr": {
+   "num_predictions": 60,
+   "mAP_per_delta": {
+    "1s": 0.3743315508021391,
+    "2s": 0.42503085150143977,
+    "3s": 0.42503085150143977,
+    "4s": 0.42503085150143977,
+    "5s": 0.42503085150143977
+   },
+   "tight_avg_mAP": 0.4148909913615796,
+   "recall_at_1s": 0.5263157894736842,
+   "precision_at_1s": 0.5
+  }
+ }
+}

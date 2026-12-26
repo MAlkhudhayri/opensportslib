@@ -1,0 +1,65 @@
+{
+  "model": "b3",
+  "protocol": "pseudo",
+  "params": 208897,
+  "iters": 6000,
+  "best_val_iter": 6000,
+  "best_val_ap1s_pseudo": 0.9059935749765433,
+  "val_f1_pseudo": 0.8051197357555739,
+  "threshold": 0.9,
+  "train_time_s": 34315.259950876236,
+  "history": [
+    {
+      "iter": 1000,
+      "val_ap1s_pseudo": 0.8573154087621111
+    },
+    {
+      "iter": 2000,
+      "val_ap1s_pseudo": 0.8837883345752056
+    },
+    {
+      "iter": 3000,
+      "val_ap1s_pseudo": 0.8753122499305209
+    },
+    {
+      "iter": 4000,
+      "val_ap1s_pseudo": 0.9010119697644463
+    },
+    {
+      "iter": 5000,
+      "val_ap1s_pseudo": 0.9056196843793975
+    },
+    {
+      "iter": 6000,
+      "val_ap1s_pseudo": 0.9059935749765433
+    }
+  ],
+  "test": {
+    "abl_b3_conv_sageconv": {
+      "num_predictions": 654,
+      "mAP_per_delta": {
+        "1s": 0.7854050711193569,
+        "2s": 0.7854050711193569,
+        "3s": 0.7854050711193569,
+        "4s": 0.7804373612336142,
+        "5s": 0.7804373612336142
+      },
+      "tight_avg_mAP": 0.7834179871650597,
+      "recall_at_1s": 1.0,
+      "precision_at_1s": 0.16055045871559634
+    },
+    "abl_b3_conv_sageconv@thr": {
+      "num_predictions": 168,
+      "mAP_per_delta": {
+        "1s": 0.7854050711193569,
+        "2s": 0.7854050711193569,
+        "3s": 0.7854050711193569,
+        "4s": 0.7804373612336142,
+        "5s": 0.7804373612336142
+      },
+      "tight_avg_mAP": 0.7834179871650597,
+      "recall_at_1s": 1.0,
+      "precision_at_1s": 0.625
+    }
+  }
+}

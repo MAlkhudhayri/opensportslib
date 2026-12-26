@@ -1,0 +1,90 @@
+NVIDIA GeForce GTX 1080 Ti
+/ibex/user/alkhudmk/envs/osl/lib/python3.12/site-packages/torch/cuda/__init__.py:228: UserWarning: CUDA initialization: The NVIDIA driver on your system is too old (found version 12080). Please update your GPU driver by downloading and installing a new version from the URL: http://www.nvidia.com/Download/index.aspx Alternatively, go to: https://pytorch.org to install a PyTorch version that has been compiled with your version of the CUDA driver. (Triggered internally at /__w/pytorch/pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+[data] train 56 games, 9888 headers | val 7 games | load 45s
+[train] it 200 loss 0.1945 (405s)
+[train] it 400 loss 0.1312 (732s)
+[train] it 600 loss 0.1724 (1063s)
+[train] it 800 loss 0.1245 (1395s)
+[train] it 1000 loss 0.0850 (1725s)
+[val] it 1000 AP@1s vs pseudo-labels 0.8765
+[train] it 1200 loss 0.1242 (2162s)
+[train] it 1400 loss 0.0756 (2492s)
+[train] it 1600 loss 0.0606 (2821s)
+[train] it 1800 loss 0.1128 (3152s)
+[train] it 2000 loss 0.0682 (3486s)
+[val] it 2000 AP@1s vs pseudo-labels 0.9084
+[train] it 2200 loss 0.0993 (3928s)
+[train] it 2400 loss 0.1367 (4264s)
+[train] it 2600 loss 0.0584 (4601s)
+[train] it 2800 loss 0.0779 (4937s)
+[train] it 3000 loss 0.0853 (5274s)
+[val] it 3000 AP@1s vs pseudo-labels 0.9123
+[train] it 3200 loss 0.0815 (5716s)
+[train] it 3400 loss 0.0746 (6050s)
+[train] it 3600 loss 0.0534 (6385s)
+[train] it 3800 loss 0.0681 (6718s)
+[train] it 4000 loss 0.0707 (7054s)
+[val] it 4000 AP@1s vs pseudo-labels 0.9242
+[train] it 4200 loss 0.0586 (7513s)
+[train] it 4400 loss 0.0599 (7862s)
+[train] it 4600 loss 0.1072 (8199s)
+[train] it 4800 loss 0.0513 (8535s)
+[train] it 5000 loss 0.0598 (8884s)
+[val] it 5000 AP@1s vs pseudo-labels 0.9274
+[train] it 5200 loss 0.0348 (9319s)
+[train] it 5400 loss 0.0595 (9654s)
+[train] it 5600 loss 0.0352 (9995s)
+[train] it 5800 loss 0.0439 (10334s)
+[train] it 6000 loss 0.0658 (10672s)
+[val] it 6000 AP@1s vs pseudo-labels 0.9305
+[eval] ground truth headers: 139 total | in play: 105 | excluded: 34
+  0%|          | 0/5 [00:00<?, ?it/s] 80%|████████  | 4/5 [00:00<00:00, 34.45it/s]100%|██████████| 5/5 [00:00<00:00, 34.30it/s]
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 40.81it/s]100%|██████████| 5/5 [00:00<00:00, 40.75it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+b4_pseudo_s2                532    78.24%    78.24%    78.24%    76.33%    75.48%      77.31%   100.0%    19.7%
+b4_pseudo_s2@thr            182    78.24%    78.24%    78.24%    76.33%    75.48%      77.31%   100.0%    57.7%
+
+(105 in-play headers of 139 annotated; 50 fps bins)
+[eval] results saved -> runs/b4_pseudo_s2/eval/map_results.json
+{
+ "model": "b4",
+ "protocol": "pseudo",
+ "params": 233921,
+ "iters": 6000,
+ "best_val_iter": 6000,
+ "best_val_ap1s_pseudo": 0.9304850118107603,
+ "val_f1_pseudo": 0.8410462776659959,
+ "threshold": 0.9,
+ "train_time_s": 10783.14621925354,
+ "test": {
+  "b4_pseudo_s2": {
+   "num_predictions": 532,
+   "mAP_per_delta": {
+    "1s": 0.7824293353705122,
+    "2s": 0.7824293353705122,
+    "3s": 0.7824293353705122,
+    "4s": 0.7633246753246752,
+    "5s": 0.7548051948051948
+   },
+   "tight_avg_mAP": 0.7730835752482813,
+   "recall_at_1s": 1.0,
+   "precision_at_1s": 0.19736842105263158
+  },
+  "b4_pseudo_s2@thr": {
+   "num_predictions": 182,
+   "mAP_per_delta": {
+    "1s": 0.7824293353705122,
+    "2s": 0.7824293353705122,
+    "3s": 0.7824293353705122,
+    "4s": 0.7633246753246752,
+    "5s": 0.7548051948051948
+   },
+   "tight_avg_mAP": 0.7730835752482813,
+   "recall_at_1s": 1.0,
+   "precision_at_1s": 0.5769230769230769
+  }
+ }
+}

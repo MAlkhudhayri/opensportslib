@@ -1,0 +1,31 @@
+NVIDIA GeForce GTX 1080 Ti
+/ibex/user/alkhudmk/envs/osl/lib/python3.12/site-packages/torch/cuda/__init__.py:228: UserWarning: CUDA initialization: The NVIDIA driver on your system is too old (found version 12080). Please update your GPU driver by downloading and installing a new version from the URL: http://www.nvidia.com/Download/index.aspx Alternatively, go to: https://pytorch.org to install a PyTorch version that has been compiled with your version of the CUDA driver. (Triggered internally at /__w/pytorch/pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+[data] train 56 games, 9888 headers | val 7 games | load 146s
+/ibex/user/alkhudmk/envs/osl/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[train] it 200 loss 0.2474 (1516s)
+[train] it 400 loss 0.1268 (2691s)
+[train] it 600 loss 0.1703 (3751s)
+[train] it 800 loss 0.1253 (4836s)
+[train] it 1000 loss 0.1260 (5918s)
+[val] it 1000 AP@1s vs pseudo-labels 0.8573
+[train] it 1200 loss 0.1671 (7420s)
+[train] it 1400 loss 0.1198 (8497s)
+[train] it 1600 loss 0.1216 (9567s)
+[train] it 1800 loss 0.0707 (10630s)
+[train] it 2000 loss 0.1401 (11708s)
+[val] it 2000 AP@1s vs pseudo-labels 0.8847
+[train] it 2200 loss 0.0891 (13192s)
+[train] it 2400 loss 0.1351 (14266s)
+[train] it 2600 loss 0.1081 (15393s)
+[train] it 2800 loss 0.0662 (16499s)
+[train] it 3000 loss 0.1212 (17591s)
+[val] it 3000 AP@1s vs pseudo-labels 0.8797
+[train] it 3200 loss 0.0652 (19194s)
+[train] it 3400 loss 0.1227 (20340s)
+[train] it 3600 loss 0.1330 (21490s)
+[train] it 3800 loss 0.1040 (22635s)
+[train] it 4000 loss 0.1018 (23795s)
+[val] it 4000 AP@1s vs pseudo-labels 0.8984
+[2026-09-21T23:46:02.012] error: *** JOB 52198961 ON dgpu501-10 CANCELLED AT 2026-09-21T23:46:02 DUE TO TIME LIMIT ***

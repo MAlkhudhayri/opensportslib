@@ -1,0 +1,386 @@
+{
+ "M01": {
+  "gid": "128084",
+  "video_utc_start": "2022-11-20 15:50:03.885000",
+  "duration_ms": 7845640,
+  "offset_ms": 0
+ },
+ "M02": {
+  "gid": "132996",
+  "video_utc_start": "2022-11-21 15:50:12.425000",
+  "duration_ms": 8137880,
+  "offset_ms": -20
+ },
+ "M03": {
+  "gid": "132997",
+  "video_utc_start": "2022-11-21 12:49:59.085000",
+  "duration_ms": 8991320,
+  "offset_ms": -50
+ },
+ "M04": {
+  "gid": "132995",
+  "video_utc_start": "2022-11-21 18:49:48.365000",
+  "duration_ms": 8221520,
+  "offset_ms": -20
+ },
+ "M05": {
+  "gid": "132998",
+  "video_utc_start": "2022-11-22 18:49:59.785000",
+  "duration_ms": 7873120,
+  "offset_ms": -10
+ },
+ "M06": {
+  "gid": "132999",
+  "video_utc_start": "2022-11-22 12:49:54.205000",
+  "duration_ms": 8011480,
+  "offset_ms": 0
+ },
+ "M07": {
+  "gid": "133000",
+  "video_utc_start": "2022-11-22 15:50:08.045000",
+  "duration_ms": 7687600,
+  "offset_ms": -40
+ },
+ "M08": {
+  "gid": "133001",
+  "video_utc_start": "2022-11-22 09:49:56.645000",
+  "duration_ms": 8631960,
+  "offset_ms": 0
+ },
+ "M09": {
+  "gid": "133002",
+  "video_utc_start": "2022-11-23 18:50:10.525000",
+  "duration_ms": 7729520,
+  "offset_ms": -20
+ },
+ "M10": {
+  "gid": "133004",
+  "video_utc_start": "2022-11-23 15:49:59.105000",
+  "duration_ms": 7929680,
+  "offset_ms": -20
+ },
+ "M11": {
+  "gid": "133005",
+  "video_utc_start": "2022-11-23 12:50:02.015000",
+  "duration_ms": 7909320,
+  "offset_ms": 0
+ },
+ "M12": {
+  "gid": "133003",
+  "video_utc_start": "2022-11-23 09:49:52.985000",
+  "duration_ms": 7900000,
+  "offset_ms": 10
+ },
+ "M13": {
+  "gid": "133006",
+  "video_utc_start": "2022-11-24 09:49:48.365000",
+  "duration_ms": 7919160,
+  "offset_ms": -19
+ },
+ "M14": {
+  "gid": "133008",
+  "video_utc_start": "2022-11-24 12:50:18.565000",
+  "duration_ms": 7575720,
+  "offset_ms": -10
+ },
+ "M15": {
+  "gid": "133017",
+  "video_utc_start": "2022-11-24 15:50:38.705000",
+  "duration_ms": 7849520,
+  "offset_ms": -20
+ },
+ "M16": {
+  "gid": "133007",
+  "video_utc_start": "2022-11-24 18:49:50.285000",
+  "duration_ms": 7875520,
+  "offset_ms": -60
+ },
+ "M17": {
+  "gid": "133011",
+  "video_utc_start": "2022-11-25 09:49:49.585000",
+  "duration_ms": 8344000,
+  "offset_ms": -20
+ },
+ "M18": {
+  "gid": "133009",
+  "video_utc_start": "2022-11-25 12:51:14.525000",
+  "duration_ms": 7913440,
+  "offset_ms": -20
+ },
+ "M19": {
+  "gid": "133010",
+  "video_utc_start": "2022-11-25 15:50:03.825000",
+  "duration_ms": 7783400,
+  "offset_ms": -20
+ },
+ "M20": {
+  "gid": "133012",
+  "video_utc_start": "2022-11-25 18:50:07.145000",
+  "duration_ms": 7354000,
+  "offset_ms": 0
+ },
+ "M21": {
+  "gid": "133015",
+  "video_utc_start": "2022-11-26 09:49:58.325000",
+  "duration_ms": 8034000,
+  "offset_ms": -20
+ },
+ "M22": {
+  "gid": "133013",
+  "video_utc_start": "2022-11-26 12:50:13.085000",
+  "duration_ms": 8275160,
+  "offset_ms": -20
+ },
+ "M23": {
+  "gid": "133016",
+  "video_utc_start": "2022-11-26 15:50:03.705000",
+  "duration_ms": 7811240,
+  "offset_ms": 40
+ },
+ "M24": {
+  "gid": "133014",
+  "video_utc_start": "2022-11-26 18:50:16.845000",
+  "duration_ms": 8021040,
+  "offset_ms": -20
+ },
+ "M25": {
+  "gid": "133020",
+  "video_utc_start": "2022-11-27 09:50:29.505000",
+  "duration_ms": 7729280,
+  "offset_ms": -20
+ },
+ "M26": {
+  "gid": "133018",
+  "video_utc_start": "2022-11-27 12:56:13.265000",
+  "duration_ms": 7229240,
+  "offset_ms": -20
+ },
+ "M27": {
+  "gid": "133019",
+  "video_utc_start": "2022-11-27 15:50:22.805000",
+  "duration_ms": 7722000,
+  "offset_ms": -20
+ },
+ "M28": {
+  "gid": "133021",
+  "video_utc_start": "2022-11-27 18:50:06.265000",
+  "duration_ms": 7493240,
+  "offset_ms": -20
+ },
+ "M29": {
+  "gid": "133022",
+  "video_utc_start": "2022-11-28 09:49:48.925000",
+  "duration_ms": 8225680,
+  "offset_ms": 0
+ },
+ "M30": {
+  "gid": "133024",
+  "video_utc_start": "2022-11-28 12:50:07.285000",
+  "duration_ms": 7974000,
+  "offset_ms": -20
+ },
+ "M31": {
+  "gid": "133023",
+  "video_utc_start": "2022-11-28 15:51:33.325000",
+  "duration_ms": 7682000,
+  "offset_ms": 20
+ },
+ "M32": {
+  "gid": "133025",
+  "video_utc_start": "2022-11-28 18:49:47.485000",
+  "duration_ms": 8104000,
+  "offset_ms": -40
+ },
+ "M33": {
+  "gid": "133029",
+  "video_utc_start": "2022-11-29 18:50:09.505000",
+  "duration_ms": 7858000,
+  "offset_ms": -20
+ },
+ "M34": {
+  "gid": "133028",
+  "video_utc_start": "2022-11-29 18:50:15.785000",
+  "duration_ms": 8352000,
+  "offset_ms": 20
+ },
+ "M35": {
+  "gid": "133026",
+  "video_utc_start": "2022-11-29 14:50:14.685000",
+  "duration_ms": 7774000,
+  "offset_ms": 50
+ },
+ "M36": {
+  "gid": "133027",
+  "video_utc_start": "2022-11-29 14:50:05.585000",
+  "duration_ms": 7540000,
+  "offset_ms": 20
+ },
+ "M37": {
+  "gid": "133033",
+  "video_utc_start": "2022-11-30 14:50:26.065000",
+  "duration_ms": 7535920,
+  "offset_ms": 20
+ },
+ "M38": {
+  "gid": "133032",
+  "video_utc_start": "2022-11-30 14:50:17.565000",
+  "duration_ms": 7897680,
+  "offset_ms": -20
+ },
+ "M39": {
+  "gid": "133031",
+  "video_utc_start": "2022-11-30 18:50:18.425000",
+  "duration_ms": 7583240,
+  "offset_ms": -20
+ },
+ "M40": {
+  "gid": "133030",
+  "video_utc_start": "2022-11-30 18:50:07.905000",
+  "duration_ms": 7821600,
+  "offset_ms": 20
+ },
+ "M41": {
+  "gid": "133037",
+  "video_utc_start": "2022-12-01 14:50:59.805000",
+  "duration_ms": 7590000,
+  "offset_ms": -20
+ },
+ "M42": {
+  "gid": "133036",
+  "video_utc_start": "2022-12-01 14:51:08.005000",
+  "duration_ms": 7829320,
+  "offset_ms": 0
+ },
+ "M43": {
+  "gid": "133035",
+  "video_utc_start": "2022-12-01 18:50:34.765000",
+  "duration_ms": 7774000,
+  "offset_ms": -20
+ },
+ "M44": {
+  "gid": "133034",
+  "video_utc_start": "2022-12-01 18:50:22.705000",
+  "duration_ms": 7909320,
+  "offset_ms": 0
+ },
+ "M45": {
+  "gid": "133041",
+  "video_utc_start": "2022-12-02 14:50:14.205000",
+  "duration_ms": 8134000,
+  "offset_ms": -70
+ },
+ "M46": {
+  "gid": "133040",
+  "video_utc_start": "2022-12-02 14:50:03.045000",
+  "duration_ms": 7544000,
+  "offset_ms": 10
+ },
+ "M47": {
+  "gid": "133039",
+  "video_utc_start": "2022-12-02 18:49:54.245000",
+  "duration_ms": 7910000,
+  "offset_ms": 0
+ },
+ "M48": {
+  "gid": "133038",
+  "video_utc_start": "2022-12-02 18:50:01.565000",
+  "duration_ms": 7824000,
+  "offset_ms": 20
+ },
+ "M49": {
+  "gid": "128068",
+  "video_utc_start": "2022-12-03 14:50:01.705000",
+  "duration_ms": 7583680,
+  "offset_ms": 20
+ },
+ "M50": {
+  "gid": "128069",
+  "video_utc_start": "2022-12-03 18:49:45.905000",
+  "duration_ms": 8026000,
+  "offset_ms": 0
+ },
+ "M51": {
+  "gid": "128070",
+  "video_utc_start": "2022-12-04 18:50:08.505000",
+  "duration_ms": 7394000,
+  "offset_ms": 20
+ },
+ "M52": {
+  "gid": "128071",
+  "video_utc_start": "2022-12-04 14:49:48.855000",
+  "duration_ms": 7712000,
+  "offset_ms": 10
+ },
+ "M53": {
+  "gid": "128072",
+  "video_utc_start": "2022-12-05 14:50:00.545000",
+  "duration_ms": 10599640,
+  "offset_ms": -20
+ },
+ "M54": {
+  "gid": "128073",
+  "video_utc_start": "2022-12-05 18:49:54.905000",
+  "duration_ms": 7844000,
+  "offset_ms": 10
+ },
+ "M55": {
+  "gid": "128074",
+  "video_utc_start": "2022-12-06 14:50:08.605000",
+  "duration_ms": 10884000,
+  "offset_ms": -20
+ },
+ "M56": {
+  "gid": "128075",
+  "video_utc_start": "2022-12-06 18:49:49.775000",
+  "duration_ms": 7884000,
+  "offset_ms": -80
+ },
+ "M57": {
+  "gid": "128076",
+  "video_utc_start": "2022-12-09 18:50:03.745000",
+  "duration_ms": 11287720,
+  "offset_ms": -20
+ },
+ "M58": {
+  "gid": "128077",
+  "video_utc_start": "2022-12-09 14:49:58.985000",
+  "duration_ms": 10805680,
+  "offset_ms": 0
+ },
+ "M59": {
+  "gid": "128078",
+  "video_utc_start": "2022-12-10 18:50:14.965000",
+  "duration_ms": 7907880,
+  "offset_ms": 0
+ },
+ "M60": {
+  "gid": "128079",
+  "video_utc_start": "2022-12-10 14:50:00.385000",
+  "duration_ms": 7721320,
+  "offset_ms": 20
+ },
+ "M61": {
+  "gid": "128080",
+  "video_utc_start": "2022-12-13 18:49:47.865000",
+  "duration_ms": 7712000,
+  "offset_ms": 20
+ },
+ "M62": {
+  "gid": "128081",
+  "video_utc_start": "2022-12-14 18:49:08.165000",
+  "duration_ms": 8234000,
+  "offset_ms": 40
+ },
+ "M63": {
+  "gid": "128082",
+  "video_utc_start": "2022-12-17 14:50:00.065000",
+  "duration_ms": 7605240,
+  "offset_ms": -40
+ },
+ "M64": {
+  "gid": "128083",
+  "video_utc_start": "2022-12-18 14:49:47.505000",
+  "duration_ms": 11446000,
+  "offset_ms": 0
+ }
+}

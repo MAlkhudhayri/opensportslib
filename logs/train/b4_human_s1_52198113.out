@@ -1,0 +1,69 @@
+NVIDIA GeForce GTX 1080 Ti
+/ibex/user/alkhudmk/envs/osl/lib/python3.12/site-packages/torch/cuda/__init__.py:228: UserWarning: CUDA initialization: The NVIDIA driver on your system is too old (found version 12080). Please update your GPU driver by downloading and installing a new version from the URL: http://www.nvidia.com/Download/index.aspx Alternatively, go to: https://pytorch.org to install a PyTorch version that has been compiled with your version of the CUDA driver. (Triggered internally at /__w/pytorch/pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+[data] train 1 games, 48 headers | val 0 games | load 1s
+[train] it 200 loss 0.0233 (342s)
+[train] it 400 loss 0.0034 (682s)
+[train] it 600 loss 0.0007 (1022s)
+[train] it 800 loss 0.0006 (1363s)
+[train] it 1000 loss 0.0014 (1703s)
+[train] it 1200 loss 0.0005 (2043s)
+[train] it 1400 loss 0.0001 (2383s)
+[train] it 1600 loss 0.0000 (2723s)
+[train] it 1800 loss 0.0000 (3063s)
+[train] it 2000 loss 0.0000 (3403s)
+[train] it 2200 loss 0.0000 (3745s)
+[train] it 2400 loss 0.0000 (4084s)
+[train] it 2600 loss 0.0000 (4424s)
+[train] it 2800 loss 0.0000 (4764s)
+[train] it 3000 loss 0.0000 (5110s)
+[eval] ground truth headers: 139 total | in play: 57 | excluded: 82
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 43.25it/s]100%|██████████| 5/5 [00:00<00:00, 43.16it/s]
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 43.48it/s]100%|██████████| 5/5 [00:00<00:00, 43.40it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+b4_human_s1                  79    55.98%    61.48%    61.48%    61.48%    54.86%      59.06%    80.7%    58.2%
+b4_human_s1@thr              64    55.98%    55.98%    55.98%    55.98%    54.86%      55.76%    75.4%    67.2%
+
+(57 in-play headers of 139 annotated; 50 fps bins)
+[eval] results saved -> runs/b4_human_s1/eval/map_results.json
+{
+ "model": "b4",
+ "protocol": "human",
+ "params": 233921,
+ "iters": 3000,
+ "best_val_iter": null,
+ "best_val_ap1s_pseudo": -1.0,
+ "val_f1_pseudo": NaN,
+ "threshold": 0.5,
+ "train_time_s": 5109.752908229828,
+ "test": {
+  "b4_human_s1": {
+   "num_predictions": 79,
+   "mAP_per_delta": {
+    "1s": 0.5598086124401913,
+    "2s": 0.6148325358851674,
+    "3s": 0.6148325358851674,
+    "4s": 0.6148325358851674,
+    "5s": 0.5486443381180224
+   },
+   "tight_avg_mAP": 0.5905901116427432,
+   "recall_at_1s": 0.8070175438596491,
+   "precision_at_1s": 0.5822784810126582
+  },
+  "b4_human_s1@thr": {
+   "num_predictions": 64,
+   "mAP_per_delta": {
+    "1s": 0.5598086124401913,
+    "2s": 0.5598086124401913,
+    "3s": 0.5598086124401913,
+    "4s": 0.5598086124401913,
+    "5s": 0.5486443381180224
+   },
+   "tight_avg_mAP": 0.5575757575757575,
+   "recall_at_1s": 0.7543859649122807,
+   "precision_at_1s": 0.671875
+  }
+ }
+}

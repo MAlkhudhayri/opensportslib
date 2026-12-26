@@ -1,0 +1,2052 @@
+{
+  "version": "2.0",
+  "date": "2026-09-21",
+  "task": "action_spotting",
+  "dataset_name": "Header predictions",
+  "description": "Header predictions from skeletal tracking, produced by the h5_header_distance rule-based spotter. position_ms is measured from the first sample of each game's tracking file; timestamp_utc gives the absolute instant.",
+  "modalities": [
+    "player_joints_h5"
+  ],
+  "metadata": {
+    "type": "predictions",
+    "created_by": "h5_header_distance_rule",
+    "num_games": 1,
+    "num_events": 200,
+    "periods": "all"
+  },
+  "labels": {
+    "Actions": {
+      "type": "single_label",
+      "labels": [
+        "Header"
+      ]
+    }
+  },
+  "data": [
+    {
+      "id": "128083",
+      "inputs": [
+        {
+          "type": "player_joints_h5",
+          "path": "128083/live_joints.h5",
+          "ball_path": "128083/live_ball.h5"
+        }
+      ],
+      "metadata": {
+        "home": "Argentina",
+        "away": "France",
+        "track_start_utc": "2022-12-18 14:59:30.005000",
+        "track_end_utc": "2022-12-18 17:57:34.445000",
+        "kickoffs_utc": {
+          "1": "2022-12-18 15:00:08.873000",
+          "2": "2022-12-18 16:07:44.234000",
+          "3": "2022-12-18 17:06:25.405000",
+          "4": "2022-12-18 17:24:49.080000",
+          "5": "2022-12-18 17:48:43.890000"
+        }
+      },
+      "events": [
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 177980,
+          "timestamp_utc": "2022-12-18 15:02:27.985000",
+          "confidence": 0.6359,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 185200,
+          "timestamp_utc": "2022-12-18 15:02:35.205000",
+          "confidence": 0.617,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 218200,
+          "timestamp_utc": "2022-12-18 15:03:08.205000",
+          "confidence": 0.6787,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 263860,
+          "timestamp_utc": "2022-12-18 15:03:53.865000",
+          "confidence": 0.52,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 265580,
+          "timestamp_utc": "2022-12-18 15:03:55.585000",
+          "confidence": 0.7117,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 273400,
+          "timestamp_utc": "2022-12-18 15:04:03.405000",
+          "confidence": 0.6508,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 288520,
+          "timestamp_utc": "2022-12-18 15:04:18.525000",
+          "confidence": 0.6559,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 305900,
+          "timestamp_utc": "2022-12-18 15:04:35.905000",
+          "confidence": 0.6479,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 307380,
+          "timestamp_utc": "2022-12-18 15:04:37.385000",
+          "confidence": 0.5711,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 323420,
+          "timestamp_utc": "2022-12-18 15:04:53.425000",
+          "confidence": 0.6254,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 457320,
+          "timestamp_utc": "2022-12-18 15:07:07.325000",
+          "confidence": 0.7196,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 548580,
+          "timestamp_utc": "2022-12-18 15:08:38.585000",
+          "confidence": 0.6179,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 703040,
+          "timestamp_utc": "2022-12-18 15:11:13.045000",
+          "confidence": 0.655,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 705260,
+          "timestamp_utc": "2022-12-18 15:11:15.265000",
+          "confidence": 0.7035,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 707980,
+          "timestamp_utc": "2022-12-18 15:11:17.985000",
+          "confidence": 0.5682,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 740100,
+          "timestamp_utc": "2022-12-18 15:11:50.105000",
+          "confidence": 0.607,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 792820,
+          "timestamp_utc": "2022-12-18 15:12:42.825000",
+          "confidence": 0.7284,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 824480,
+          "timestamp_utc": "2022-12-18 15:13:14.485000",
+          "confidence": 0.6613,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 850780,
+          "timestamp_utc": "2022-12-18 15:13:40.785000",
+          "confidence": 0.6265,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 853400,
+          "timestamp_utc": "2022-12-18 15:13:43.405000",
+          "confidence": 0.6164,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 903260,
+          "timestamp_utc": "2022-12-18 15:14:33.265000",
+          "confidence": 0.6179,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 957300,
+          "timestamp_utc": "2022-12-18 15:15:27.305000",
+          "confidence": 0.6303,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 1047180,
+          "timestamp_utc": "2022-12-18 15:16:57.185000",
+          "confidence": 0.6997,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 1176560,
+          "timestamp_utc": "2022-12-18 15:19:06.565000",
+          "confidence": 0.6543,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 1287440,
+          "timestamp_utc": "2022-12-18 15:20:57.445000",
+          "confidence": 0.8014,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 1314540,
+          "timestamp_utc": "2022-12-18 15:21:24.545000",
+          "confidence": 0.816,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 1319840,
+          "timestamp_utc": "2022-12-18 15:21:29.845000",
+          "confidence": 0.5971,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 1322480,
+          "timestamp_utc": "2022-12-18 15:21:32.485000",
+          "confidence": 0.5803,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 1471780,
+          "timestamp_utc": "2022-12-18 15:24:01.785000",
+          "confidence": 0.6839,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 1478060,
+          "timestamp_utc": "2022-12-18 15:24:08.065000",
+          "confidence": 0.5811,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 1607700,
+          "timestamp_utc": "2022-12-18 15:26:17.705000",
+          "confidence": 0.5728,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 1643300,
+          "timestamp_utc": "2022-12-18 15:26:53.305000",
+          "confidence": 0.5895,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 1645440,
+          "timestamp_utc": "2022-12-18 15:26:55.445000",
+          "confidence": 0.6519,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 1673060,
+          "timestamp_utc": "2022-12-18 15:27:23.065000",
+          "confidence": 0.5194,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 1735120,
+          "timestamp_utc": "2022-12-18 15:28:25.125000",
+          "confidence": 0.8717,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 1774800,
+          "timestamp_utc": "2022-12-18 15:29:04.805000",
+          "confidence": 0.625,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 1776800,
+          "timestamp_utc": "2022-12-18 15:29:06.805000",
+          "confidence": 0.6951,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 1814780,
+          "timestamp_utc": "2022-12-18 15:29:44.785000",
+          "confidence": 0.5691,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 1860360,
+          "timestamp_utc": "2022-12-18 15:30:30.365000",
+          "confidence": 0.6402,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 1861800,
+          "timestamp_utc": "2022-12-18 15:30:31.805000",
+          "confidence": 0.6523,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 1863160,
+          "timestamp_utc": "2022-12-18 15:30:33.165000",
+          "confidence": 0.5923,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 1864620,
+          "timestamp_utc": "2022-12-18 15:30:34.625000",
+          "confidence": 0.7022,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 1865980,
+          "timestamp_utc": "2022-12-18 15:30:35.985000",
+          "confidence": 0.668,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 1897060,
+          "timestamp_utc": "2022-12-18 15:31:07.065000",
+          "confidence": 0.5936,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 1976800,
+          "timestamp_utc": "2022-12-18 15:32:26.805000",
+          "confidence": 0.5699,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 2014580,
+          "timestamp_utc": "2022-12-18 15:33:04.585000",
+          "confidence": 0.7594,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 2030000,
+          "timestamp_utc": "2022-12-18 15:33:20.005000",
+          "confidence": 0.7142,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 2087660,
+          "timestamp_utc": "2022-12-18 15:34:17.665000",
+          "confidence": 0.6099,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 2111720,
+          "timestamp_utc": "2022-12-18 15:34:41.725000",
+          "confidence": 0.646,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 2275240,
+          "timestamp_utc": "2022-12-18 15:37:25.245000",
+          "confidence": 0.5893,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 2336160,
+          "timestamp_utc": "2022-12-18 15:38:26.165000",
+          "confidence": 0.6414,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 2405460,
+          "timestamp_utc": "2022-12-18 15:39:35.465000",
+          "confidence": 0.6207,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 2409100,
+          "timestamp_utc": "2022-12-18 15:39:39.105000",
+          "confidence": 0.6193,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 2416820,
+          "timestamp_utc": "2022-12-18 15:39:46.825000",
+          "confidence": 0.64,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 2524220,
+          "timestamp_utc": "2022-12-18 15:41:34.225000",
+          "confidence": 0.6226,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 2620800,
+          "timestamp_utc": "2022-12-18 15:43:10.805000",
+          "confidence": 0.6484,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 2622520,
+          "timestamp_utc": "2022-12-18 15:43:12.525000",
+          "confidence": 0.7464,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 2689440,
+          "timestamp_utc": "2022-12-18 15:44:19.445000",
+          "confidence": 0.5408,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 2690560,
+          "timestamp_utc": "2022-12-18 15:44:20.565000",
+          "confidence": 0.6049,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 2692180,
+          "timestamp_utc": "2022-12-18 15:44:22.185000",
+          "confidence": 0.5018,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 2725460,
+          "timestamp_utc": "2022-12-18 15:44:55.465000",
+          "confidence": 0.5317,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 2726620,
+          "timestamp_utc": "2022-12-18 15:44:56.625000",
+          "confidence": 0.5571,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 2816640,
+          "timestamp_utc": "2022-12-18 15:46:26.645000",
+          "confidence": 0.5982,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 2899860,
+          "timestamp_utc": "2022-12-18 15:47:49.865000",
+          "confidence": 0.6636,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 3013020,
+          "timestamp_utc": "2022-12-18 15:49:43.025000",
+          "confidence": 0.6811,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 3037400,
+          "timestamp_utc": "2022-12-18 15:50:07.405000",
+          "confidence": 0.5029,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 3065200,
+          "timestamp_utc": "2022-12-18 15:50:35.205000",
+          "confidence": 0.7629,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 3070240,
+          "timestamp_utc": "2022-12-18 15:50:40.245000",
+          "confidence": 0.6969,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 3104880,
+          "timestamp_utc": "2022-12-18 15:51:14.885000",
+          "confidence": 0.5693,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 3719440,
+          "timestamp_utc": "2022-12-18 16:01:29.445000",
+          "confidence": 0.8434,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 3911440,
+          "timestamp_utc": "2022-12-18 16:04:41.445000",
+          "confidence": 0.8743,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 3912640,
+          "timestamp_utc": "2022-12-18 16:04:42.645000",
+          "confidence": 0.9148,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 4115740,
+          "timestamp_utc": "2022-12-18 16:08:05.745000",
+          "confidence": 0.579,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 4118920,
+          "timestamp_utc": "2022-12-18 16:08:08.925000",
+          "confidence": 0.634,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 4227540,
+          "timestamp_utc": "2022-12-18 16:09:57.545000",
+          "confidence": 0.532,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 4229260,
+          "timestamp_utc": "2022-12-18 16:09:59.265000",
+          "confidence": 0.625,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 4288080,
+          "timestamp_utc": "2022-12-18 16:10:58.085000",
+          "confidence": 0.6733,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 4363240,
+          "timestamp_utc": "2022-12-18 16:12:13.245000",
+          "confidence": 0.5986,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 4364940,
+          "timestamp_utc": "2022-12-18 16:12:14.945000",
+          "confidence": 0.6063,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 4421360,
+          "timestamp_utc": "2022-12-18 16:13:11.365000",
+          "confidence": 0.5773,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 4455620,
+          "timestamp_utc": "2022-12-18 16:13:45.625000",
+          "confidence": 0.692,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 4555740,
+          "timestamp_utc": "2022-12-18 16:15:25.745000",
+          "confidence": 0.7502,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 4605860,
+          "timestamp_utc": "2022-12-18 16:16:15.865000",
+          "confidence": 0.5035,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 4642820,
+          "timestamp_utc": "2022-12-18 16:16:52.825000",
+          "confidence": 0.8862,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 4749700,
+          "timestamp_utc": "2022-12-18 16:18:39.705000",
+          "confidence": 0.7155,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 4814640,
+          "timestamp_utc": "2022-12-18 16:19:44.645000",
+          "confidence": 0.6267,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 4883360,
+          "timestamp_utc": "2022-12-18 16:20:53.365000",
+          "confidence": 0.6013,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 4962020,
+          "timestamp_utc": "2022-12-18 16:22:12.025000",
+          "confidence": 0.6084,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 4963880,
+          "timestamp_utc": "2022-12-18 16:22:13.885000",
+          "confidence": 0.641,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 5011900,
+          "timestamp_utc": "2022-12-18 16:23:01.905000",
+          "confidence": 0.5834,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 5013240,
+          "timestamp_utc": "2022-12-18 16:23:03.245000",
+          "confidence": 0.5562,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 5016780,
+          "timestamp_utc": "2022-12-18 16:23:06.785000",
+          "confidence": 0.5883,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 5021300,
+          "timestamp_utc": "2022-12-18 16:23:11.305000",
+          "confidence": 0.6048,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 5105920,
+          "timestamp_utc": "2022-12-18 16:24:35.925000",
+          "confidence": 0.592,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 5182560,
+          "timestamp_utc": "2022-12-18 16:25:52.565000",
+          "confidence": 0.7101,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 5187320,
+          "timestamp_utc": "2022-12-18 16:25:57.325000",
+          "confidence": 0.5899,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 5240780,
+          "timestamp_utc": "2022-12-18 16:26:50.785000",
+          "confidence": 0.7226,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 5241820,
+          "timestamp_utc": "2022-12-18 16:26:51.825000",
+          "confidence": 0.5843,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 5274200,
+          "timestamp_utc": "2022-12-18 16:27:24.205000",
+          "confidence": 0.5674,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 5312820,
+          "timestamp_utc": "2022-12-18 16:28:02.825000",
+          "confidence": 0.6883,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 5313900,
+          "timestamp_utc": "2022-12-18 16:28:03.905000",
+          "confidence": 0.6288,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 5315520,
+          "timestamp_utc": "2022-12-18 16:28:05.525000",
+          "confidence": 0.8099,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 5334940,
+          "timestamp_utc": "2022-12-18 16:28:24.945000",
+          "confidence": 0.6625,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 5336720,
+          "timestamp_utc": "2022-12-18 16:28:26.725000",
+          "confidence": 0.6771,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 5368280,
+          "timestamp_utc": "2022-12-18 16:28:58.285000",
+          "confidence": 0.7842,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 5424120,
+          "timestamp_utc": "2022-12-18 16:29:54.125000",
+          "confidence": 0.8854,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 5474760,
+          "timestamp_utc": "2022-12-18 16:30:44.765000",
+          "confidence": 0.724,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 5477620,
+          "timestamp_utc": "2022-12-18 16:30:47.625000",
+          "confidence": 0.8164,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 5480320,
+          "timestamp_utc": "2022-12-18 16:30:50.325000",
+          "confidence": 0.539,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 5579500,
+          "timestamp_utc": "2022-12-18 16:32:29.505000",
+          "confidence": 0.6623,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 5651540,
+          "timestamp_utc": "2022-12-18 16:33:41.545000",
+          "confidence": 0.7036,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 5788140,
+          "timestamp_utc": "2022-12-18 16:35:58.145000",
+          "confidence": 0.7083,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 5842860,
+          "timestamp_utc": "2022-12-18 16:36:52.865000",
+          "confidence": 0.5565,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 6021040,
+          "timestamp_utc": "2022-12-18 16:39:51.045000",
+          "confidence": 0.7233,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 6193320,
+          "timestamp_utc": "2022-12-18 16:42:43.325000",
+          "confidence": 0.6644,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 6226200,
+          "timestamp_utc": "2022-12-18 16:43:16.205000",
+          "confidence": 0.583,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 6245860,
+          "timestamp_utc": "2022-12-18 16:43:35.865000",
+          "confidence": 0.6429,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 6296080,
+          "timestamp_utc": "2022-12-18 16:44:26.085000",
+          "confidence": 0.9797,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 6376780,
+          "timestamp_utc": "2022-12-18 16:45:46.785000",
+          "confidence": 0.7049,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 6395560,
+          "timestamp_utc": "2022-12-18 16:46:05.565000",
+          "confidence": 0.5364,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 6399500,
+          "timestamp_utc": "2022-12-18 16:46:09.505000",
+          "confidence": 0.6005,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 6434020,
+          "timestamp_utc": "2022-12-18 16:46:44.025000",
+          "confidence": 0.6541,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 6474580,
+          "timestamp_utc": "2022-12-18 16:47:24.585000",
+          "confidence": 0.6783,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 6499620,
+          "timestamp_utc": "2022-12-18 16:47:49.625000",
+          "confidence": 0.6949,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 6565900,
+          "timestamp_utc": "2022-12-18 16:48:55.905000",
+          "confidence": 0.5904,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 6568660,
+          "timestamp_utc": "2022-12-18 16:48:58.665000",
+          "confidence": 0.5874,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 6569740,
+          "timestamp_utc": "2022-12-18 16:48:59.745000",
+          "confidence": 0.7225,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 6570940,
+          "timestamp_utc": "2022-12-18 16:49:00.945000",
+          "confidence": 0.6568,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 6628360,
+          "timestamp_utc": "2022-12-18 16:49:58.365000",
+          "confidence": 0.6276,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 6630600,
+          "timestamp_utc": "2022-12-18 16:50:00.605000",
+          "confidence": 0.6424,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 6650740,
+          "timestamp_utc": "2022-12-18 16:50:20.745000",
+          "confidence": 0.8529,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 6757260,
+          "timestamp_utc": "2022-12-18 16:52:07.265000",
+          "confidence": 0.6217,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 6775100,
+          "timestamp_utc": "2022-12-18 16:52:25.105000",
+          "confidence": 0.5952,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 6777260,
+          "timestamp_utc": "2022-12-18 16:52:27.265000",
+          "confidence": 0.6281,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 6806240,
+          "timestamp_utc": "2022-12-18 16:52:56.245000",
+          "confidence": 0.5786,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 6844580,
+          "timestamp_utc": "2022-12-18 16:53:34.585000",
+          "confidence": 0.5273,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 6880800,
+          "timestamp_utc": "2022-12-18 16:54:10.805000",
+          "confidence": 0.7677,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 6926540,
+          "timestamp_utc": "2022-12-18 16:54:56.545000",
+          "confidence": 0.5242,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 7084980,
+          "timestamp_utc": "2022-12-18 16:57:34.985000",
+          "confidence": 0.5399,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 7167520,
+          "timestamp_utc": "2022-12-18 16:58:57.525000",
+          "confidence": 0.6844,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 7169920,
+          "timestamp_utc": "2022-12-18 16:58:59.925000",
+          "confidence": 0.5785,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 7239660,
+          "timestamp_utc": "2022-12-18 17:00:09.665000",
+          "confidence": 0.5873,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 7300560,
+          "timestamp_utc": "2022-12-18 17:01:10.565000",
+          "confidence": 0.7613,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 7303440,
+          "timestamp_utc": "2022-12-18 17:01:13.445000",
+          "confidence": 0.6551,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 7305180,
+          "timestamp_utc": "2022-12-18 17:01:15.185000",
+          "confidence": 0.6274,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 7471420,
+          "timestamp_utc": "2022-12-18 17:04:01.425000",
+          "confidence": 0.743,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 7628760,
+          "timestamp_utc": "2022-12-18 17:06:38.765000",
+          "confidence": 0.6085,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 7643720,
+          "timestamp_utc": "2022-12-18 17:06:53.725000",
+          "confidence": 0.5507,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 7645980,
+          "timestamp_utc": "2022-12-18 17:06:55.985000",
+          "confidence": 0.6576,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 7699980,
+          "timestamp_utc": "2022-12-18 17:07:49.985000",
+          "confidence": 0.82,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 7768120,
+          "timestamp_utc": "2022-12-18 17:08:58.125000",
+          "confidence": 0.7252,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 7831760,
+          "timestamp_utc": "2022-12-18 17:10:01.765000",
+          "confidence": 0.6564,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 7832800,
+          "timestamp_utc": "2022-12-18 17:10:02.805000",
+          "confidence": 0.6625,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 7885700,
+          "timestamp_utc": "2022-12-18 17:10:55.705000",
+          "confidence": 0.7407,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 8033480,
+          "timestamp_utc": "2022-12-18 17:13:23.485000",
+          "confidence": 0.7458,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 8035480,
+          "timestamp_utc": "2022-12-18 17:13:25.485000",
+          "confidence": 0.5171,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 8076980,
+          "timestamp_utc": "2022-12-18 17:14:06.985000",
+          "confidence": 0.7049,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 8085180,
+          "timestamp_utc": "2022-12-18 17:14:15.185000",
+          "confidence": 0.6518,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 8209080,
+          "timestamp_utc": "2022-12-18 17:16:19.085000",
+          "confidence": 0.7038,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 8232500,
+          "timestamp_utc": "2022-12-18 17:16:42.505000",
+          "confidence": 0.6399,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 8239200,
+          "timestamp_utc": "2022-12-18 17:16:49.205000",
+          "confidence": 0.621,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 8241300,
+          "timestamp_utc": "2022-12-18 17:16:51.305000",
+          "confidence": 0.8273,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 8242540,
+          "timestamp_utc": "2022-12-18 17:16:52.545000",
+          "confidence": 0.5465,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 8249460,
+          "timestamp_utc": "2022-12-18 17:16:59.465000",
+          "confidence": 0.6685,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 8315060,
+          "timestamp_utc": "2022-12-18 17:18:05.065000",
+          "confidence": 0.5646,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 8396180,
+          "timestamp_utc": "2022-12-18 17:19:26.185000",
+          "confidence": 0.5837,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 8456620,
+          "timestamp_utc": "2022-12-18 17:20:26.625000",
+          "confidence": 0.7253,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 8588600,
+          "timestamp_utc": "2022-12-18 17:22:38.605000",
+          "confidence": 0.9102,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 8783280,
+          "timestamp_utc": "2022-12-18 17:25:53.285000",
+          "confidence": 0.658,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 8875800,
+          "timestamp_utc": "2022-12-18 17:27:25.805000",
+          "confidence": 0.5811,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 8892860,
+          "timestamp_utc": "2022-12-18 17:27:42.865000",
+          "confidence": 0.5668,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 9069380,
+          "timestamp_utc": "2022-12-18 17:30:39.385000",
+          "confidence": 0.573,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 9075700,
+          "timestamp_utc": "2022-12-18 17:30:45.705000",
+          "confidence": 0.6572,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 9077960,
+          "timestamp_utc": "2022-12-18 17:30:47.965000",
+          "confidence": 0.5603,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 9084820,
+          "timestamp_utc": "2022-12-18 17:30:54.825000",
+          "confidence": 0.5162,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 9093900,
+          "timestamp_utc": "2022-12-18 17:31:03.905000",
+          "confidence": 0.5994,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 9096540,
+          "timestamp_utc": "2022-12-18 17:31:06.545000",
+          "confidence": 0.6619,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 9190100,
+          "timestamp_utc": "2022-12-18 17:32:40.105000",
+          "confidence": 0.6694,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 9226420,
+          "timestamp_utc": "2022-12-18 17:33:16.425000",
+          "confidence": 0.5086,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 9274340,
+          "timestamp_utc": "2022-12-18 17:34:04.345000",
+          "confidence": 0.5346,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 9276540,
+          "timestamp_utc": "2022-12-18 17:34:06.545000",
+          "confidence": 0.5576,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 9285360,
+          "timestamp_utc": "2022-12-18 17:34:15.365000",
+          "confidence": 0.6001,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 9351600,
+          "timestamp_utc": "2022-12-18 17:35:21.605000",
+          "confidence": 0.657,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 9371540,
+          "timestamp_utc": "2022-12-18 17:35:41.545000",
+          "confidence": 0.6823,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 9372860,
+          "timestamp_utc": "2022-12-18 17:35:42.865000",
+          "confidence": 0.9058,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 9374800,
+          "timestamp_utc": "2022-12-18 17:35:44.805000",
+          "confidence": 0.8731,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 9452720,
+          "timestamp_utc": "2022-12-18 17:37:02.725000",
+          "confidence": 0.8017,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 9464180,
+          "timestamp_utc": "2022-12-18 17:37:14.185000",
+          "confidence": 0.9357,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 9577400,
+          "timestamp_utc": "2022-12-18 17:39:07.405000",
+          "confidence": 0.5676,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 9596920,
+          "timestamp_utc": "2022-12-18 17:39:26.925000",
+          "confidence": 0.5492,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 9680280,
+          "timestamp_utc": "2022-12-18 17:40:50.285000",
+          "confidence": 0.517,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 9741560,
+          "timestamp_utc": "2022-12-18 17:41:51.565000",
+          "confidence": 0.6314,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 9772760,
+          "timestamp_utc": "2022-12-18 17:42:22.765000",
+          "confidence": 0.679,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 9775280,
+          "timestamp_utc": "2022-12-18 17:42:25.285000",
+          "confidence": 0.6209,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 9780040,
+          "timestamp_utc": "2022-12-18 17:42:30.045000",
+          "confidence": 0.7252,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 9794540,
+          "timestamp_utc": "2022-12-18 17:42:44.545000",
+          "confidence": 0.79,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 10245720,
+          "timestamp_utc": "2022-12-18 17:50:15.725000",
+          "confidence": 0.509,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 10312780,
+          "timestamp_utc": "2022-12-18 17:51:22.785000",
+          "confidence": 0.7393,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 10314140,
+          "timestamp_utc": "2022-12-18 17:51:24.145000",
+          "confidence": 0.6224,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 10315240,
+          "timestamp_utc": "2022-12-18 17:51:25.245000",
+          "confidence": 0.6553,
+          "metadata": {
+            "note": ""
+          }
+        }
+      ]
+    }
+  ]
+}

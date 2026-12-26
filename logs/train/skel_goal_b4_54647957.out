@@ -1,0 +1,109 @@
+Tesla P100-PCIE-16GB
+/ibex/user/alkhudmk/envs/osl/lib/python3.12/site-packages/torch/cuda/__init__.py:228: UserWarning: CUDA initialization: The NVIDIA driver on your system is too old (found version 12080). Please update your GPU driver by downloading and installing a new version from the URL: http://www.nvidia.com/Download/index.aspx Alternatively, go to: https://pytorch.org to install a PyTorch version that has been compiled with your version of the CUDA driver. (Triggered internally at /__w/pytorch/pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+[data] train 44 games, 129 headers | val 9 games | load 45s
+[train] it 200 loss 0.0885 (558s)
+[train] it 400 loss 0.0428 (1078s)
+[train] it 600 loss 0.0295 (1544s)
+[train] it 800 loss 0.0417 (2007s)
+[train] it 1000 loss 0.0076 (2467s)
+[val] it 1000 AP@1s vs pseudo-labels 0.2877
+[train] it 1200 loss 0.0044 (3202s)
+[train] it 1400 loss 0.0052 (3670s)
+[train] it 1600 loss 0.0013 (4148s)
+[train] it 1800 loss 0.0062 (4610s)
+[train] it 2000 loss 0.0095 (5072s)
+[val] it 2000 AP@1s vs pseudo-labels 0.2338
+[train] it 2200 loss 0.0048 (5800s)
+[train] it 2400 loss 0.0005 (6252s)
+[train] it 2600 loss 0.0009 (6709s)
+[train] it 2800 loss 0.0002 (7168s)
+[train] it 3000 loss 0.0002 (7618s)
+[val] it 3000 AP@1s vs pseudo-labels 0.3699
+[train] it 3200 loss 0.0002 (8340s)
+[train] it 3400 loss 0.0001 (8795s)
+[train] it 3600 loss 0.0006 (9251s)
+[train] it 3800 loss 0.0001 (9711s)
+[train] it 4000 loss 0.0015 (10160s)
+[val] it 4000 AP@1s vs pseudo-labels 0.3099
+[train] it 4200 loss 0.0028 (10885s)
+[train] it 4400 loss 0.0000 (11339s)
+[train] it 4600 loss 0.0000 (11787s)
+[train] it 4800 loss 0.0001 (12254s)
+[train] it 5000 loss 0.0000 (12717s)
+[val] it 5000 AP@1s vs pseudo-labels 0.3711
+[train] it 5200 loss 0.0007 (13439s)
+[train] it 5400 loss 0.0002 (13889s)
+[train] it 5600 loss 0.0001 (14338s)
+[train] it 5800 loss 0.0008 (14796s)
+[train] it 6000 loss 0.0003 (15247s)
+[val] it 6000 AP@1s vs pseudo-labels 0.3737
+[test] 133030: 18 peaks, 10 above 0.40
+[test] 133031: 16 peaks, 11 above 0.40
+[test] 133034: 33 peaks, 22 above 0.40
+[test] 133035: 7 peaks, 5 above 0.40
+[test] 133036: 7 peaks, 3 above 0.40
+[test] 133037: 11 peaks, 4 above 0.40
+[test] 133038: 18 peaks, 11 above 0.40
+[test] 133039: 16 peaks, 11 above 0.40
+[test] 133040: 11 peaks, 7 above 0.40
+[test] 133041: 13 peaks, 4 above 0.40
+[eval] ground truth headers: 5 total | in play: 5 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 56.28it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+skel_goal_b4                 18    40.23%    40.23%    40.23%    40.23%    40.23%      40.23%   100.0%    27.8%
+
+(5 in-play headers of 5 annotated; 50 fps bins)
+[eval] results saved -> runs/skel_goal_b4/eval/all/133030/map_results.json
+[eval] ground truth headers: 2 total | in play: 2 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 56.49it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+skel_goal_b4                 16    28.57%    28.57%    28.57%    28.57%    28.57%      28.57%   100.0%    12.5%
+
+(2 in-play headers of 2 annotated; 50 fps bins)
+[eval] results saved -> runs/skel_goal_b4/eval/all/133031/map_results.json
+[eval] ground truth headers: 5 total | in play: 5 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 56.43it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+skel_goal_b4                 33    28.03%    28.03%    28.03%    28.03%    28.03%      28.03%   100.0%    15.2%
+
+(5 in-play headers of 5 annotated; 50 fps bins)
+[eval] results saved -> runs/skel_goal_b4/eval/all/133034/map_results.json
+[eval] ground truth headers: 3 total | in play: 3 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 57.01it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+skel_goal_b4                  7    42.42%    42.42%    42.42%    42.42%    42.42%      42.42%    66.7%    28.6%
+
+(3 in-play headers of 3 annotated; 50 fps bins)
+[eval] results saved -> runs/skel_goal_b4/eval/all/133035/map_results.json
+[eval] ground truth headers: 3 total | in play: 3 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 57.56it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+skel_goal_b4                  7    42.42%    42.42%    42.42%    42.42%    42.42%      42.42%    66.7%    28.6%
+
+(3 in-play headers of 3 annotated; 50 fps bins)
+[eval] results saved -> runs/skel_goal_b4/eval/all/133036/map_results.json
+[eval] ground truth headers: 0 total | in play: 0 | excluded: 0
+Traceback (most recent call last):
+  File "/home/alkhudmk/ai4sports_semester2/headers/train.py", line 522, in <module>
+    main()
+  File "/home/alkhudmk/ai4sports_semester2/headers/train.py", line 496, in main
+    scores = {"all": pe.score_games(all_paths, out / "eval" / "all", name=out.name, label=LABEL),
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/alkhudmk/ai4sports_semester2/headers/pff_eval.py", line 38, in score_games
+    r = osl.evaluate(gt, [name], work_dir / gid,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/alkhudmk/ai4sports_semester2/opensportslib/scripts/run_h5_header_rule_inference.py", line 635, in evaluate
+    vector_size = int(FPS * (max(gt_ms) / 1000.0)) + FPS * 60
+                             ^^^^^^^^^^
+ValueError: max() iterable argument is empty

@@ -1,0 +1,59 @@
+TASK: localization
+VERSION: 2
+
+SYSTEM:
+  paths:
+    work_dir: /home/alkhudmk/ai4sports_semester2/outputs/b0_final
+  device: cpu
+  gpu:
+    count: 0
+
+DATA:
+  common:
+    dataset_name: headers_128083
+    data_root: /ibex/user/alkhudmk/fwc2022/128083
+    classes:
+      - header
+    splits:
+      test:
+        type: H5OSLJsonSpotting
+        annotation_path: /home/alkhudmk/ai4sports_semester2/outputs/b0_final/manifest_128083.json
+        source_path: /ibex/user/alkhudmk/fwc2022/128083
+        dataloader:
+          batch_size: 1
+          shuffle: false
+          num_workers: 0
+          pin_memory: false
+  inputs:
+    tracking:
+      modality: player_joints_h5
+      representation: raw
+      source:
+        format: h5
+      sampling: {}
+      transform: {}
+      augmentations: {}
+      params: {}
+
+MODEL:
+  metadata:
+    family: RuleBased
+    runner:
+      type: runner_h5_header_rule
+  components:
+    rule:
+      kind: algorithm
+      source:
+        provider: opensportslib
+        registry: rule_based
+        name: h5_header_distance_speed_angle
+      params:
+        label: header
+        head_name: action
+  topology: []
+
+TRAIN:
+  trainer:
+    type: trainer_rule_based
+  execution:
+    enabled: false

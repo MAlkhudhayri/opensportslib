@@ -1,0 +1,7 @@
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Downloading '133031/live_joints.h5' to '/ibex/user/alkhudmk/fwc2022/.cache/huggingface/download/133031/8Z-TSWIL7e6vEyNZphuPAvbf1fQ=.eb439a9d350ef2e53d4d9a2d44ab5d842e21c63591b7327e707b3099fd1735a8.incomplete'
+Downloading '133031/live_ball.h5' to '/ibex/user/alkhudmk/fwc2022/.cache/huggingface/download/133031/2yLME5PiNs73_gaOvUyLc_6zmgg=.19e141bc35a520da75766cb6d2cf49647d4429bd7f0ed65d84aabd397d50f52d.incomplete'
+Download complete. Moving file to /ibex/user/alkhudmk/fwc2022/133031/live_ball.h5
+Fetching 2 files:  50%|█████     | 1/2 [00:36<00:36, 36.38s/it]Download complete. Moving file to /ibex/user/alkhudmk/fwc2022/133031/live_joints.h5
+Fetching 2 files: 100%|██████████| 2/2 [08:03<00:00, 241.65s/it]Fetching 2 files: 100%|██████████| 2/2 [08:03<00:00, 241.65s/it]
+133031: 183095 frames, 3479260 player rows -> /ibex/user/alkhudmk/fwc2022/features/133031.npz (180 MB)
+133031 OK

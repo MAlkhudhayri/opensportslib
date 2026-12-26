@@ -1,0 +1,9 @@
+GNU 12.2.0 is now loaded
+Loading module for FFmpeg
+FFmpeg 7.0.1 and GCC 12.2.0 are now loaded
+
+Loading ffmpeg/7.0.1/gnu-12.2.0
+  Loading requirement: gcc/12.2.0
+task 48: M49 -> 128068  Tue Dec  1 11:33:55 AM +03 2026
+For more details, check out https://huggingface.co/docs/huggingface_hub/main/en/guides/download#download-files-to-local-folder.
+ls: cannot access '/ibex/scratch/alkhudmk/fdp_video/raw/M49/FeedProgram.mp4': No such file or directory

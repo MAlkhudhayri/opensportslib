@@ -1,0 +1,14 @@
+Tesla V100-SXM2-32GB, 32768 MiB
+torch 2.9.1+cu128 cuda True cv2 5.0.0
+2026-12-01 13:05:05,389 | INFO | Save directory: /ibex/user/alkhudmk/fdp_video_runs/smoke/rny008_gsm/smoke_gpu3
+Traceback (most recent call last):
+  File "/home/alkhudmk/ai4sports_semester2/opensportslib/tools/training/localization.py", line 43, in <module>
+    main()
+  File "/home/alkhudmk/ai4sports_semester2/opensportslib/tools/training/localization.py", line 24, in main
+    my_model.train(
+  File "/home/alkhudmk/ai4sports_semester2/opensportslib/opensportslib/apis/localization.py", line 334, in train
+    check_config(self.config, split="train")
+  File "/home/alkhudmk/ai4sports_semester2/opensportslib/opensportslib/core/utils/load_annotations.py", line 865, in check_config
+    assert train_bs % cfg.TRAIN.execution.acc_grad_iter == 0
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

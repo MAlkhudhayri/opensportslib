@@ -1,0 +1,40 @@
+{
+  "model": "b3",
+  "protocol": "human",
+  "params": 159489,
+  "iters": 3000,
+  "best_val_iter": null,
+  "best_val_ap1s_pseudo": -1.0,
+  "val_f1_pseudo": NaN,
+  "threshold": 0.5,
+  "train_time_s": 2364.6595315933228,
+  "history": [],
+  "test": {
+    "b3_human_s1": {
+      "num_predictions": 96,
+      "mAP_per_delta": {
+        "1s": 0.40965904003776693,
+        "2s": 0.43196672608437314,
+        "3s": 0.43196672608437314,
+        "4s": 0.4734560576017946,
+        "5s": 0.4845085489611243
+      },
+      "tight_avg_mAP": 0.44631141975388644,
+      "recall_at_1s": 0.6842105263157895,
+      "precision_at_1s": 0.40625
+    },
+    "b3_human_s1@thr": {
+      "num_predictions": 48,
+      "mAP_per_delta": {
+        "1s": 0.3660724896019014,
+        "2s": 0.38146167557932265,
+        "3s": 0.38146167557932265,
+        "4s": 0.38146167557932265,
+        "5s": 0.38146167557932265
+      },
+      "tight_avg_mAP": 0.3783838383838384,
+      "recall_at_1s": 0.5263157894736842,
+      "precision_at_1s": 0.625
+    }
+  }
+}

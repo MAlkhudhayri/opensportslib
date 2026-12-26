@@ -1,0 +1,40 @@
+Tesla V100-SXM2-32GB, 570.86.15
+torch 2.9.1+cu128 cuda available True
+[data] train 44 games, 53668 headers | val 9 games | load 14082s
+[train] it 200 loss 0.0669 (16446s)
+[train] it 400 loss 0.0378 (17086s)
+[train] it 600 loss 0.0306 (17785s)
+[train] it 800 loss 0.0225 (18358s)
+[train] it 1000 loss 0.0349 (19017s)
+[val] it 1000 AP@1s mean over classes 0.6992 | PASS:0.959 HEADER:0.740 HIGH:0.815 OUT:0.718 CROSS:0.794 THROW:0.987 SHOT:0.529 PLAYER:0.504 FREE:0.247
+[train] it 1200 loss 0.0279 (20150s)
+[train] it 1400 loss 0.0285 (20516s)
+[train] it 1600 loss 0.0277 (21005s)
+[train] it 1800 loss 0.0303 (21463s)
+[train] it 2000 loss 0.0278 (21859s)
+[val] it 2000 AP@1s mean over classes 0.7983 | PASS:0.973 HEADER:0.861 HIGH:0.880 OUT:0.753 CROSS:0.878 THROW:0.992 SHOT:0.734 PLAYER:0.603 FREE:0.510
+[train] it 2200 loss 0.0277 (22647s)
+[train] it 2400 loss 0.0310 (22963s)
+[train] it 2600 loss 0.0281 (23251s)
+[train] it 2800 loss 0.0196 (23566s)
+[train] it 3000 loss 0.0247 (24017s)
+[val] it 3000 AP@1s mean over classes 0.8293 | PASS:0.975 HEADER:0.888 HIGH:0.889 OUT:0.783 CROSS:0.886 THROW:0.992 SHOT:0.781 PLAYER:0.656 FREE:0.614
+[train] it 3200 loss 0.0249 (24754s)
+[train] it 3400 loss 0.0295 (25046s)
+[train] it 3600 loss 0.0301 (25324s)
+[train] it 3800 loss 0.0335 (25826s)
+[train] it 4000 loss 0.0233 (26262s)
+[val] it 4000 AP@1s mean over classes 0.8390 | PASS:0.977 HEADER:0.898 HIGH:0.881 OUT:0.814 CROSS:0.912 THROW:0.993 SHOT:0.764 PLAYER:0.658 FREE:0.654
+[train] it 4200 loss 0.0343 (26979s)
+[train] it 4400 loss 0.0333 (27525s)
+[train] it 4600 loss 0.0197 (28237s)
+[train] it 4800 loss 0.0192 (28521s)
+[train] it 5000 loss 0.0211 (28835s)
+[val] it 5000 AP@1s mean over classes 0.8520 | PASS:0.980 HEADER:0.910 HIGH:0.902 OUT:0.826 CROSS:0.919 THROW:0.993 SHOT:0.771 PLAYER:0.680 FREE:0.688
+[train] it 5200 loss 0.0206 (29609s)
+[train] it 5400 loss 0.0235 (30144s)
+[train] it 5600 loss 0.0188 (30474s)
+[train] it 5800 loss 0.0208 (30942s)
+[train] it 6000 loss 0.0238 (31392s)
+[val] it 6000 AP@1s mean over classes 0.8531 | PASS:0.981 HEADER:0.905 HIGH:0.899 OUT:0.822 CROSS:0.921 THROW:0.994 SHOT:0.778 PLAYER:0.681 FREE:0.696
+[2026-12-02T00:59:40.038] error: *** JOB 56839948 ON gpu214-14 CANCELLED AT 2026-12-02T00:59:40 DUE TO TIME LIMIT ***

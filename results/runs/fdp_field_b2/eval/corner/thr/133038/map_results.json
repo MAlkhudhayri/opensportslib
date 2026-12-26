@@ -1,0 +1,15 @@
+{
+  "fdp_field_b2": {
+    "num_predictions": 14,
+    "mAP_per_delta": {
+      "1s": 1.0,
+      "2s": 1.0,
+      "3s": 1.0,
+      "4s": 1.0,
+      "5s": 1.0
+    },
+    "tight_avg_mAP": 1.0,
+    "recall_at_1s": 1.0,
+    "precision_at_1s": 1.0
+  }
+}

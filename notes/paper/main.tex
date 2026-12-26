@@ -1,0 +1,412 @@
+\documentclass[10pt,twocolumn,letterpaper]{article}
+
+%%%%%%%%% PAPER TYPE
+% \usepackage{cvpr}              % camera-ready
+% \usepackage[review]{cvpr}      % anonymous review version
+\usepackage[pagenumbers]{cvpr}   % preprint with authors and page numbers
+
+\input{preamble}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{amsmath}
+\usepackage{xcolor}
+\definecolor{cvprblue}{rgb}{0.21,0.49,0.74}
+\usepackage[pagebackref,breaklinks,colorlinks,allcolors=cvprblue]{hyperref}
+
+\def\confName{CVPR}
+\def\confYear{2027}
+
+\newcommand{\B}[1]{\textbf{#1}}
+\newcommand{\mAP}{mAP}
+
+\title{Benchmarking Modalities for Action Spotting AI4Sports}
+
+\author{Mohammed Alkhudhayri \qquad Drishya Karki \qquad Silvio Giancola\\
+King Abdullah University of Science and Technology (KAUST), OpenSportsLab\\
+{\tt\small mohammed.alkhuhdayri@kaust.edu.sa}
+}
+
+\begin{document}
+\maketitle
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{abstract}
+Modern optical tracking outputs 29 three-dimensional joints for every player at 50\,Hz, which puts the physics of a ball contact, how a body met the ball and what the ball did next, directly in coordinates rather than latent in pixels. We study action spotting from this signal on all 64 matches of the 2022 FIFA World Cup. The tracking ships with header labels that are the output of a hand-written rule, so any model trained on them imitates the rule; we remove that circularity by aligning two independent event feeds, PFF (10 classes, 87,939 events) and the official FIFA FDP-2022 data (15 classes, 94,617 events), to the tracking clock with per-period offsets and, for FDP, by shared FIFA player ids. Against these labels the rule proposes almost every header (97.5\% recall) but ranks poorly (precision under 49\%, 61.0 tight-average \mAP{}), and a learned spatiotemporal model leads it by 22.3 points with a 95\% interval of 19.8 to 25.0 over ten test matches. A ladder of ten models over three input representations, a 23-node field graph of player summaries, the 30-node skeleton of the player nearest the ball, and both together, isolates what each design adds. Three findings organise the results. First, the player nearest the ball is the actor on 95\% of headers and 97\% of passes but only 31\% of tackles and 24\% of fouls, which predicts where a one-body skeleton model wins (headers, 86.2 $\pm$ 0.3 for CTR-GCN over three seeds) and where it loses (tackles, fouls, and events defined by the ball's destination). Second, training one model on all classes lifts the sparse classes by 9 to 14 points, because every class shares one contact detector. Third, a two-level model whose frame layer, an adaptive hypergraph convolution over players, weights the four nearest bodies read by a shared CTR-GCN, is the only model that holds the skeleton's header accuracy while scoring the context classes; its ablation attributes CROSS +7.8, FREE KICK +8.8 and SHOT +4.5 to the frame layer and the best TACKLE score to reading more than one body. Both aligned label sets, with pointers into the tracking and 100,102 pre-cut skeleton clips, are released.
+\end{abstract}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Introduction}
+\label{sec:intro}
+
+Action spotting in football is usually posed as a video problem~\cite{giancola2018soccernet,deliege2021soccernetv2,hong2022spotting}. Player tracking offers a different route. Optical systems now deliver 3D joint positions for every player at 50\,Hz, and for a contact event the relevant evidence, how close a body part came to the ball and what the ball did next, is represented explicitly in those coordinates. Detection from tracking is also cheap: in our pipeline a match reduces to 230\,MB of features and under a minute of inference, against tens of gigabytes of video decoding.
+
+The dataset we work on, 64 matches of skeletal tracking from the 2022 FIFA World Cup, ships with a competent rule-based header spotter and with labels. The labels, however, are the rule's own output, and the one match with human annotations was annotated from the rule's candidates (Sec.~\ref{sec:circular}). A model trained and scored on them can only be measured as an imitation of the rule. This paper starts by removing that ceiling, and then asks a question the ceiling had hidden: for a given event class, which part of the tracking signal decides it, the body of the player who acts, or the players around them?
+
+We align two independent event feeds to the tracking. PFF labels ten action classes on the same matches; the official FIFA FDP-2022 data labels fifteen and carries the acting player's FIFA id, which the tracking also carries. The alignment gives, for every one of 182,556 events, a game, a frame and a player, and it lets us measure one quantity that turns out to explain most of our results: how often the player nearest the ball is the one who performs the event (Tab.~\ref{tab:nearest}).
+
+Over these labels we evaluate a ladder of ten models on three input representations: a \emph{field graph} of 23 nodes (the ball and 22 players, each a summary of its skeleton), the full 30-node \emph{skeleton} of the player nearest the ball, and the two \emph{together}. Each rung changes one thing. The ladder runs from a hand-written rule (B0) through flat per-frame and temporal models (B1, B2), graph convolution with a recurrent head (B3), a spatiotemporal attention network (B4), CTR-GCN~\cite{chen2021ctrgcn} (B5), hypergraph networks~\cite{feng2019hgnn,zhou2024adaptivehyper} (B6, B8), a learned selector over candidate skeletons after IIP-Transformer~\cite{wang2021iip} (B7), and a two-level model (B9) whose frame layer decides which bodies matter and whose skeleton layer reads them.
+
+\paragraph{Contributions.}
+\begin{enumerate}
+\item Two independent label sets aligned to the FWC2022 skeletal tracking, PFF (10 classes) and FIFA FDP-2022 (15 classes), with per-period clock offsets validated on human labels and, for FDP, player-level matching through shared FIFA ids. We release them with 100,102 pre-cut skeleton clips (Sec.~\ref{sec:labels}).
+\item A measurement that explains the ladder: the nearest player is the actor on 92 to 100\% of headers, passes, crosses and set pieces, and on under half of tackles, fouls and aerial duels. One-body skeleton models win exactly the first group (Sec.~\ref{sec:why}).
+\item A re-evaluation of the rule and of ten learned models against labels independent of the rule, with bootstrap intervals over ten test matches (Sec.~\ref{sec:ladder}), including the result that removing 21 of 22 players helps a flat temporal model by 7.4 points and leaves per-node models unchanged (Sec.~\ref{sec:onebody}).
+\item Joint training over all classes, which lifts SHOT, CROSS, TACKLE and FREE KICK by 9 to 14 points over single-class training (Sec.~\ref{sec:joint}), and a two-level body-and-context model with an ablation that attributes each gain to one of its two streams (Sec.~\ref{sec:b9}).
+\end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Related work}
+\label{sec:related}
+
+\paragraph{Action spotting.} SoccerNet~\cite{giancola2018soccernet,deliege2021soccernetv2} defines the task as temporally precise event detection scored by tolerance-based average precision; the tight average over 1 to 5\,s tolerances is the convention we adopt, as does the rule-based spotter we compare against. Hong \etal~\cite{hong2022spotting} showed that precise spotting benefits from frame-level temporal modelling over a dense feature stream, which our temporal convolution baseline mirrors on tracking features.
+
+\paragraph{Skeleton-based action recognition.} ST-GCN~\cite{yan2018stgcn} introduced graph convolution over the kinematic tree with per-joint temporal convolution; CTR-GCN~\cite{chen2021ctrgcn} refines a shared topology per channel from pairwise feature differences; hypergraph networks~\cite{feng2019hgnn} aggregate through learned groups of nodes, and the Adaptive Hyper-GCN of Zhou \etal~\cite{zhou2024adaptivehyper} builds non-uniform hyperedges in a learned embedding space with virtual joints. IIP-Transformer~\cite{wang2021iip} separates intra-part from inter-part attention. These models classify a trimmed clip of one body. We apply them to spotting in untrimmed matches, where the first question is which body to read, and we use the player graph of the whole frame as the outer level of a two-level model.
+
+\paragraph{Tracking-based event models.} The OpenSportsLab library provides a graph pipeline for spotting from tracking, with per-frame player graphs and six edge constructions; our B3 instantiates it. Over-smoothing of node representations with depth~\cite{li2018deeper} is well documented; we measure its effect on a single-entity event under mean pooling (Sec.~\ref{sec:mech}).
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Data and labels}
+\label{sec:labels}
+
+\subsection{Tracking}
+The dataset FWC2022-skeleton-headers, published by OpenSportsLab, covers the 64 matches of the 2022 FIFA World Cup. Per match it holds a ball track at 50\,Hz (position, UTC timestamp, period flag) and a joints table with 29 3D joints for every tracked person at 50\,Hz, about 12.4\,M rows and 14\,GB per match. Rows are unsorted, missing coordinates use a $-1$ sentinel, officials appear with a team flag of $-1$, and the ball is invalid on 23 to 51\% of frames depending on the match. Each person carries a FIFA player id.
+
+\subsection{The shipped labels are the rule's output}
+\label{sec:circular}
+The dataset's header annotations, 11,435 events over 64 matches, carry the metadata \texttt{created\_by: h5\_header\_skeleton\_recall\_rule}: they are the detections of one variant of the rule-based spotter. The single match with human labels, the final (139 headers), was annotated from the same candidates: 107 of the 139 human times fall within one 50\,Hz frame of a rule detection and all 139 within 1\,s, with a median gap of 11\,ms; for uniformly random times the corresponding rates are 0.08\% and 4.7\%. A model trained on these labels is therefore measured on how well it ranks the rule's candidates, never on whether it finds headers the rule misses. Every result in this paper is instead measured against one of the two feeds below.
+
+\subsection{PFF: ten classes on the same matches}
+The PFF event feed labels the same 64 matches with ten action classes (Tab.~\ref{tab:feeds}); a header is a possession event played with the head. Its game ids and clocks differ from the tracking's, so we fit a crosswalk: a one-to-one mapping of the 64 games with no collisions, and one UTC offset per period, since the video clock PFF uses runs through half time while the match clock stops. Offsets are the modal difference between PFF headers and the rule's detections in 200\,ms bins, refined by the median residual. PFF stamps the possession event rather than the contact; against the final's human labels it is early by a median of 167\,ms (sd 61\,ms), which we correct for the HEADER class. The feed's single-label resolution ranks HEADER below TACKLE, THROW IN, FREE KICK and GOAL, so a headed goal is a GOAL and precision figures against PFF headers are lower bounds.
+
+\subsection{FDP-2022: fifteen classes with player ids}
+The official FIFA FDP-2022 event data uses the tracking's own match ids. Its clock is a match run time that keeps running through the break; we fit one UTC offset per period by the same modal procedure on events played with the head: 94.2\% of its 4,227 head events fall within 500\,ms of a rule detection after alignment. Seven short periods (extra time, shoot-outs) use the metadata's phase start with the game's own correction. FDP stamps the contact itself: against the human labels the median gap is 8\,ms with a 74\,ms spread, so no shift is applied. FDP tags the body part only on passes, clearances, attempts and throw-ins, so it holds 4,227 headers against PFF's 5,723 and covers 87 of the final's 139 human headers where PFF covers nearly all; 92\% of FDP headers have a PFF header within 500\,ms. Its actor ids are FIFA player ids, the same namespace as the tracking's: on the final, all 32 players the rule attributed headers to appear in FDP's actor column. That shared id turns the join from a time match into a person match (Sec.~\ref{sec:why}).
+
+\begin{table}[t]
+\centering\footnotesize\setlength{\tabcolsep}{3.5pt}
+\caption{The two aligned label sets. Events over 64 matches; the SoccerNet-GAR split (45/9/10 games) is used throughout, with the final held out of training.}
+\label{tab:feeds}
+\begin{tabular}{@{}llrp{2.3cm}@{}}
+\toprule
+feed & class & events & notes \\
+\midrule
+PFF & PASS & 57,516 & \\
+    & PLAYER SUCC. TACKLE & 10,943 & possession outcome \\
+    & OUT & 5,878 & not a player action \\
+    & HEADER & 5,723 & shifted $+167$\,ms \\
+    & THROW IN & 2,598 & \\
+    & CROSS & 2,175 & \\
+    & FREE KICK & 1,788 & \\
+    & SHOT & 1,041 & \\
+    & GOAL, HIGH PASS & 188, 89 & too few test events \\
+\midrule
+FDP & PASS & 61,476 & \\
+    & AERIAL DUEL & 4,846 & two bodies \\
+    & TACKLE & 4,288 & the challenge itself \\
+    & HEADER & 4,227 & body part on 4 event types \\
+    & CLEARANCE & 4,083 & \\
+    & BLOCK & 3,059 & \\
+    & THROW IN & 2,624 & \\
+    & CROSS & 2,339 & \\
+    & FREE KICK & 1,824 & \\
+    & FOUL & 1,625 & two bodies \\
+    & SHOT & 1,478 & \\
+    & GOAL KICK & 1,001 & \\
+    & INTERCEPTION & 979 & \\
+    & CORNER & 572 & \\
+    & GOAL & 196 & too few test events \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Three input representations}
+\label{sec:inputs}
+Each match is reduced once, offline, to 25\,fps tensors; the raw joints are then discarded.
+
+\textbf{Field graph.} Each player's 29 joints are reduced to 21 numbers: head centre (mean of nose, eyes, ears) and its velocity along the player's own track, hip position, wrist and ankle heights, head offset and distance to the ball, nearest-wrist distance to the ball, team and validity flags. The ball is node 0 and players are sorted by head-to-ball distance into slots 1 to 22, so slot 1 is the player nearest the ball. $X \in \mathbb{R}^{T\times 23\times 21}$, 230\,MB per match.
+
+\textbf{Skeleton.} The ball plus the 29 joints of the player nearest the ball, 30 nodes with 12 features each (position, velocity, offset and distance to the ball, flags), with fixed edges: the 28-bone kinematic tree plus the ball linked to nose, wrists and ankles.
+
+\textbf{Both.} The field graph concatenated with the skeletons of the four players nearest the ball (143 nodes), with candidates matched to field slots by position at every frame.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Methods}
+\label{sec:methods}
+
+\subsection{Task and evaluation}
+Spotting is frame-level classification at 25\,fps decoded into events: frames within $\pm 2$ of an annotated event are positive, out-of-play frames are excluded, and per-frame probabilities are turned into events by greedy peak picking with $\pm 0.5$\,s suppression. We score with the rule's own evaluator, the OpenSportsLab \texttt{GroundTruth} and \texttt{evaluate} routines, per match, and report the mean over the ten test matches of the tight-average \mAP{} (mean of \mAP{} at 1 to 5\,s tolerances). Unless stated otherwise, figures are at an operating point, the per-class confidence threshold that maximises F1 at 1\,s on the validation matches; Sec.~\ref{sec:thr} reports the unthresholded figure alongside. Training uses 44 matches, validation 9, test 10, following the SoccerNet-GAR game split, with the final excluded from training because it is the only match with human labels. Labels come from exactly one feed per experiment; we never merge a feed with the rule's output.
+
+\subsection{Models}
+\label{sec:models}
+Every model maps a clip of node features $x \in \mathbb{R}^{B\times L\times N\times F}$ and a node mask to per-frame logits, one per class. Clips are 64 frames. Table~\ref{tab:models} lists the ladder; each rung changes one thing.
+
+\begin{table}[t]
+\centering\footnotesize\setlength{\tabcolsep}{3.5pt}
+\caption{The model ladder. Params are for the field graph; B5 on the skeleton has 63k. All models share features, clip length, sampling, loss, optimiser, iteration count, decoding and evaluator.}
+\label{tab:models}
+\begin{tabular}{@{}lp{1.45cm}p{3.9cm}r@{}}
+\toprule
+ & adds & architecture & params \\
+\midrule
+B0 & nothing & hand-written rule: head-ball distance, ball height, trajectory bend, dwell; confidence $1-d/d_{\max}$ & 0 \\
+B1 & learning & flatten $23\times21$ $\to$ MLP, per frame & 380k \\
+B2 & time & flatten $\to$ 4 residual dilated Conv1d blocks ($\pm$15 frames) & 914k \\
+B3 & graph & GraphConv $\times 4$ over the frame graph, mean pool $\to$ bidirectional GRU & 159k \\
+B4 & space $\times$ time & $3\times$[masked attention over nodes $\to$ per-node Conv1d $\to$ FFN] $\to$ mean and max pool & 234k \\
+B5 & topology & CTR-GCN~\cite{chen2021ctrgcn}: shared learned topology refined per channel, multi-scale temporal branch & 63k \\
+B6 & hyperedges & HyperGCN~\cite{feng2019hgnn}: soft assignment to 8 hyperedges, pool and scatter, per-node Conv1d & 198k \\
+B7 & selection & self-attention over 4 candidate skeletons, straight-through Gumbel pick~\cite{jang2017gumbel}, B5 body & 81k \\
+B8 & adaptive hyperedges & Adaptive Hyper-GCN~\cite{zhou2024adaptivehyper}: kNN hyperedges in a learned space, 3 virtual joints, divergence loss & 76k \\
+B9 & frame over body & B8 frame layer over 23 players weights 4 candidate skeletons read by a shared B5; candidates exchange over the frame hypergraph & 117k \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{B9, the two-level model.} The frame layer is the Adaptive Hyper-GCN of B8 run over the 23 field nodes with a temporal branch. In its embedding space the player nearest the ball defines one hyperedge, a softmax over its six nearest players with itself included, so it always carries the largest weight; restricted to the four players with skeletons, that hyperedge gives each candidate's relevance $w_{t,k}$, and the nearest player's node embedding is kept as frame context $c_t$. The skeleton layer is one CTR-GCN shared across the four candidate skeletons, giving body embeddings $z_{t,k}$; the candidates then exchange information over the frame hypergraph restricted to them, $z' = z + \mathrm{GELU}(W\,H_c z)$. The readout is $\mathrm{MLP}([\sum_k w_{t,k} z'_{t,k};\ c_t])$. Distances in the hyperedge construction use a finite floor so that frames with no players present, which occur out of play inside a clip, do not produce undefined gradients.
+
+\subsection{Training}
+Events occupy under 0.1\% of frames. Each batch of 64 clips is sampled 40\% centred on an event, 30\% on hard negatives (ball within 1\,m of a head with no event within $\pm 1$\,s, for headers; any in-play frame near the ball otherwise), 30\% uniformly in play; positive frames carry loss weight 5. AdamW, one-cycle schedule, 6,000 iterations, gradient clipping at 1. For single-class training the model has one output; for joint training (Sec.~\ref{sec:joint}) it has one output per class with binary cross-entropy per class, the checkpoint chosen on the mean validation AP over classes and one threshold per class.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Results}
+\label{sec:results}
+
+\subsection{The ladder on independent header labels}
+\label{sec:ladder}
+
+Table~\ref{tab:ladder} scores the rule and the learned models on PFF headers over the ten test matches. The rule reaches 97.5\% recall and 47.6\% precision, for 61.0 tight-average \mAP{}: it proposes almost every header and twice as many non-headers, and its confidence, a thresholded distance, does not rank them. On the single human-labelled match its true and false detections have the same median contact distance, 0.19 against 0.20\,m, while the quantities that do separate them (trajectory bend 107$^\circ$ against 54$^\circ$, speed change 17.5 against 8.3\,m/s) are consumed as hard gates and discarded. Re-scoring the rule's unchanged detections with a learned confidence raises its \mAP{} by 11.9 to 15.5 points on that match: the rule is a good proposer and a poor scorer.
+
+\begin{table}[t]
+\centering\footnotesize\setlength{\tabcolsep}{3.5pt}
+\caption{Single-class header spotting against PFF labels, ten test matches, tight-average \mAP{} at the operating point, recall and precision at 1\,s. Three-seed means where available. Bootstrap over matches, 20,000 resamples.}
+\label{tab:ladder}
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}l@{\hskip 4pt}r@{\hskip 4pt}r@{\hskip 4pt}r@{\hskip 4pt}r@{\hskip 4pt}l@{}}
+\toprule
+method & params & \mAP & R@1s & P@1s & $\Delta$ vs B0, 95\% CI \\
+\midrule
+B0 rule & 0 & 61.0 & 97.5 & 47.6 & \\
+B1 MLP & 380k & 61.9 & 71.9 & 68.9 & $+0.9$ ($-2.9$, 4.8) \\
+B2 TCN & 914k & 73.4 & 87.7 & 76.0 & $+12.3$ (7.9, 16.6) \\
+B3 GCN, full & 159k & 75.3 & 86.4 & 76.2 & $+14.3$ (10.5, 18.4) \\
+B3 GCN, none & 159k & 79.6 & 89.2 & 75.0 & $+18.5$ (15.6, 21.7) \\
+B5 CTR-GCN & 63k & 82.1 & 90.8 & 87.7 & $+21.1$ (18.9, 23.4) \\
+B6 HyperGCN & 198k & 82.1 & 91.8 & 86.3 & $+21.1$ (18.0, 24.2) \\
+B4 ST-GNN, 3 seeds & 234k & 84.3$\pm$0.7 & 93.4 & 86.8 & $+22.3$ (19.8, 25.0) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Three readings. \textbf{Learning alone does not beat the rule}: B1, a per-frame model, gains 0.9 points with an interval that crosses zero, because a header is a change of the ball's trajectory at a head and no single frame contains a change. \textbf{Time does}: giving the flat model 1.2\,s of context (B2) is the largest single step in the ladder, 11.5 points. \textbf{Graph edges hurt}: B3 with no edges beats B3 with a fully connected frame graph by 4.3 points, because message passing averages the nearest player with 21 others who carry nothing about the header (Sec.~\ref{sec:mech}). Above B3, the three spatial operators of B4, B5 and B6 land within 1.3 points of each other; what they share is a per-node temporal branch, and B3, which pools nodes before its recurrent head, sits below them even without edges. Every model from B2 upward beats the rule on 9 or 10 of the 10 matches.
+
+\subsection{One player, one body}
+\label{sec:onebody}
+
+If a header is decided by one player, a model should not need the other 21. \textbf{Two nodes.} Keeping only the ball and the nearest player (Tab.~\ref{tab:onebody}, left) gains the flat temporal model 7.4 points and leaves the per-node models within seed noise: over three seeds B4 scores 84.3 $\pm$ 0.7 on 23 nodes and 84.9 $\pm$ 0.5 on two. The other players are noise that a flattened model cannot ignore and a per-node model already does. \textbf{The body.} Giving the models the nearest player's full skeleton (Tab.~\ref{tab:onebody}, right) matches the field graph for the attention model, 84.8 $\pm$ 0.4 against 84.9 $\pm$ 0.5, and improves it for CTR-GCN, the model built for bone graphs: 86.2 $\pm$ 0.3 over three seeds (86.6, 86.2, 85.9), the best single-class header detector we measured, 1.4 points above B4 on the same input with non-overlapping spreads.
+
+\begin{table}[t]
+\centering\footnotesize\setlength{\tabcolsep}{3.5pt}
+\caption{Reducing the input, PFF headers. Left: ball plus nearest player as two field-graph nodes. Right: the nearest player's 30-node skeleton. Seed 0 unless a spread is given (3 seeds).}
+\label{tab:onebody}
+\begin{tabular}{@{}lrr@{\hskip 12pt}r@{}}
+\toprule
+model & 23 nodes & 2 nodes & skeleton \\
+\midrule
+B2 TCN & 73.4 & 80.8 & \\
+B3 GCN, no edges & 79.6 & & 82.3 \\
+B4 ST-GNN & 84.3 $\pm$ 0.7 & 84.9 $\pm$ 0.5 & 84.8 $\pm$ 0.4 \\
+B5 CTR-GCN & 82.1 & 84.2 & \B{86.2 $\pm$ 0.3} \\
+B6 HyperGCN & 82.1 & 84.1 & 84.9 \\
+B8 AH-GCN & & & 84.2 $\pm$ 1.2 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{A learned selector does not beat the nearest-player rule.} B7 is presented with the four nearest players' skeletons and learns which one to read. With the same body model it loses to the hard nearest-player choice on every class with enough data: HEADER 82.9 against 86.6, PASS 78.7 against 81.4, CROSS 51.0 against 61.9, and ties within noise on the sparse classes. Section~\ref{sec:why} shows why there was almost nothing to select.
+
+\subsection{Other classes on one body}
+\label{sec:classes}
+
+Table~\ref{tab:skelclasses} trains the skeleton models one class at a time on the PFF classes with enough test events, next to the best field-graph model for each. The body-owned classes, HEADER and SHOT, favour the skeleton; the classes defined by where the ball goes, CROSS, OUT and THROW IN, favour the field graph by 2 to 9 points. The representation question has a conditional answer rather than a winner.
+
+\begin{table}[t]
+\centering\footnotesize\setlength{\tabcolsep}{3.5pt}
+\caption{Single-class training on the nearest player's skeleton, PFF, seed 0, tight-average \mAP{} at the operating point, and the best field-graph model (B3 or B4) per class.}
+\label{tab:skelclasses}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+class & train & B3 & B4 & B5 & B6 & B8 & field \\
+\midrule
+HEADER & 3,986 & 82.3 & 84.2 & \B{86.6} & 84.9 & 85.1 & 84.4 \\
+SHOT & 720 & 49.5 & \B{60.3} & 53.2 & 57.0 & 48.5 & 55.9 \\
+PASS & 40,745 & 83.2 & 81.6 & 81.4 & 81.7 & 80.9 & \B{83.8} \\
+THROW IN & 1,834 & 69.3 & 71.7 & 75.1 & 70.2 & 75.4 & \B{77.6} \\
+CROSS & 1,514 & 62.8 & 36.2 & 61.9 & 58.7 & 57.4 & \B{69.8} \\
+OUT & 4,184 & 50.4 & 43.1 & 46.1 & 48.8 & 48.5 & \B{59.4} \\
+TACKLE & 7,716 & 40.2 & 43.5 & 42.7 & 43.3 & \B{47.3} & \\
+FREE KICK & 1,261 & \B{31.3} & 18.0 & 23.9 & 26.1 & 26.4 & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{One model for all classes}
+\label{sec:joint}
+
+Training one model on all eight classes, one output per class, replaces eight single-class models and changes the picture (Tab.~\ref{tab:joint}). The sparse classes gain most: SHOT 68.9 against 60.3 for the best single-class model, CROSS 83.4 against 69.8, TACKLE 58.8 against 47.3, FREE KICK 40.2 against 31.3. Headers gain on the field graph, B4 86.3 against 83.4, and the flat temporal model jumps from 73.4 to 81.9, the largest gain of any model. OUT, the one class that is not a player action, drops from 59.4 to 54.6.
+
+The mechanism is shared structure. Every class except OUT is a ball contact. A single-class SHOT model had 720 positives from which to learn both what a contact looks like and what makes it a shot; the joint trunk learns the contact once from 60,000 events of all classes and each head learns only its discriminating part. The classes with the fewest labels borrow the most. Headers already had 3,986 positives, so the trunk adds nothing there; on the skeleton CTR-GCN loses its edge (82.2 against 86.6) because 63k parameters now serve eight heads.
+
+B2 has the best mean over classes. It keeps slot identity, the nearest player first, and with 914k parameters and 60,000 positives it models the pitch layout that the graph models pool away before the head; it wins SHOT, THROW IN, CROSS and OUT, the classes defined by where the ball goes and who is around it, and loses headers, the one-body class, by 4.4 points.
+
+\begin{table*}[t]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\caption{Joint training on the eight PFF classes, ten test matches, tight-average \mAP{} at the operating point, seed 0 (B9: two seeds). Bold marks the best per class. Mean is over the eight classes; the last column is the mean with no confidence threshold (Sec.~\ref{sec:thr}).}
+\label{tab:joint}
+\begin{tabular}{@{}llrrrrrrrrrr@{}}
+\toprule
+input & model & HEADER & SHOT & PASS & THROW IN & CROSS & OUT & TACKLE & FREE KICK & mean & mean, unthr. \\
+\midrule
+field & B1 MLP & 71.3 & 37.5 & 56.6 & 64.1 & 60.2 & 36.7 & 45.5 & 26.4 & 49.8 & 61.6 \\
+field & B2 TCN & 81.9 & 68.8 & 84.9 & \B{80.2} & \B{83.4} & \B{54.6} & 55.8 & 39.1 & \B{68.6} & \B{77.2} \\
+field & B3 GCN, no edges & 82.3 & 56.5 & 79.5 & 75.5 & 71.7 & 35.4 & 51.6 & 38.8 & 61.4 & 70.2 \\
+field & B4 ST-GNN & \B{86.3} & 53.1 & \B{86.1} & 75.3 & 79.3 & 51.1 & 51.2 & 36.0 & 64.8 & 74.7 \\
+field & B5 CTR-GCN & 83.9 & 60.4 & 82.1 & 79.2 & 75.7 & 47.4 & 58.8 & 39.2 & 65.8 & 75.6 \\
+field & B6 HyperGCN & 84.0 & 57.6 & 80.9 & 77.7 & 79.4 & 50.9 & 50.9 & 33.5 & 64.4 & 73.9 \\
+field & B8 AH-GCN & 84.5 & 60.9 & 82.9 & 77.7 & 67.4 & 50.7 & 54.4 & 40.2 & 64.8 & 75.2 \\
+skeleton & B4 ST-GNN & 85.8 & 65.9 & 81.8 & 78.7 & 71.9 & 49.9 & 45.9 & 25.6 & 63.2 & 72.5 \\
+skeleton & B5 CTR-GCN & 82.2 & 65.7 & 83.8 & 76.3 & 71.4 & 53.6 & 50.9 & 27.5 & 63.9 & 72.0 \\
+skeleton & B6 HyperGCN & 84.2 & 63.7 & 85.4 & 77.3 & 75.8 & 51.3 & 46.2 & 25.7 & 63.7 & 72.1 \\
+skeleton & B8 AH-GCN & 84.7 & \B{68.9} & 82.5 & 75.6 & 71.3 & 50.4 & 50.0 & 25.0 & 63.6 & 72.5 \\
+4 skeletons & B7 selector & 80.4 & 62.8 & 81.2 & 73.6 & 75.4 & 51.9 & 48.7 & 29.2 & 62.9 & 71.6 \\
+both & B9 two-level, seed 0 & \B{86.3} & 65.8 & 85.1 & 79.3 & 76.8 & 51.6 & \B{60.4} & \B{40.9} & 68.3 & 76.2 \\
+both & B9 two-level, seed 1 & 84.4 & 66.2 & 84.2 & 76.4 & 73.7 & 49.8 & 58.5 & 41.2 & 66.8 & 76.5 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{The two-level model and its ablation}
+\label{sec:b9}
+
+B9 reads the field graph and the four nearest bodies. Over two seeds it is the best joint model on headers, 89.9 unthresholded against 89.8 for the best field model, takes TACKLE and FREE KICK at the operating point, and sits 0.8 points behind B2 on the unthresholded mean. Removing the frame layer, uniform weights over the four candidates and no frame context, isolates what each stream does (Tab.~\ref{tab:ablation}). The frame layer carries the context classes: CROSS $+7.8$, FREE KICK $+8.8$, SHOT $+4.5$, and nothing on headers, which were already a one-body problem. Reading four bodies instead of one is what lifts TACKLE: the ablated model, which still reads all four, scores 69.1 against 63.3 for the best one-body model, and the frame layer adds nothing on top. B9 trails B2 on CROSS and OUT because it pools its four bodies into one vector before the head, which compresses the slot-level layout B2 keeps. The two seeds differ by 0.3 on the unthresholded mean and 0.4 on headers.
+
+\begin{table}[t]
+\centering\footnotesize\setlength{\tabcolsep}{3.5pt}
+\caption{B9 ablation, PFF, ten test matches, tight-average \mAP{} with no threshold. ``No frame'' removes the frame layer (uniform candidate weights, no context). The last two columns are the best one-body skeleton model and the best field-graph model from Tab.~\ref{tab:joint}.}
+\label{tab:ablation}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+class & B9 (2 seeds) & no frame & $\Delta$ & best skel. & best field \\
+\midrule
+HEADER & 89.9 & 89.9 & 0.0 & 89.6 & 89.8 \\
+SHOT & 77.8 & 73.3 & $+4.5$ & 80.6 & 82.3 \\
+PASS & 87.6 & 86.5 & $+1.1$ & 86.2 & 87.4 \\
+THROW IN & 81.6 & 79.7 & $+1.9$ & 81.4 & 82.7 \\
+CROSS & 88.3 & 80.5 & $+7.8$ & 88.1 & 90.9 \\
+OUT & 64.1 & 62.1 & $+2.0$ & 61.6 & 65.7 \\
+TACKLE & 68.7 & 69.1 & $-0.4$ & 63.3 & 66.4 \\
+FREE KICK & 53.0 & 44.2 & $+8.8$ & 37.9 & 54.7 \\
+\midrule
+mean & 76.4 & 73.2 & $+3.2$ & 72.5 & 77.2 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{FIFA FDP-2022: fourteen classes}
+\label{sec:fdp}
+
+Table~\ref{tab:fdp} repeats joint training on the FDP labels, fourteen classes with enough test events. The ranking is identical to PFF: B2 has the best mean, B9 the best headers by 5 points, the one-body skeleton models are last. The levels differ for label reasons. Every model scores 2 to 4 points lower on FDP headers because FDP omits a quarter of the headers PFF has, so headers the models find count as false positives; the rule's precision falls the same way, 33.8 against 48.7, with the rule unchanged. Set pieces are near solved (CORNER 93, THROW IN 95) because the ball is stationary at a known spot and the actor is certain. TACKLE is harder than on PFF because FDP's tackle is the challenge itself while PFF's is a possession outcome. INTERCEPTION sits near 15 for every model, which says the label's timestamp does not mark a moment visible in the tracking rather than anything about the models.
+
+\begin{table*}[t]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\caption{Joint training on fourteen FDP-2022 classes, ten test matches, tight-average \mAP{} at the operating point, seed 0, with training events per class.}
+\label{tab:fdp}
+\begin{tabular}{@{}lrrrrrrrrr@{}}
+\toprule
+class & train & field B2 & field B4 & field B5 & field B8 & skel. B4 & skel. B5 & B7 & B9 \\
+\midrule
+HEADER & 2,961 & 74.7 & 69.9 & 73.6 & 71.3 & 70.7 & 71.5 & 69.4 & \B{80.0} \\
+SHOT & 1,034 & 77.2 & 62.2 & 66.8 & 69.7 & \B{77.7} & 74.6 & 68.3 & 60.3 \\
+PASS & 43,697 & \B{89.1} & 88.3 & 87.4 & 88.2 & 88.2 & 86.7 & 86.6 & 87.1 \\
+THROW IN & 1,854 & 93.7 & \B{94.7} & 93.0 & 91.5 & 91.4 & 89.3 & 90.4 & 90.6 \\
+CROSS & 1,628 & 75.5 & 75.6 & 79.3 & \B{80.8} & 79.8 & 73.9 & 77.9 & 76.3 \\
+FREE KICK & 1,295 & \B{59.7} & 38.5 & 51.0 & 54.7 & 47.4 & 41.2 & 31.7 & 58.2 \\
+TACKLE & 3,061 & 42.5 & 41.2 & 36.8 & 40.5 & 36.6 & 37.5 & 33.2 & \B{44.3} \\
+CLEARANCE & 2,804 & \B{65.0} & 55.3 & 55.6 & 54.9 & 58.4 & 52.4 & 56.8 & 54.1 \\
+AERIAL DUEL & 3,394 & \B{47.6} & 45.3 & 45.3 & 44.5 & 40.9 & 40.5 & 39.1 & 47.4 \\
+BLOCK & 2,156 & 47.4 & \B{52.4} & 51.0 & 49.1 & 47.7 & 43.8 & 42.8 & \B{52.4} \\
+FOUL & 1,158 & \B{38.1} & 37.2 & 28.6 & 30.6 & 25.6 & 28.6 & 25.5 & 26.8 \\
+CORNER & 403 & 87.3 & 83.6 & 87.0 & 91.8 & 83.3 & 77.7 & 69.8 & \B{93.0} \\
+GOAL KICK & 711 & 72.1 & 78.1 & 80.1 & 78.6 & 80.0 & 75.9 & 68.0 & \B{83.6} \\
+INTERCEPTION & 697 & 12.9 & 11.0 & 10.9 & \B{17.2} & 11.0 & 12.2 & 14.2 & 14.3 \\
+\midrule
+mean, operating point & & \B{63.1} & 59.5 & 60.5 & 61.7 & 59.9 & 57.6 & 55.3 & 62.0 \\
+mean, unthresholded & & \B{72.6} & 70.2 & 70.1 & 70.9 & 69.4 & 67.9 & 65.4 & 72.0 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Analysis}
+\label{sec:analysis}
+
+\subsection{Who owns the event}
+\label{sec:why}
+
+The skeleton models read the body of the player nearest the ball. Whether that is the right input depends on one question per class: how often is the nearest player the actor? FDP names the actor, and its ids match the tracking's, so we can measure it (Tab.~\ref{tab:nearest}, six matches, 9,000 events). At header frames the nearest player's nose is a median 0.44\,m from the ball and within 1\,m on 89\% of frames.
+
+\begin{table}[t]
+\centering\footnotesize\setlength{\tabcolsep}{3.5pt}
+\caption{How often the player nearest the ball is the actor named by FDP, at the event frame, and how the one-body skeleton models fare against the field graph on the matching PFF class (Tab.~\ref{tab:joint}, operating point).}
+\label{tab:nearest}
+\begin{tabular}{@{}lrrl@{}}
+\toprule
+class & nearest is actor & $n$ & skeleton vs field \\
+\midrule
+CORNER & 100\% & 48 & \\
+FREE KICK & 99\% & 179 & 27.5 vs 40.2, lose \\
+GOAL KICK & 98\% & 89 & \\
+PASS & 97\% & 5,729 & 85.4 vs 86.1, level \\
+HEADER & 95\% & 448 & 85.8 vs 86.3, level \\
+INTERCEPTION & 94\% & 103 & \\
+CROSS & 92\% & 217 & 75.8 vs 83.4, lose \\
+THROW IN & 92\% & 235 & 78.7 vs 80.2, level \\
+CLEARANCE & 85\% & 216 & \\
+SHOT & 78\% & 129 & 68.9 vs 68.8, level \\
+BLOCK & 69\% & 312 & \\
+AERIAL DUEL & 47\% & 482 & \\
+TACKLE & 31\% & 430 & 50.9 vs 58.8, lose \\
+FOUL & 24\% & 160 & \\
+GOAL & 9\% & 23 & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The table predicts the ladder. Where the nearest player is the actor and the event is decided by the body, headers and passes, the skeleton models match the field graph with a body graph of 63k parameters. Where the actor is the second body, tackles (31\%), fouls (24\%) and aerial duels (47\%), a one-body model never sees them, and the skeleton models lose by 8 points on TACKLE while every model sits near 50 on AERIAL DUEL and FOUL. The two exceptions, CROSS and FREE KICK, have the right actor but lose anyway: they are defined by where the ball goes after the contact, which a body graph with a 2.6\,s window cannot see and the field graph can. Knowing who is not enough to say what. The same table explains B7: on the classes where selection could matter, the nearest player is already the actor 92 to 99\% of the time, so a learned selector can at best match the rule and every mistake costs; on the classes where it is often wrong, no actor label supervises the choice. And it explains B9's TACKLE result, since reading four bodies puts the tackler in the input.
+
+\subsection{Mechanisms on the frame graph}
+\label{sec:mech}
+
+Two measurements from the single-class setting explain the ordering within the frame-graph models. \textbf{Message passing dilutes a one-entity event.} After B3's four graph-convolution layers on a fully connected frame graph, the 23 node embeddings have a mean pairwise cosine similarity of 0.999, against 0.656 with no edges, and removing the node of the player who headed the ball changes the mean-pooled frame vector by 0.27\%, against 12.6\% without edges. Each layer replaces a node with a near-global average~\cite{li2018deeper}, so the deciding entity's evidence is erased before the readout. Withholding the hand-engineered relational features, the condition in which message passing should earn its keep, widens the edgeless model's advantage rather than closing it (from $+0.5$ to $+5.8$ on the rule-label protocol). \textbf{Order of operations decides which signal is learned.} Zeroing relational features at test time collapses B3 (header probability 0.978 to 0.057) and leaves B4 intact; zeroing velocities does the reverse (B4 0.995 to 0.243). B3 pools nodes before its recurrent head and can only represent per-frame geometry; B4 convolves per node before pooling and learns kinematics. The two are near-independent, and their geometric-mean combination gains 2.3 points over the better one while their maximum loses 2.1, as predicted for disjoint false alarms.
+
+\subsection{Operating point against unthresholded \mAP}
+\label{sec:thr}
+
+Every operating-point figure discards peaks below a per-class threshold chosen for F1 at 1\,s on validation. \mAP{} integrates precision over the whole ranked list, so an F1 cut removes true positives that still add area, and it does so unevenly: field B4 on SHOT scores 78.5 unthresholded and 53.1 thresholded, and B9's two seeds differ by 0.3 unthresholded and 1.5 thresholded. Joint models, whose shared trunk gives flatter confidence distributions, are hurt more than single-class ones. The ranking of models is the same under both figures, so no conclusion changes; we report both and recommend choosing the threshold on validation \mAP{} where an operating point is wanted.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Limitations}
+\label{sec:limits}
+
+Most joint-training rows are single seed; B9 has two seeds that agree within 0.3 unthresholded, and the single-class ladder has three seeds for its headline configurations with spreads of 0.3 to 1.2, so gains of 9 to 14 points are real and differences under 2 are not. The two feeds are commercial and official event data, not annotation made for this task, and their definitions differ (Sec.~\ref{sec:fdp}); INTERCEPTION in particular should be checked against video before any claim about models. Our features are computed from the tracking once and the raw joints discarded, so the skeleton models see 25\,fps and the four nearest bodies only, which excludes 0.6\% of FDP actors and most goalkeepers on GOAL. OUT, the one non-contact class, is not well served by any model here and would likely be by a ball-only model we have not built. One competition and one tracking provider limit transfer claims.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Conclusion}
+\label{sec:conclusion}
+
+Against labels independent of the rule that produced the dataset's own, a hand-written header spotter proposes well and ranks badly, and a learned spatiotemporal model beats it by 22 points on ten matches. What a model needs beyond that depends on who owns the event. When the nearest player is the actor and the body decides, headers and passes, the actor's skeleton is the right input and CTR-GCN over its bone graph is the best single-class detector. When the event belongs to a second body or to the ball's destination, tackles, fouls, crosses, free kicks, the players around the ball decide, and a flat temporal model over the whole frame wins the mean. Training one model on all classes supplies the contact detector every class shares and lifts the sparse classes by 9 to 14 points. A two-level model that lets the frame choose the bodies and the bodies decide the event holds the skeleton's header accuracy while scoring the context classes, and its ablation attributes each gain to the right stream. The aligned labels, the player-level join, and the pre-cut skeleton clips are released so that the next question, how to keep the frame's layout through the body readout, can be asked on the same footing.
+
+{\small
+\bibliographystyle{ieeenat_fullname}
+\bibliography{refs}
+}
+
+\end{document}

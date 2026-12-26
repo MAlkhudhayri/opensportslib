@@ -1,0 +1,65 @@
+{
+  "model": "b3",
+  "protocol": "pseudo",
+  "params": 159489,
+  "iters": 6000,
+  "best_val_iter": 6000,
+  "best_val_ap1s_pseudo": 0.8572747126172191,
+  "val_f1_pseudo": 0.7596412556053812,
+  "threshold": 0.9,
+  "train_time_s": 3296.974810361862,
+  "history": [
+    {
+      "iter": 1000,
+      "val_ap1s_pseudo": 0.8167755146059454
+    },
+    {
+      "iter": 2000,
+      "val_ap1s_pseudo": 0.8291742720035148
+    },
+    {
+      "iter": 3000,
+      "val_ap1s_pseudo": 0.836977390410815
+    },
+    {
+      "iter": 4000,
+      "val_ap1s_pseudo": 0.8478845455407866
+    },
+    {
+      "iter": 5000,
+      "val_ap1s_pseudo": 0.8545755085068133
+    },
+    {
+      "iter": 6000,
+      "val_ap1s_pseudo": 0.8572747126172191
+    }
+  ],
+  "test": {
+    "abl_b3_edge_ball_distance": {
+      "num_predictions": 1071,
+      "mAP_per_delta": {
+        "1s": 0.7970584758026974,
+        "2s": 0.7970584758026974,
+        "3s": 0.7877702658209492,
+        "4s": 0.7746655908081074,
+        "5s": 0.7627748398764331
+      },
+      "tight_avg_mAP": 0.7838655296221769,
+      "recall_at_1s": 1.0,
+      "precision_at_1s": 0.09803921568627451
+    },
+    "abl_b3_edge_ball_distance@thr": {
+      "num_predictions": 143,
+      "mAP_per_delta": {
+        "1s": 0.7876540870879638,
+        "2s": 0.7876540870879638,
+        "3s": 0.7766837913198406,
+        "4s": 0.7746655908081074,
+        "5s": 0.7627748398764331
+      },
+      "tight_avg_mAP": 0.7778864792360618,
+      "recall_at_1s": 0.9619047619047619,
+      "precision_at_1s": 0.7062937062937062
+    }
+  }
+}

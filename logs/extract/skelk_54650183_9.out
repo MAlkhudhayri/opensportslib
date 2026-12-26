@@ -1,0 +1,5 @@
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Downloading '128076/live_joints.h5' to '/ibex/user/alkhudmk/fwc2022/.cache/huggingface/download/128076/8Z-TSWIL7e6vEyNZphuPAvbf1fQ=.d1f717344b8f892b6df4fd4279d855e36e3b3edf6683aefab99bce665a7ca97e.incomplete'
+Download complete. Moving file to /ibex/user/alkhudmk/fwc2022/128076/live_joints.h5
+Fetching 2 files: 100%|██████████| 2/2 [02:53<00:00, 86.90s/it]Fetching 2 files: 100%|██████████| 2/2 [02:53<00:00, 86.90s/it]
+128076: 264991 frames, K=4, candidates/frame 3.68 -> /ibex/user/alkhudmk/fwc2022/skel_k4/128076.npz (836 MB)
+128076 OK

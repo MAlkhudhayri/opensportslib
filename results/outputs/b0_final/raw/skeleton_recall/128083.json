@@ -1,0 +1,3984 @@
+{
+  "game_id": "128083",
+  "home": "Argentina",
+  "away": "France",
+  "variant": "skeleton_recall",
+  "track_start": "2022-12-18 14:59:30.005000",
+  "track_end": "2022-12-18 17:57:34.445000",
+  "kickoffs": [
+    [
+      1,
+      "2022-12-18 15:00:08.873000"
+    ],
+    [
+      2,
+      "2022-12-18 16:07:44.234000"
+    ],
+    [
+      3,
+      "2022-12-18 17:06:25.405000"
+    ],
+    [
+      4,
+      "2022-12-18 17:24:49.080000"
+    ],
+    [
+      5,
+      "2022-12-18 17:48:43.890000"
+    ]
+  ],
+  "events": [
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 177980,
+      "timestamp_utc": "2022-12-18 15:02:27.985000",
+      "confidence_score": 0.544936536537025,
+      "metadata": {
+        "distance_m": 0.18202538538519,
+        "joint": "l_ear",
+        "player_id": "402047",
+        "team": "away",
+        "ball_z_m": 2.299079359026784,
+        "dwell_frames": 5,
+        "velocity_change_mps": 10.885892122172343,
+        "angle_change_deg": 53.049392547832696,
+        "incoming_speed_mps": 12.8530685216252,
+        "accel_z_change_mps2": 40.51523135107537
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 218200,
+      "timestamp_utc": "2022-12-18 15:03:08.205000",
+      "confidence_score": 0.5983467090920664,
+      "metadata": {
+        "distance_m": 0.16066131636317346,
+        "joint": "l_ear",
+        "player_id": "358015",
+        "team": "away",
+        "ball_z_m": 2.018992166767351,
+        "dwell_frames": 3,
+        "velocity_change_mps": 8.247813941944669,
+        "angle_change_deg": 32.72429983502691,
+        "incoming_speed_mps": 15.256694724979157,
+        "accel_z_change_mps2": 209.71458858164428
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 226920,
+      "timestamp_utc": "2022-12-18 15:03:16.925000",
+      "confidence_score": 0.33452957666843364,
+      "metadata": {
+        "distance_m": 0.26618816933262657,
+        "joint": "l_eye",
+        "player_id": "389876",
+        "team": "away",
+        "ball_z_m": 2.4483246479599927,
+        "dwell_frames": 2,
+        "velocity_change_mps": 15.20203550339014,
+        "angle_change_deg": 108.09568045959787,
+        "incoming_speed_mps": 13.153329394086182,
+        "accel_z_change_mps2": 239.8902976328865
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 263860,
+      "timestamp_utc": "2022-12-18 15:03:53.865000",
+      "confidence_score": 0.3999392779386679,
+      "metadata": {
+        "distance_m": 0.24002428882453283,
+        "joint": "l_ear",
+        "player_id": "402047",
+        "team": "away",
+        "ball_z_m": 1.6121329494943168,
+        "dwell_frames": 4,
+        "velocity_change_mps": 13.873015696610311,
+        "angle_change_deg": 88.56784512769929,
+        "incoming_speed_mps": 11.192066176623461,
+        "accel_z_change_mps2": 24.876116220395872
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 265580,
+      "timestamp_utc": "2022-12-18 15:03:55.585000",
+      "confidence_score": 0.6396322827551615,
+      "metadata": {
+        "distance_m": 0.1441470868979354,
+        "joint": "nose",
+        "player_id": "229397",
+        "team": "home",
+        "ball_z_m": 1.556848460636017,
+        "dwell_frames": 7,
+        "velocity_change_mps": 8.384392899504569,
+        "angle_change_deg": 79.61343291038541,
+        "incoming_speed_mps": 7.720008271965895,
+        "accel_z_change_mps2": 223.074705450878
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 273400,
+      "timestamp_utc": "2022-12-18 15:04:03.405000",
+      "confidence_score": 0.5635385990901072,
+      "metadata": {
+        "distance_m": 0.17458456036395714,
+        "joint": "nose",
+        "player_id": "266800",
+        "team": "home",
+        "ball_z_m": 1.4155264862441044,
+        "dwell_frames": 5,
+        "velocity_change_mps": 18.876982534085045,
+        "angle_change_deg": 142.36065036155298,
+        "incoming_speed_mps": 16.20713921330382,
+        "accel_z_change_mps2": 222.50368840000894
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 288500,
+      "timestamp_utc": "2022-12-18 15:04:18.505000",
+      "confidence_score": 0.5306257313103222,
+      "metadata": {
+        "distance_m": 0.18774970747587114,
+        "joint": "nose",
+        "player_id": "430628",
+        "team": "home",
+        "ball_z_m": 1.3842372529316072,
+        "dwell_frames": 7,
+        "velocity_change_mps": 0.7892391488530838,
+        "angle_change_deg": 10.286078376513515,
+        "incoming_speed_mps": 3.783144629280962,
+        "accel_z_change_mps2": 12.28234961484359
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 305900,
+      "timestamp_utc": "2022-12-18 15:04:35.905000",
+      "confidence_score": 0.5598720500040969,
+      "metadata": {
+        "distance_m": 0.17605117999836126,
+        "joint": "r_eye",
+        "player_id": "430707",
+        "team": "away",
+        "ball_z_m": 2.237915966475178,
+        "dwell_frames": 3,
+        "velocity_change_mps": 18.72154914829046,
+        "angle_change_deg": 101.23238363682081,
+        "incoming_speed_mps": 14.783085773304562,
+        "accel_z_change_mps2": 108.3440251095752
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 307380,
+      "timestamp_utc": "2022-12-18 15:04:37.385000",
+      "confidence_score": 0.46392507436643926,
+      "metadata": {
+        "distance_m": 0.2144299702534243,
+        "joint": "r_eye",
+        "player_id": "398680",
+        "team": "away",
+        "ball_z_m": 1.3264594454613494,
+        "dwell_frames": 5,
+        "velocity_change_mps": 13.258642991615579,
+        "angle_change_deg": 123.27214736853504,
+        "incoming_speed_mps": 5.667696685914563,
+        "accel_z_change_mps2": 17.498177694196812
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 323420,
+      "timestamp_utc": "2022-12-18 15:04:53.425000",
+      "confidence_score": 0.5317147408971983,
+      "metadata": {
+        "distance_m": 0.18731410364112072,
+        "joint": "r_eye",
+        "player_id": "431196",
+        "team": "home",
+        "ball_z_m": 1.7669392339771832,
+        "dwell_frames": 2,
+        "velocity_change_mps": 33.25990631450161,
+        "angle_change_deg": 157.84175405041069,
+        "incoming_speed_mps": 16.999997698515692,
+        "accel_z_change_mps2": 614.3917087747025
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 457320,
+      "timestamp_utc": "2022-12-18 15:07:07.325000",
+      "confidence_score": 0.6494444221788997,
+      "metadata": {
+        "distance_m": 0.1402222311284401,
+        "joint": "l_eye",
+        "player_id": "428882",
+        "team": "home",
+        "ball_z_m": 2.0527759620667902,
+        "dwell_frames": 4,
+        "velocity_change_mps": 14.632104752171513,
+        "angle_change_deg": 95.64371341162068,
+        "incoming_speed_mps": 13.632417073367662,
+        "accel_z_change_mps2": 250.2491763918713
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 548580,
+      "timestamp_utc": "2022-12-18 15:08:38.585000",
+      "confidence_score": 0.522342408688345,
+      "metadata": {
+        "distance_m": 0.191063036524662,
+        "joint": "r_eye",
+        "player_id": "402047",
+        "team": "away",
+        "ball_z_m": 2.2133401370546064,
+        "dwell_frames": 2,
+        "velocity_change_mps": 26.07860718678745,
+        "angle_change_deg": 100.9189853747376,
+        "incoming_speed_mps": 20.282426519074185,
+        "accel_z_change_mps2": 567.1153133091101
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 554140,
+      "timestamp_utc": "2022-12-18 15:08:44.145000",
+      "confidence_score": 0.3679810537874777,
+      "metadata": {
+        "distance_m": 0.25280757848500895,
+        "joint": "r_ear",
+        "player_id": "389876",
+        "team": "away",
+        "ball_z_m": 1.7682233068897162,
+        "dwell_frames": 4,
+        "velocity_change_mps": 13.591771422657372,
+        "angle_change_deg": 128.21351651939958,
+        "incoming_speed_mps": 8.449594683433547,
+        "accel_z_change_mps2": 330.50328096838166
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 701960,
+      "timestamp_utc": "2022-12-18 15:11:11.965000",
+      "confidence_score": 0.3677678813295304,
+      "metadata": {
+        "distance_m": 0.25289284746818785,
+        "joint": "r_ear",
+        "player_id": "358015",
+        "team": "away",
+        "ball_z_m": 2.506681590083558,
+        "dwell_frames": 3,
+        "velocity_change_mps": 7.733088382093762,
+        "angle_change_deg": 28.433230291070593,
+        "incoming_speed_mps": 16.03361895522812,
+        "accel_z_change_mps2": 23.025815579196248
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 703040,
+      "timestamp_utc": "2022-12-18 15:11:13.045000",
+      "confidence_score": 0.5686983675555536,
+      "metadata": {
+        "distance_m": 0.17252065297777858,
+        "joint": "l_eye",
+        "player_id": "308322",
+        "team": "home",
+        "ball_z_m": 1.8026139232984946,
+        "dwell_frames": 3,
+        "velocity_change_mps": 21.280201604567193,
+        "angle_change_deg": 139.41218420992388,
+        "incoming_speed_mps": 8.45217593708436,
+        "accel_z_change_mps2": 221.20682914583912
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 705260,
+      "timestamp_utc": "2022-12-18 15:11:15.265000",
+      "confidence_score": 0.6293273244791072,
+      "metadata": {
+        "distance_m": 0.1482690702083571,
+        "joint": "r_ear",
+        "player_id": "402047",
+        "team": "away",
+        "ball_z_m": 2.202443296537922,
+        "dwell_frames": 4,
+        "velocity_change_mps": 29.451152058781442,
+        "angle_change_deg": 167.5837988896433,
+        "incoming_speed_mps": 11.600138462177739,
+        "accel_z_change_mps2": 137.1474880780627
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 707100,
+      "timestamp_utc": "2022-12-18 15:11:17.105000",
+      "confidence_score": 0.3928644630371906,
+      "metadata": {
+        "distance_m": 0.24285421478512378,
+        "joint": "r_eye",
+        "player_id": "336435",
+        "team": "away",
+        "ball_z_m": 2.014524447373269,
+        "dwell_frames": 4,
+        "velocity_change_mps": 17.662510591621196,
+        "angle_change_deg": 134.3629909751324,
+        "incoming_speed_mps": 10.081175652898432,
+        "accel_z_change_mps2": 13.028638571878076
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 707980,
+      "timestamp_utc": "2022-12-18 15:11:17.985000",
+      "confidence_score": 0.4602382036475686,
+      "metadata": {
+        "distance_m": 0.21590471854097257,
+        "joint": "r_eye",
+        "player_id": "358015",
+        "team": "away",
+        "ball_z_m": 2.435798935950732,
+        "dwell_frames": 5,
+        "velocity_change_mps": 3.525064941080612,
+        "angle_change_deg": 25.485512761094657,
+        "incoming_speed_mps": 8.129696281157308,
+        "accel_z_change_mps2": 47.13368461495171
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 740100,
+      "timestamp_utc": "2022-12-18 15:11:50.105000",
+      "confidence_score": 0.5087415668995136,
+      "metadata": {
+        "distance_m": 0.1965033732401946,
+        "joint": "l_ear",
+        "player_id": "402925",
+        "team": "home",
+        "ball_z_m": 1.5450473008004764,
+        "dwell_frames": 3,
+        "velocity_change_mps": 18.333870408700278,
+        "angle_change_deg": 78.2435219058068,
+        "incoming_speed_mps": 16.062374592123472,
+        "accel_z_change_mps2": 49.71814662484226
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 792820,
+      "timestamp_utc": "2022-12-18 15:12:42.825000",
+      "confidence_score": 0.6604696814839466,
+      "metadata": {
+        "distance_m": 0.13581212740642137,
+        "joint": "r_eye",
+        "player_id": "310116",
+        "team": "home",
+        "ball_z_m": 2.023169224915671,
+        "dwell_frames": 3,
+        "velocity_change_mps": 28.533437476830024,
+        "angle_change_deg": 157.3557863579967,
+        "incoming_speed_mps": 15.373740221736204,
+        "accel_z_change_mps2": 486.11068338731405
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 824480,
+      "timestamp_utc": "2022-12-18 15:13:14.485000",
+      "confidence_score": 0.5766045048625691,
+      "metadata": {
+        "distance_m": 0.16935819805497238,
+        "joint": "nose",
+        "player_id": "308300",
+        "team": "home",
+        "ball_z_m": 0.5711193050225916,
+        "dwell_frames": 5,
+        "velocity_change_mps": 2.3981662819979293,
+        "angle_change_deg": 40.59090456819582,
+        "incoming_speed_mps": 3.2301795753040934,
+        "accel_z_change_mps2": 26.74511944594171
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 850780,
+      "timestamp_utc": "2022-12-18 15:13:40.785000",
+      "confidence_score": 0.5331496082142617,
+      "metadata": {
+        "distance_m": 0.18674015671429534,
+        "joint": "l_ear",
+        "player_id": "416081",
+        "team": "home",
+        "ball_z_m": 1.853912960890372,
+        "dwell_frames": 4,
+        "velocity_change_mps": 22.20934904804609,
+        "angle_change_deg": 142.13561434190308,
+        "incoming_speed_mps": 10.908692663234149,
+        "accel_z_change_mps2": 13.09075935492898
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 853400,
+      "timestamp_utc": "2022-12-18 15:13:43.405000",
+      "confidence_score": 0.5205141456711337,
+      "metadata": {
+        "distance_m": 0.19179434173154652,
+        "joint": "nose",
+        "player_id": "402047",
+        "team": "away",
+        "ball_z_m": 1.5702363164642077,
+        "dwell_frames": 5,
+        "velocity_change_mps": 14.99556089023636,
+        "angle_change_deg": 142.66988378941357,
+        "incoming_speed_mps": 6.605096119108841,
+        "accel_z_change_mps2": 124.65876614910054
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 903260,
+      "timestamp_utc": "2022-12-18 15:14:33.265000",
+      "confidence_score": 0.5223249959917374,
+      "metadata": {
+        "distance_m": 0.19107000160330503,
+        "joint": "r_ear",
+        "player_id": "358015",
+        "team": "away",
+        "ball_z_m": 2.676908250920892,
+        "dwell_frames": 3,
+        "velocity_change_mps": 8.669299538144896,
+        "angle_change_deg": 33.656924675796276,
+        "incoming_speed_mps": 15.635627392488852,
+        "accel_z_change_mps2": 79.19194198278579
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 904100,
+      "timestamp_utc": "2022-12-18 15:14:34.105000",
+      "confidence_score": 0.34738465335570623,
+      "metadata": {
+        "distance_m": 0.26104613865771753,
+        "joint": "neck",
+        "player_id": "398680",
+        "team": "away",
+        "ball_z_m": 1.2311025052685802,
+        "dwell_frames": 6,
+        "velocity_change_mps": 9.453505086780943,
+        "angle_change_deg": 82.27534051686519,
+        "incoming_speed_mps": 9.408382597011423,
+        "accel_z_change_mps2": 7.628442539841795
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 957300,
+      "timestamp_utc": "2022-12-18 15:15:27.305000",
+      "confidence_score": 0.5379054413248897,
+      "metadata": {
+        "distance_m": 0.18483782347004413,
+        "joint": "nose",
+        "player_id": "266800",
+        "team": "home",
+        "ball_z_m": 1.508032372267035,
+        "dwell_frames": 5,
+        "velocity_change_mps": 10.747378500975557,
+        "angle_change_deg": 58.402636368273946,
+        "incoming_speed_mps": 11.38643261210507,
+        "accel_z_change_mps2": 53.73144598234708
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 1047180,
+      "timestamp_utc": "2022-12-18 15:16:57.185000",
+      "confidence_score": 0.6246702785225662,
+      "metadata": {
+        "distance_m": 0.15013188859097357,
+        "joint": "r_ear",
+        "player_id": "430628",
+        "team": "home",
+        "ball_z_m": 2.4937299390683383,
+        "dwell_frames": 3,
+        "velocity_change_mps": 29.059456384512227,
+        "angle_change_deg": 161.768840885486,
+        "incoming_speed_mps": 15.142491816959362,
+        "accel_z_change_mps2": 317.790291739457
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 1176560,
+      "timestamp_utc": "2022-12-18 15:19:06.565000",
+      "confidence_score": 0.567898008730358,
+      "metadata": {
+        "distance_m": 0.17284079650785683,
+        "joint": "r_ear",
+        "player_id": "358015",
+        "team": "away",
+        "ball_z_m": 1.9503690687982809,
+        "dwell_frames": 3,
+        "velocity_change_mps": 24.184734457292482,
+        "angle_change_deg": 130.146406474918,
+        "incoming_speed_mps": 14.313359973366333,
+        "accel_z_change_mps2": 280.16332171284574
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 1314540,
+      "timestamp_utc": "2022-12-18 15:21:24.545000",
+      "confidence_score": 0.7699959211405903,
+      "metadata": {
+        "distance_m": 0.09200163154376385,
+        "joint": "l_eye",
+        "player_id": "229397",
+        "team": "home",
+        "ball_z_m": 1.5210320752411306,
+        "dwell_frames": 7,
+        "velocity_change_mps": 0.3922645242344003,
+        "angle_change_deg": 15.27315718395207,
+        "incoming_speed_mps": 1.4841306707972783,
+        "accel_z_change_mps2": 4.676192766339682e-06
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 1319800,
+      "timestamp_utc": "2022-12-18 15:21:29.805000",
+      "confidence_score": 0.438103175277334,
+      "metadata": {
+        "distance_m": 0.22475872988906642,
+        "joint": "r_ear",
+        "player_id": "229397",
+        "team": "home",
+        "ball_z_m": 1.7209550652072494,
+        "dwell_frames": 7,
+        "velocity_change_mps": 1.5420730807363854,
+        "angle_change_deg": 21.75803350420708,
+        "incoming_speed_mps": 1.443918734723539,
+        "accel_z_change_mps2": 13.171203165568713
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 1320820,
+      "timestamp_utc": "2022-12-18 15:21:30.825000",
+      "confidence_score": 0.3348004798091663,
+      "metadata": {
+        "distance_m": 0.2660798080763335,
+        "joint": "l_eye",
+        "player_id": "229397",
+        "team": "home",
+        "ball_z_m": 1.5689847718245495,
+        "dwell_frames": 7,
+        "velocity_change_mps": 3.819851018830039,
+        "angle_change_deg": 66.70243863769437,
+        "incoming_speed_mps": 0.7077646202119289,
+        "accel_z_change_mps2": 175.43010789550894
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 1471780,
+      "timestamp_utc": "2022-12-18 15:24:01.785000",
+      "confidence_score": 0.6049115590028977,
+      "metadata": {
+        "distance_m": 0.15803537639884094,
+        "joint": "r_eye",
+        "player_id": "431196",
+        "team": "home",
+        "ball_z_m": 2.1730850549824017,
+        "dwell_frames": 4,
+        "velocity_change_mps": 15.65784188639959,
+        "angle_change_deg": 62.13874510774556,
+        "incoming_speed_mps": 14.596788627055505,
+        "accel_z_change_mps2": 89.33630315142184
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 1478060,
+      "timestamp_utc": "2022-12-18 15:24:08.065000",
+      "confidence_score": 0.4763854283767559,
+      "metadata": {
+        "distance_m": 0.20944582864929767,
+        "joint": "neck",
+        "player_id": "402047",
+        "team": "away",
+        "ball_z_m": 1.0011347899789413,
+        "dwell_frames": 7,
+        "velocity_change_mps": 10.422736208113347,
+        "angle_change_deg": 171.84448257036405,
+        "incoming_speed_mps": 5.8346590194222685,
+        "accel_z_change_mps2": 174.15945686095918
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 1607700,
+      "timestamp_utc": "2022-12-18 15:26:17.705000",
+      "confidence_score": 0.46595143327259747,
+      "metadata": {
+        "distance_m": 0.21361942669096104,
+        "joint": "r_ear",
+        "player_id": "402925",
+        "team": "home",
+        "ball_z_m": 2.3688865217790385,
+        "dwell_frames": 4,
+        "velocity_change_mps": 5.325357025172902,
+        "angle_change_deg": 22.25429049626531,
+        "incoming_speed_mps": 14.014046059226258,
+        "accel_z_change_mps2": 192.3807758445456
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 1643300,
+      "timestamp_utc": "2022-12-18 15:26:53.305000",
+      "confidence_score": 0.48690671692713616,
+      "metadata": {
+        "distance_m": 0.20523731322914554,
+        "joint": "r_eye",
+        "player_id": "431196",
+        "team": "home",
+        "ball_z_m": 2.6065169649279167,
+        "dwell_frames": 3,
+        "velocity_change_mps": 26.122124543329832,
+        "angle_change_deg": 144.7665605330964,
+        "incoming_speed_mps": 14.365879146375677,
+        "accel_z_change_mps2": 174.44747654907889
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 1645440,
+      "timestamp_utc": "2022-12-18 15:26:55.445000",
+      "confidence_score": 0.5648261535160889,
+      "metadata": {
+        "distance_m": 0.17406953859356444,
+        "joint": "r_eye",
+        "player_id": "408042",
+        "team": "away",
+        "ball_z_m": 2.346987101054991,
+        "dwell_frames": 3,
+        "velocity_change_mps": 21.015249011587358,
+        "angle_change_deg": 139.72210325360345,
+        "incoming_speed_mps": 11.134120079447962,
+        "accel_z_change_mps2": 502.8604623308857
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 1735120,
+      "timestamp_utc": "2022-12-18 15:28:25.125000",
+      "confidence_score": 0.8395929679288576,
+      "metadata": {
+        "distance_m": 0.06416281282845697,
+        "joint": "r_ear",
+        "player_id": "408042",
+        "team": "away",
+        "ball_z_m": 2.2048489513406793,
+        "dwell_frames": 3,
+        "velocity_change_mps": 31.241917010019083,
+        "angle_change_deg": 145.4543428883848,
+        "incoming_speed_mps": 15.454857396554788,
+        "accel_z_change_mps2": 190.5546144326914
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 1774820,
+      "timestamp_utc": "2022-12-18 15:29:04.825000",
+      "confidence_score": 0.46589886553341475,
+      "metadata": {
+        "distance_m": 0.21364045378663413,
+        "joint": "neck",
+        "player_id": "359440",
+        "team": "away",
+        "ball_z_m": 1.3548843556675985,
+        "dwell_frames": 7,
+        "velocity_change_mps": 8.257120137423112,
+        "angle_change_deg": 154.44817862760414,
+        "incoming_speed_mps": 6.351524533952299,
+        "accel_z_change_mps2": 12.184768083765832
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 1776800,
+      "timestamp_utc": "2022-12-18 15:29:06.805000",
+      "confidence_score": 0.6188318318888277,
+      "metadata": {
+        "distance_m": 0.1524672672444689,
+        "joint": "neck",
+        "player_id": "430628",
+        "team": "home",
+        "ball_z_m": 1.8280073702961133,
+        "dwell_frames": 5,
+        "velocity_change_mps": 23.78103976074944,
+        "angle_change_deg": 140.4463007858543,
+        "incoming_speed_mps": 11.45175389158059,
+        "accel_z_change_mps2": 380.54344027117963
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 1814780,
+      "timestamp_utc": "2022-12-18 15:29:44.785000",
+      "confidence_score": 0.4613717276001902,
+      "metadata": {
+        "distance_m": 0.21545130895992395,
+        "joint": "r_ear",
+        "player_id": "430707",
+        "team": "away",
+        "ball_z_m": 2.364410310907799,
+        "dwell_frames": 3,
+        "velocity_change_mps": 15.065109884734024,
+        "angle_change_deg": 64.76503009720008,
+        "incoming_speed_mps": 15.851073238968434,
+        "accel_z_change_mps2": 415.01493435547206
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 1860360,
+      "timestamp_utc": "2022-12-18 15:30:30.365000",
+      "confidence_score": 0.550283168006442,
+      "metadata": {
+        "distance_m": 0.17988673279742326,
+        "joint": "l_ear",
+        "player_id": "358015",
+        "team": "away",
+        "ball_z_m": 1.8372762204853572,
+        "dwell_frames": 3,
+        "velocity_change_mps": 18.062573480442452,
+        "angle_change_deg": 96.37224729469823,
+        "incoming_speed_mps": 14.072310999308835,
+        "accel_z_change_mps2": 197.81070553362167
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 1861800,
+      "timestamp_utc": "2022-12-18 15:30:31.805000",
+      "confidence_score": 0.5654242987461997,
+      "metadata": {
+        "distance_m": 0.1738302805015201,
+        "joint": "l_eye",
+        "player_id": "402925",
+        "team": "home",
+        "ball_z_m": 2.157818397845105,
+        "dwell_frames": 4,
+        "velocity_change_mps": 15.769489712596638,
+        "angle_change_deg": 126.58744687643649,
+        "incoming_speed_mps": 8.326098367470316,
+        "accel_z_change_mps2": 294.44052059157787
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 1863160,
+      "timestamp_utc": "2022-12-18 15:30:33.165000",
+      "confidence_score": 0.4903590489063948,
+      "metadata": {
+        "distance_m": 0.2038563804374421,
+        "joint": "l_eye",
+        "player_id": "405893",
+        "team": "away",
+        "ball_z_m": 1.990845288719499,
+        "dwell_frames": 4,
+        "velocity_change_mps": 15.438200908917906,
+        "angle_change_deg": 168.34626395513928,
+        "incoming_speed_mps": 8.55286425194305,
+        "accel_z_change_mps2": 358.0686382167713
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 1864620,
+      "timestamp_utc": "2022-12-18 15:30:34.625000",
+      "confidence_score": 0.6277878246609357,
+      "metadata": {
+        "distance_m": 0.1488848701356257,
+        "joint": "l_ear",
+        "player_id": "358015",
+        "team": "away",
+        "ball_z_m": 2.4888927687083617,
+        "dwell_frames": 5,
+        "velocity_change_mps": 1.8937596447379177,
+        "angle_change_deg": 13.262641923572579,
+        "incoming_speed_mps": 8.095708513938217,
+        "accel_z_change_mps2": 2.3137534678457916
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 1865980,
+      "timestamp_utc": "2022-12-18 15:30:35.985000",
+      "confidence_score": 0.5850272179562779,
+      "metadata": {
+        "distance_m": 0.16598911281748888,
+        "joint": "r_ear",
+        "player_id": "448252",
+        "team": "home",
+        "ball_z_m": 1.4884838856045788,
+        "dwell_frames": 7,
+        "velocity_change_mps": 4.464320709850626,
+        "angle_change_deg": 32.68178194984949,
+        "incoming_speed_mps": 5.263347861527492,
+        "accel_z_change_mps2": 19.38511740301407
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 1897060,
+      "timestamp_utc": "2022-12-18 15:31:07.065000",
+      "confidence_score": 0.4920295013703576,
+      "metadata": {
+        "distance_m": 0.20318819945185695,
+        "joint": "l_eye",
+        "player_id": "408042",
+        "team": "away",
+        "ball_z_m": 1.7686173521879525,
+        "dwell_frames": 7,
+        "velocity_change_mps": 4.740756136052396,
+        "angle_change_deg": 50.43399255357806,
+        "incoming_speed_mps": 5.725702476897515,
+        "accel_z_change_mps2": 122.97209654708125
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 1976800,
+      "timestamp_utc": "2022-12-18 15:32:26.805000",
+      "confidence_score": 0.4623619684601601,
+      "metadata": {
+        "distance_m": 0.21505521261593596,
+        "joint": "r_eye",
+        "player_id": "430707",
+        "team": "away",
+        "ball_z_m": 1.670671747311765,
+        "dwell_frames": 2,
+        "velocity_change_mps": 16.483750491576643,
+        "angle_change_deg": 74.71118982255635,
+        "incoming_speed_mps": 17.056007922969556,
+        "accel_z_change_mps2": 185.80258839201502
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 2014580,
+      "timestamp_utc": "2022-12-18 15:33:04.585000",
+      "confidence_score": 0.699275507659502,
+      "metadata": {
+        "distance_m": 0.12028979693619922,
+        "joint": "l_eye",
+        "player_id": "308322",
+        "team": "home",
+        "ball_z_m": 1.9736705867643947,
+        "dwell_frames": 3,
+        "velocity_change_mps": 18.977846085553303,
+        "angle_change_deg": 123.4283592993715,
+        "incoming_speed_mps": 13.159864549772996,
+        "accel_z_change_mps2": 281.18201877300737
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 2030000,
+      "timestamp_utc": "2022-12-18 15:33:20.005000",
+      "confidence_score": 0.6427142320702577,
+      "metadata": {
+        "distance_m": 0.14291430717189693,
+        "joint": "r_eye",
+        "player_id": "431196",
+        "team": "home",
+        "ball_z_m": 1.867630742661646,
+        "dwell_frames": 5,
+        "velocity_change_mps": 13.953931540203737,
+        "angle_change_deg": 71.41550688879595,
+        "incoming_speed_mps": 8.043312416135564,
+        "accel_z_change_mps2": 100.24398644653903
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 2087660,
+      "timestamp_utc": "2022-12-18 15:34:17.665000",
+      "confidence_score": 0.5123223719635464,
+      "metadata": {
+        "distance_m": 0.19507105121458146,
+        "joint": "nose",
+        "player_id": "266800",
+        "team": "home",
+        "ball_z_m": 1.2807929411261918,
+        "dwell_frames": 7,
+        "velocity_change_mps": 10.34341830302296,
+        "angle_change_deg": 22.11309143979147,
+        "incoming_speed_mps": 11.885627522201958,
+        "accel_z_change_mps2": 50.02527260422329
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 2111720,
+      "timestamp_utc": "2022-12-18 15:34:41.725000",
+      "confidence_score": 0.5575394438455978,
+      "metadata": {
+        "distance_m": 0.1769842224617609,
+        "joint": "nose",
+        "player_id": "431196",
+        "team": "home",
+        "ball_z_m": 1.5069599123545723,
+        "dwell_frames": 7,
+        "velocity_change_mps": 10.284888406435186,
+        "angle_change_deg": 99.71360294002642,
+        "incoming_speed_mps": 9.028315115629136,
+        "accel_z_change_mps2": 58.44258667572156
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 2275240,
+      "timestamp_utc": "2022-12-18 15:37:25.245000",
+      "confidence_score": 0.4866771903333854,
+      "metadata": {
+        "distance_m": 0.20532912386664584,
+        "joint": "nose",
+        "player_id": "430628",
+        "team": "home",
+        "ball_z_m": 1.3741162978502963,
+        "dwell_frames": 6,
+        "velocity_change_mps": 7.467480508313205,
+        "angle_change_deg": 49.12042293736587,
+        "incoming_speed_mps": 9.470934471169421,
+        "accel_z_change_mps2": 46.516666203999804
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 2336160,
+      "timestamp_utc": "2022-12-18 15:38:26.165000",
+      "confidence_score": 0.5517827988356714,
+      "metadata": {
+        "distance_m": 0.17928688046573144,
+        "joint": "r_eye",
+        "player_id": "336435",
+        "team": "away",
+        "ball_z_m": 1.815697535863773,
+        "dwell_frames": 4,
+        "velocity_change_mps": 10.53408989109283,
+        "angle_change_deg": 63.70696132136868,
+        "incoming_speed_mps": 11.032600628539686,
+        "accel_z_change_mps2": 30.57504352470791
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 2405460,
+      "timestamp_utc": "2022-12-18 15:39:35.465000",
+      "confidence_score": 0.5258601549027367,
+      "metadata": {
+        "distance_m": 0.18965593803890532,
+        "joint": "nose",
+        "player_id": "402925",
+        "team": "home",
+        "ball_z_m": 1.0954719223837976,
+        "dwell_frames": 6,
+        "velocity_change_mps": 8.103675415679467,
+        "angle_change_deg": 51.849784388162476,
+        "incoming_speed_mps": 9.650721234550808,
+        "accel_z_change_mps2": 78.72678131029458
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 2409100,
+      "timestamp_utc": "2022-12-18 15:39:39.105000",
+      "confidence_score": 0.5240754033602222,
+      "metadata": {
+        "distance_m": 0.19036983865591112,
+        "joint": "l_eye",
+        "player_id": "405893",
+        "team": "away",
+        "ball_z_m": 1.6474232940669842,
+        "dwell_frames": 4,
+        "velocity_change_mps": 9.801636953102173,
+        "angle_change_deg": 175.54673172159465,
+        "incoming_speed_mps": 6.9928154162194405,
+        "accel_z_change_mps2": 49.22541029956235
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 2416820,
+      "timestamp_utc": "2022-12-18 15:39:46.825000",
+      "confidence_score": 0.5499580069949992,
+      "metadata": {
+        "distance_m": 0.1800167972020003,
+        "joint": "r_ear",
+        "player_id": "431196",
+        "team": "home",
+        "ball_z_m": 2.4045554417934025,
+        "dwell_frames": 4,
+        "velocity_change_mps": 21.824230530729245,
+        "angle_change_deg": 143.0750810592437,
+        "incoming_speed_mps": 13.315536624406455,
+        "accel_z_change_mps2": 99.69216478356859
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 2442440,
+      "timestamp_utc": "2022-12-18 15:40:12.445000",
+      "confidence_score": 0.3202957419724517,
+      "metadata": {
+        "distance_m": 0.27188170321101934,
+        "joint": "neck",
+        "player_id": "266800",
+        "team": "home",
+        "ball_z_m": 0.9516513422016195,
+        "dwell_frames": 5,
+        "velocity_change_mps": 8.09462379009657,
+        "angle_change_deg": 32.4338216796292,
+        "incoming_speed_mps": 13.590283767452979,
+        "accel_z_change_mps2": 56.579263238145515
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 2524220,
+      "timestamp_utc": "2022-12-18 15:41:34.225000",
+      "confidence_score": 0.5282517412219729,
+      "metadata": {
+        "distance_m": 0.1886993035112108,
+        "joint": "nose",
+        "player_id": "402925",
+        "team": "home",
+        "ball_z_m": 1.3235693781334628,
+        "dwell_frames": 7,
+        "velocity_change_mps": 8.723596895624699,
+        "angle_change_deg": 57.63936037403374,
+        "incoming_speed_mps": 9.331392194122364,
+        "accel_z_change_mps2": 30.670815663768337
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 2620800,
+      "timestamp_utc": "2022-12-18 15:43:10.805000",
+      "confidence_score": 0.5604622578161902,
+      "metadata": {
+        "distance_m": 0.17581509687352392,
+        "joint": "l_eye",
+        "player_id": "448252",
+        "team": "home",
+        "ball_z_m": 2.506307519098221,
+        "dwell_frames": 3,
+        "velocity_change_mps": 15.519001306358664,
+        "angle_change_deg": 67.96400937097069,
+        "incoming_speed_mps": 15.882569046873318,
+        "accel_z_change_mps2": 437.57235642038205
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 2622520,
+      "timestamp_utc": "2022-12-18 15:43:12.525000",
+      "confidence_score": 0.6830345899206833,
+      "metadata": {
+        "distance_m": 0.12678616403172668,
+        "joint": "r_ear",
+        "player_id": "431196",
+        "team": "home",
+        "ball_z_m": 1.743378991588692,
+        "dwell_frames": 5,
+        "velocity_change_mps": 13.9132253724095,
+        "angle_change_deg": 88.92320855498961,
+        "incoming_speed_mps": 10.770845687660385,
+        "accel_z_change_mps2": 52.710610276035254
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 2683500,
+      "timestamp_utc": "2022-12-18 15:44:13.505000",
+      "confidence_score": 0.037859602027239925,
+      "metadata": {
+        "distance_m": 0.38485615918910404,
+        "joint": "nose",
+        "player_id": "448252",
+        "team": "home",
+        "ball_z_m": 1.2441618211997396,
+        "dwell_frames": 7,
+        "velocity_change_mps": 5.638907392941139,
+        "angle_change_deg": 54.07838648774474,
+        "incoming_speed_mps": 6.550874346236998,
+        "accel_z_change_mps2": 182.81166565544402
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 2690660,
+      "timestamp_utc": "2022-12-18 15:44:20.665000",
+      "confidence_score": 0.4887423753638356,
+      "metadata": {
+        "distance_m": 0.2045030498544658,
+        "joint": "r_ear",
+        "player_id": "229397",
+        "team": "home",
+        "ball_z_m": 1.7711943469082039,
+        "dwell_frames": 7,
+        "velocity_change_mps": 0.4425861063150199,
+        "angle_change_deg": 11.876530615498744,
+        "incoming_speed_mps": 1.157239643189165,
+        "accel_z_change_mps2": 7.416087729071041
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 2692020,
+      "timestamp_utc": "2022-12-18 15:44:22.025000",
+      "confidence_score": 0.3582121618003842,
+      "metadata": {
+        "distance_m": 0.25671513527984635,
+        "joint": "r_ear",
+        "player_id": "229397",
+        "team": "home",
+        "ball_z_m": 1.6544833585493275,
+        "dwell_frames": 7,
+        "velocity_change_mps": 0.3791813246606502,
+        "angle_change_deg": 13.160519738807853,
+        "incoming_speed_mps": 1.0811992193622872,
+        "accel_z_change_mps2": 4.025879803983557
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 2725460,
+      "timestamp_utc": "2022-12-18 15:44:55.465000",
+      "confidence_score": 0.41464362682534095,
+      "metadata": {
+        "distance_m": 0.23414254926986364,
+        "joint": "r_ear",
+        "player_id": "448252",
+        "team": "home",
+        "ball_z_m": 1.7174731436372734,
+        "dwell_frames": 3,
+        "velocity_change_mps": 17.576755782984797,
+        "angle_change_deg": 140.23077429897614,
+        "incoming_speed_mps": 11.14561967710089,
+        "accel_z_change_mps2": 126.26310012654406
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 2726620,
+      "timestamp_utc": "2022-12-18 15:44:56.625000",
+      "confidence_score": 0.4463189345339681,
+      "metadata": {
+        "distance_m": 0.22147242618641277,
+        "joint": "l_eye",
+        "player_id": "402047",
+        "team": "away",
+        "ball_z_m": 2.195494045106105,
+        "dwell_frames": 3,
+        "velocity_change_mps": 15.531601648923118,
+        "angle_change_deg": 119.71326129420416,
+        "incoming_speed_mps": 6.298705659562333,
+        "accel_z_change_mps2": 155.97322540322864
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 2729040,
+      "timestamp_utc": "2022-12-18 15:44:59.045000",
+      "confidence_score": 0.09565422728574213,
+      "metadata": {
+        "distance_m": 0.36173830908570315,
+        "joint": "nose",
+        "player_id": "229397",
+        "team": "home",
+        "ball_z_m": 1.1744065908641141,
+        "dwell_frames": 7,
+        "velocity_change_mps": 0.39226606036620587,
+        "angle_change_deg": 18.54363880741864,
+        "incoming_speed_mps": 1.139586465389521,
+        "accel_z_change_mps2": 0.8167453899593511
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 2816640,
+      "timestamp_utc": "2022-12-18 15:46:26.645000",
+      "confidence_score": 0.4977934191728429,
+      "metadata": {
+        "distance_m": 0.20088263233086284,
+        "joint": "r_ear",
+        "player_id": "448252",
+        "team": "home",
+        "ball_z_m": 1.4140502166364186,
+        "dwell_frames": 2,
+        "velocity_change_mps": 23.144137762095333,
+        "angle_change_deg": 79.81567780921574,
+        "incoming_speed_mps": 21.47157748346077,
+        "accel_z_change_mps2": 46.51903313156237
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 2899860,
+      "timestamp_utc": "2022-12-18 15:47:49.865000",
+      "confidence_score": 0.5794680363066138,
+      "metadata": {
+        "distance_m": 0.16821278547735447,
+        "joint": "l_eye",
+        "player_id": "405893",
+        "team": "away",
+        "ball_z_m": 2.5390214976017518,
+        "dwell_frames": 3,
+        "velocity_change_mps": 27.452334468259853,
+        "angle_change_deg": 160.23909490379762,
+        "incoming_speed_mps": 15.845140444952406,
+        "accel_z_change_mps2": 164.5073347462406
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 3013020,
+      "timestamp_utc": "2022-12-18 15:49:43.025000",
+      "confidence_score": 0.6014028661297467,
+      "metadata": {
+        "distance_m": 0.15943885354810133,
+        "joint": "l_eye",
+        "player_id": "431196",
+        "team": "home",
+        "ball_z_m": 2.078159271162505,
+        "dwell_frames": 3,
+        "velocity_change_mps": 25.034454626234343,
+        "angle_change_deg": 159.81115101727778,
+        "incoming_speed_mps": 12.70562173492258,
+        "accel_z_change_mps2": 127.20613553988292
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 3065200,
+      "timestamp_utc": "2022-12-18 15:50:35.205000",
+      "confidence_score": 0.7036283381333078,
+      "metadata": {
+        "distance_m": 0.11854866474667687,
+        "joint": "nose",
+        "player_id": "416081",
+        "team": "home",
+        "ball_z_m": 1.7640552345126608,
+        "dwell_frames": 6,
+        "velocity_change_mps": 13.485270806587122,
+        "angle_change_deg": 112.01261204749541,
+        "incoming_speed_mps": 10.743440358641948,
+        "accel_z_change_mps2": 161.65983171842367
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 3070240,
+      "timestamp_utc": "2022-12-18 15:50:40.245000",
+      "confidence_score": 0.6211004389500379,
+      "metadata": {
+        "distance_m": 0.15155982441998483,
+        "joint": "r_ear",
+        "player_id": "310116",
+        "team": "home",
+        "ball_z_m": 2.4505913319453896,
+        "dwell_frames": 3,
+        "velocity_change_mps": 24.716788137081952,
+        "angle_change_deg": 156.16936864012553,
+        "incoming_speed_mps": 13.493622701435646,
+        "accel_z_change_mps2": 467.53274066144985
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 3719440,
+      "timestamp_utc": "2022-12-18 16:01:29.445000",
+      "confidence_score": 0.8041910991417867,
+      "metadata": {
+        "distance_m": 0.07832356034328534,
+        "joint": "l_eye",
+        "player_id": null,
+        "team": "away",
+        "ball_z_m": 1.3873044437656499,
+        "dwell_frames": 0,
+        "velocity_change_mps": 60.370278813015744,
+        "angle_change_deg": 137.88743825825725,
+        "incoming_speed_mps": 0.745652547496039,
+        "accel_z_change_mps2": 102.75827981974663
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 3911440,
+      "timestamp_utc": "2022-12-18 16:04:41.445000",
+      "confidence_score": 0.842849806080618,
+      "metadata": {
+        "distance_m": 0.06286007756775283,
+        "joint": "r_eye",
+        "player_id": null,
+        "team": "away",
+        "ball_z_m": 0.9569840423663541,
+        "dwell_frames": 0,
+        "velocity_change_mps": 35.732638421954846,
+        "angle_change_deg": 169.50713351040787,
+        "incoming_speed_mps": 7.089054007798836,
+        "accel_z_change_mps2": 58.6741668433717
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 3912640,
+      "timestamp_utc": "2022-12-18 16:04:42.645000",
+      "confidence_score": 0.8934649321197626,
+      "metadata": {
+        "distance_m": 0.04261402715209495,
+        "joint": "nose",
+        "player_id": null,
+        "team": "away",
+        "ball_z_m": 0.6135742584431549,
+        "dwell_frames": 0,
+        "velocity_change_mps": 6.81388419691739,
+        "angle_change_deg": 13.299080773368681,
+        "incoming_speed_mps": 16.334618540962694,
+        "accel_z_change_mps2": 308.5760381313808
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 4115740,
+      "timestamp_utc": "2022-12-18 16:08:05.745000",
+      "confidence_score": 0.473754323414037,
+      "metadata": {
+        "distance_m": 0.21049827063438523,
+        "joint": "r_eye",
+        "player_id": "430707",
+        "team": "away",
+        "ball_z_m": 2.5400893506706455,
+        "dwell_frames": 3,
+        "velocity_change_mps": 21.013455851628212,
+        "angle_change_deg": 122.99042337856031,
+        "incoming_speed_mps": 13.314877163449161,
+        "accel_z_change_mps2": 329.8911411360683
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 4118920,
+      "timestamp_utc": "2022-12-18 16:08:08.925000",
+      "confidence_score": 0.5424569145568576,
+      "metadata": {
+        "distance_m": 0.18301723417725696,
+        "joint": "nose",
+        "player_id": "229397",
+        "team": "home",
+        "ball_z_m": 1.1957717480086132,
+        "dwell_frames": 5,
+        "velocity_change_mps": 3.237675412090412,
+        "angle_change_deg": 14.638716098104704,
+        "incoming_speed_mps": 10.254663920159683,
+        "accel_z_change_mps2": 26.14958045140281
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 4227540,
+      "timestamp_utc": "2022-12-18 16:09:57.545000",
+      "confidence_score": 0.4150126297488679,
+      "metadata": {
+        "distance_m": 0.23399494810045285,
+        "joint": "l_eye",
+        "player_id": "431196",
+        "team": "home",
+        "ball_z_m": 2.33348511750968,
+        "dwell_frames": 4,
+        "velocity_change_mps": 21.429217545592348,
+        "angle_change_deg": 129.8676993218371,
+        "incoming_speed_mps": 14.590518111852587,
+        "accel_z_change_mps2": 41.37431992559502
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 4229260,
+      "timestamp_utc": "2022-12-18 16:09:59.265000",
+      "confidence_score": 0.5313080981158271,
+      "metadata": {
+        "distance_m": 0.18747676075366915,
+        "joint": "l_eye",
+        "player_id": "428882",
+        "team": "home",
+        "ball_z_m": 1.671359337506848,
+        "dwell_frames": 4,
+        "velocity_change_mps": 13.650085503544537,
+        "angle_change_deg": 109.38439733361149,
+        "incoming_speed_mps": 8.46381053513706,
+        "accel_z_change_mps2": 258.02886942991097
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 4288080,
+      "timestamp_utc": "2022-12-18 16:10:58.085000",
+      "confidence_score": 0.5916009866868711,
+      "metadata": {
+        "distance_m": 0.16335960532525157,
+        "joint": "l_eye",
+        "player_id": "229397",
+        "team": "home",
+        "ball_z_m": 1.9033251024317366,
+        "dwell_frames": 3,
+        "velocity_change_mps": 14.914807718226442,
+        "angle_change_deg": 70.75734362800459,
+        "incoming_speed_mps": 14.32929935614051,
+        "accel_z_change_mps2": 202.83486432763843
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 4363240,
+      "timestamp_utc": "2022-12-18 16:12:13.245000",
+      "confidence_score": 0.49825393857798705,
+      "metadata": {
+        "distance_m": 0.2006984245688052,
+        "joint": "r_ear",
+        "player_id": "402047",
+        "team": "away",
+        "ball_z_m": 1.5793306272011165,
+        "dwell_frames": 3,
+        "velocity_change_mps": 20.897201272998963,
+        "angle_change_deg": 107.21795096737766,
+        "incoming_speed_mps": 15.690447530550651,
+        "accel_z_change_mps2": 11.619847895234471
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 4364940,
+      "timestamp_utc": "2022-12-18 16:12:14.945000",
+      "confidence_score": 0.5078189659348068,
+      "metadata": {
+        "distance_m": 0.1968724136260773,
+        "joint": "r_eye",
+        "player_id": "336435",
+        "team": "away",
+        "ball_z_m": 2.5159422458120075,
+        "dwell_frames": 3,
+        "velocity_change_mps": 13.863671209584828,
+        "angle_change_deg": 103.57253131538072,
+        "incoming_speed_mps": 8.008127989189864,
+        "accel_z_change_mps2": 205.05915331035962
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 4367580,
+      "timestamp_utc": "2022-12-18 16:12:17.585000",
+      "confidence_score": 0.3556720823689681,
+      "metadata": {
+        "distance_m": 0.2577311670524128,
+        "joint": "l_eye",
+        "player_id": "336435",
+        "team": "away",
+        "ball_z_m": 2.200709456596819,
+        "dwell_frames": 4,
+        "velocity_change_mps": 10.409155174893511,
+        "angle_change_deg": 105.59492239707332,
+        "incoming_speed_mps": 7.731708509158447,
+        "accel_z_change_mps2": 18.308418154612262
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 4421360,
+      "timestamp_utc": "2022-12-18 16:13:11.365000",
+      "confidence_score": 0.47163688968946926,
+      "metadata": {
+        "distance_m": 0.2113452441242123,
+        "joint": "r_ear",
+        "player_id": "430696",
+        "team": "away",
+        "ball_z_m": 2.5805111218121084,
+        "dwell_frames": 6,
+        "velocity_change_mps": 8.162719305572873,
+        "angle_change_deg": 87.58665099986143,
+        "incoming_speed_mps": 3.8866702847357946,
+        "accel_z_change_mps2": 18.56941501461762
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 4555740,
+      "timestamp_utc": "2022-12-18 16:15:25.745000",
+      "confidence_score": 0.687735259519334,
+      "metadata": {
+        "distance_m": 0.12490589619226641,
+        "joint": "r_eye",
+        "player_id": "336435",
+        "team": "away",
+        "ball_z_m": 1.6361694469243204,
+        "dwell_frames": 3,
+        "velocity_change_mps": 41.9436539686045,
+        "angle_change_deg": 173.14746377174873,
+        "incoming_speed_mps": 21.797568007406046,
+        "accel_z_change_mps2": 79.3396077367209
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 4605860,
+      "timestamp_utc": "2022-12-18 16:16:15.865000",
+      "confidence_score": 0.3793493638556683,
+      "metadata": {
+        "distance_m": 0.2482602544577327,
+        "joint": "l_eye",
+        "player_id": "430707",
+        "team": "away",
+        "ball_z_m": 2.275320922364737,
+        "dwell_frames": 2,
+        "velocity_change_mps": 13.304869948272456,
+        "angle_change_deg": 71.575045204884,
+        "incoming_speed_mps": 13.216875735777615,
+        "accel_z_change_mps2": 230.89770201760447
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 4749700,
+      "timestamp_utc": "2022-12-18 16:18:39.705000",
+      "confidence_score": 0.6444309218230094,
+      "metadata": {
+        "distance_m": 0.14222763127079624,
+        "joint": "r_eye",
+        "player_id": "430707",
+        "team": "away",
+        "ball_z_m": 1.6167855381424632,
+        "dwell_frames": 4,
+        "velocity_change_mps": 18.3004078430072,
+        "angle_change_deg": 99.05987534082081,
+        "incoming_speed_mps": 14.373990176850645,
+        "accel_z_change_mps2": 39.360613506130285
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 4814680,
+      "timestamp_utc": "2022-12-18 16:19:44.685000",
+      "confidence_score": 0.15195828659705424,
+      "metadata": {
+        "distance_m": 0.3392166853611783,
+        "joint": "neck",
+        "player_id": "430696",
+        "team": "away",
+        "ball_z_m": 0.8436787489549591,
+        "dwell_frames": 7,
+        "velocity_change_mps": 6.286195956480604,
+        "angle_change_deg": 38.05158996187929,
+        "incoming_speed_mps": 9.803673684375314,
+        "accel_z_change_mps2": 258.5548709242071
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 4883360,
+      "timestamp_utc": "2022-12-18 16:20:53.365000",
+      "confidence_score": 0.5016772436506097,
+      "metadata": {
+        "distance_m": 0.1993291025397561,
+        "joint": "r_eye",
+        "player_id": "430707",
+        "team": "away",
+        "ball_z_m": 2.062845144035304,
+        "dwell_frames": 3,
+        "velocity_change_mps": 18.640528177990202,
+        "angle_change_deg": 90.66444730582813,
+        "incoming_speed_mps": 15.18537457735321,
+        "accel_z_change_mps2": 65.72663044869807
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 4926240,
+      "timestamp_utc": "2022-12-18 16:21:36.245000",
+      "confidence_score": 0.3711624657250563,
+      "metadata": {
+        "distance_m": 0.2515350137099775,
+        "joint": "neck",
+        "player_id": "389867",
+        "team": "away",
+        "ball_z_m": 1.7410899001559323,
+        "dwell_frames": 4,
+        "velocity_change_mps": 22.876058675575003,
+        "angle_change_deg": 138.97098227957687,
+        "incoming_speed_mps": 18.211255164578514,
+        "accel_z_change_mps2": 1.5686820982688232
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 4962020,
+      "timestamp_utc": "2022-12-18 16:22:12.025000",
+      "confidence_score": 0.5105024273000467,
+      "metadata": {
+        "distance_m": 0.19579902907998134,
+        "joint": "r_eye",
+        "player_id": "430707",
+        "team": "away",
+        "ball_z_m": 2.2430634454694864,
+        "dwell_frames": 3,
+        "velocity_change_mps": 16.488037727110353,
+        "angle_change_deg": 130.7986665869793,
+        "incoming_speed_mps": 14.747225275168526,
+        "accel_z_change_mps2": 404.58855171338513
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 4963880,
+      "timestamp_utc": "2022-12-18 16:22:13.885000",
+      "confidence_score": 0.5512369848812317,
+      "metadata": {
+        "distance_m": 0.1795052060475073,
+        "joint": "l_ear",
+        "player_id": "405893",
+        "team": "away",
+        "ball_z_m": 1.6784133054037227,
+        "dwell_frames": 4,
+        "velocity_change_mps": 16.379762801329363,
+        "angle_change_deg": 124.45442961620616,
+        "incoming_speed_mps": 8.282983656378665,
+        "accel_z_change_mps2": 68.99189587137728
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 5013240,
+      "timestamp_utc": "2022-12-18 16:23:03.245000",
+      "confidence_score": 0.4452988489363532,
+      "metadata": {
+        "distance_m": 0.22188046042545875,
+        "joint": "r_eye",
+        "player_id": "308322",
+        "team": "home",
+        "ball_z_m": 2.0932215044111593,
+        "dwell_frames": 5,
+        "velocity_change_mps": 12.888133055594272,
+        "angle_change_deg": 118.2829832182413,
+        "incoming_speed_mps": 8.570437790958168,
+        "accel_z_change_mps2": 18.123055451669813
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 5016780,
+      "timestamp_utc": "2022-12-18 16:23:06.785000",
+      "confidence_score": 0.48539159320520187,
+      "metadata": {
+        "distance_m": 0.20584336271791925,
+        "joint": "r_ear",
+        "player_id": "359440",
+        "team": "away",
+        "ball_z_m": 2.3277638748569944,
+        "dwell_frames": 3,
+        "velocity_change_mps": 26.32218361763916,
+        "angle_change_deg": 142.25277803351446,
+        "incoming_speed_mps": 14.055347862541613,
+        "accel_z_change_mps2": 194.94450448693246
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 5105920,
+      "timestamp_utc": "2022-12-18 16:24:35.925000",
+      "confidence_score": 0.4899639019159573,
+      "metadata": {
+        "distance_m": 0.20401443923361712,
+        "joint": "l_eye",
+        "player_id": "431196",
+        "team": "home",
+        "ball_z_m": 1.6395400968668565,
+        "dwell_frames": 2,
+        "velocity_change_mps": 25.903539284389232,
+        "angle_change_deg": 144.11041797545198,
+        "incoming_speed_mps": 15.40381403292945,
+        "accel_z_change_mps2": 404.0931421931584
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 5182560,
+      "timestamp_utc": "2022-12-18 16:25:52.565000",
+      "confidence_score": 0.6375835612960572,
+      "metadata": {
+        "distance_m": 0.14496657548157713,
+        "joint": "nose",
+        "player_id": "430707",
+        "team": "away",
+        "ball_z_m": 1.7574472782128012,
+        "dwell_frames": 6,
+        "velocity_change_mps": 11.929895861274844,
+        "angle_change_deg": 47.35816134430588,
+        "incoming_speed_mps": 14.39436436814109,
+        "accel_z_change_mps2": 27.342475055200666
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 5187320,
+      "timestamp_utc": "2022-12-18 16:25:57.325000",
+      "confidence_score": 0.4873582701530468,
+      "metadata": {
+        "distance_m": 0.2050566919387813,
+        "joint": "r_eye",
+        "player_id": "310116",
+        "team": "home",
+        "ball_z_m": 2.4332532736734933,
+        "dwell_frames": 3,
+        "velocity_change_mps": 20.37498445696233,
+        "angle_change_deg": 102.87740564388545,
+        "incoming_speed_mps": 12.073967240069003,
+        "accel_z_change_mps2": 177.95354052787758
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 5240780,
+      "timestamp_utc": "2022-12-18 16:26:50.785000",
+      "confidence_score": 0.6532507318598212,
+      "metadata": {
+        "distance_m": 0.13869970725607153,
+        "joint": "l_eye",
+        "player_id": "430696",
+        "team": "away",
+        "ball_z_m": 2.4655199498298486,
+        "dwell_frames": 3,
+        "velocity_change_mps": 18.684268731744943,
+        "angle_change_deg": 104.50886659738752,
+        "incoming_speed_mps": 14.801311383266665,
+        "accel_z_change_mps2": 259.1976637388815
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 5241820,
+      "timestamp_utc": "2022-12-18 16:26:51.825000",
+      "confidence_score": 0.4803830599369362,
+      "metadata": {
+        "distance_m": 0.20784677602522555,
+        "joint": "nose",
+        "player_id": "308322",
+        "team": "home",
+        "ball_z_m": 1.1241264707625276,
+        "dwell_frames": 7,
+        "velocity_change_mps": 0.32456045128497896,
+        "angle_change_deg": 12.896266241096972,
+        "incoming_speed_mps": 1.1188595206406475,
+        "accel_z_change_mps2": 49.52409455971585
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 5274200,
+      "timestamp_utc": "2022-12-18 16:27:24.205000",
+      "confidence_score": 0.4592168247338291,
+      "metadata": {
+        "distance_m": 0.2163132701064684,
+        "joint": "l_ear",
+        "player_id": "308322",
+        "team": "home",
+        "ball_z_m": 1.4790229467150886,
+        "dwell_frames": 2,
+        "velocity_change_mps": 28.43069345497546,
+        "angle_change_deg": 149.99688510717237,
+        "incoming_speed_mps": 15.84622295928363,
+        "accel_z_change_mps2": 275.9169143569939
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 5312820,
+      "timestamp_utc": "2022-12-18 16:28:02.825000",
+      "confidence_score": 0.6103375230947585,
+      "metadata": {
+        "distance_m": 0.15586499076209662,
+        "joint": "l_ear",
+        "player_id": "430696",
+        "team": "away",
+        "ball_z_m": 2.112948791879313,
+        "dwell_frames": 3,
+        "velocity_change_mps": 7.902766555909447,
+        "angle_change_deg": 30.429539349129346,
+        "incoming_speed_mps": 15.578919255516224,
+        "accel_z_change_mps2": 108.88515218992232
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 5313900,
+      "timestamp_utc": "2022-12-18 16:28:03.905000",
+      "confidence_score": 0.5359824566708913,
+      "metadata": {
+        "distance_m": 0.1856070173316435,
+        "joint": "l_eye",
+        "player_id": "310116",
+        "team": "home",
+        "ball_z_m": 2.1125345680470318,
+        "dwell_frames": 4,
+        "velocity_change_mps": 19.633183732947547,
+        "angle_change_deg": 151.48689399856957,
+        "incoming_speed_mps": 8.234837424229571,
+        "accel_z_change_mps2": 91.10169630855535
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 5315520,
+      "timestamp_utc": "2022-12-18 16:28:05.525000",
+      "confidence_score": 0.7623543932676013,
+      "metadata": {
+        "distance_m": 0.09505824269295945,
+        "joint": "l_eye",
+        "player_id": "405893",
+        "team": "away",
+        "ball_z_m": 1.481179150107934,
+        "dwell_frames": 4,
+        "velocity_change_mps": 26.034337504218236,
+        "angle_change_deg": 118.6972905660517,
+        "incoming_speed_mps": 10.62961360238403,
+        "accel_z_change_mps2": 0.1728066643044741
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 5316460,
+      "timestamp_utc": "2022-12-18 16:28:06.465000",
+      "confidence_score": 0.5102655243124422,
+      "metadata": {
+        "distance_m": 0.19589379027502313,
+        "joint": "r_ear",
+        "player_id": "336435",
+        "team": "away",
+        "ball_z_m": 0.9651190419227333,
+        "dwell_frames": 3,
+        "velocity_change_mps": 11.025231840211502,
+        "angle_change_deg": 106.62837982372868,
+        "incoming_speed_mps": 8.673869871038859,
+        "accel_z_change_mps2": 52.270047038590064
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 5334940,
+      "timestamp_utc": "2022-12-18 16:28:24.945000",
+      "confidence_score": 0.578105684877545,
+      "metadata": {
+        "distance_m": 0.16875772604898198,
+        "joint": "r_ear",
+        "player_id": "402925",
+        "team": "home",
+        "ball_z_m": 2.2579612994377993,
+        "dwell_frames": 3,
+        "velocity_change_mps": 18.790315818722117,
+        "angle_change_deg": 132.9935326228154,
+        "incoming_speed_mps": 14.281971867416223,
+        "accel_z_change_mps2": 175.51547011206983
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 5336720,
+      "timestamp_utc": "2022-12-18 16:28:26.725000",
+      "confidence_score": 0.5964311457567424,
+      "metadata": {
+        "distance_m": 0.16142754169730303,
+        "joint": "r_eye",
+        "player_id": "428882",
+        "team": "home",
+        "ball_z_m": 1.5893350645855422,
+        "dwell_frames": 6,
+        "velocity_change_mps": 9.769037884959634,
+        "angle_change_deg": 93.8575470873497,
+        "incoming_speed_mps": 3.9523875008809832,
+        "accel_z_change_mps2": 89.94418829487455
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 5368280,
+      "timestamp_utc": "2022-12-18 16:28:58.285000",
+      "confidence_score": 0.7302752469600156,
+      "metadata": {
+        "distance_m": 0.10788990121599382,
+        "joint": "nose",
+        "player_id": "405893",
+        "team": "away",
+        "ball_z_m": 1.6538628445612176,
+        "dwell_frames": 5,
+        "velocity_change_mps": 17.985794142771233,
+        "angle_change_deg": 137.04502424388693,
+        "incoming_speed_mps": 13.115326618735981,
+        "accel_z_change_mps2": 29.963188355610896
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 5424120,
+      "timestamp_utc": "2022-12-18 16:29:54.125000",
+      "confidence_score": 0.8567302550551823,
+      "metadata": {
+        "distance_m": 0.0573078979779271,
+        "joint": "r_ear",
+        "player_id": "430696",
+        "team": "away",
+        "ball_z_m": 2.07774196770173,
+        "dwell_frames": 4,
+        "velocity_change_mps": 27.482458738833863,
+        "angle_change_deg": 129.16772344637423,
+        "incoming_speed_mps": 17.76839857198098,
+        "accel_z_change_mps2": 84.88404665555865
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 5474760,
+      "timestamp_utc": "2022-12-18 16:30:44.765000",
+      "confidence_score": 0.6549477381532616,
+      "metadata": {
+        "distance_m": 0.1380209047386954,
+        "joint": "l_eye",
+        "player_id": "405893",
+        "team": "away",
+        "ball_z_m": 2.104127339136183,
+        "dwell_frames": 3,
+        "velocity_change_mps": 24.924361408459085,
+        "angle_change_deg": 99.72700643473253,
+        "incoming_speed_mps": 14.898770137075324,
+        "accel_z_change_mps2": 32.72283294768474
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 5477620,
+      "timestamp_utc": "2022-12-18 16:30:47.625000",
+      "confidence_score": 0.7704713128535358,
+      "metadata": {
+        "distance_m": 0.0918114748585857,
+        "joint": "neck",
+        "player_id": "428882",
+        "team": "home",
+        "ball_z_m": 1.5157015135586465,
+        "dwell_frames": 7,
+        "velocity_change_mps": 12.818014588683408,
+        "angle_change_deg": 80.28664112812982,
+        "incoming_speed_mps": 11.518896731148503,
+        "accel_z_change_mps2": 354.50566485803216
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 5480320,
+      "timestamp_utc": "2022-12-18 16:30:50.325000",
+      "confidence_score": 0.4237396974210622,
+      "metadata": {
+        "distance_m": 0.2305041210315751,
+        "joint": "neck",
+        "player_id": "389867",
+        "team": "away",
+        "ball_z_m": 1.1267935718875606,
+        "dwell_frames": 7,
+        "velocity_change_mps": 6.177533668738057,
+        "angle_change_deg": 70.56228380894426,
+        "incoming_speed_mps": 6.540884812618187,
+        "accel_z_change_mps2": 9.689558040020252
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 5579500,
+      "timestamp_utc": "2022-12-18 16:32:29.505000",
+      "confidence_score": 0.5778855907622191,
+      "metadata": {
+        "distance_m": 0.16884576369511237,
+        "joint": "r_eye",
+        "player_id": "431196",
+        "team": "home",
+        "ball_z_m": 1.754167473988904,
+        "dwell_frames": 3,
+        "velocity_change_mps": 25.074937797444118,
+        "angle_change_deg": 165.08715937737838,
+        "incoming_speed_mps": 15.59715354968919,
+        "accel_z_change_mps2": 34.550997608592816
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 5651540,
+      "timestamp_utc": "2022-12-18 16:33:41.545000",
+      "confidence_score": 0.6295204221713717,
+      "metadata": {
+        "distance_m": 0.14819183113145132,
+        "joint": "l_eye",
+        "player_id": "430707",
+        "team": "away",
+        "ball_z_m": 2.089124765920248,
+        "dwell_frames": 3,
+        "velocity_change_mps": 23.14391296396199,
+        "angle_change_deg": 107.75946851663143,
+        "incoming_speed_mps": 15.591599946006777,
+        "accel_z_change_mps2": 93.69462625709257
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 5788140,
+      "timestamp_utc": "2022-12-18 16:35:58.145000",
+      "confidence_score": 0.6354083774138348,
+      "metadata": {
+        "distance_m": 0.14583664903446608,
+        "joint": "nose",
+        "player_id": "448252",
+        "team": "home",
+        "ball_z_m": 1.59088196336467,
+        "dwell_frames": 7,
+        "velocity_change_mps": 0.9098336977884757,
+        "angle_change_deg": 30.228857726214287,
+        "incoming_speed_mps": 1.2900788577963542,
+        "accel_z_change_mps2": 23.569209377684587
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 5842860,
+      "timestamp_utc": "2022-12-18 16:36:52.865000",
+      "confidence_score": 0.4455899102851759,
+      "metadata": {
+        "distance_m": 0.22176403588592966,
+        "joint": "r_eye",
+        "player_id": "389876",
+        "team": "away",
+        "ball_z_m": 2.4330991892507683,
+        "dwell_frames": 3,
+        "velocity_change_mps": 26.850323243847857,
+        "angle_change_deg": 161.9549082960522,
+        "incoming_speed_mps": 14.951910124657525,
+        "accel_z_change_mps2": 19.802455403253305
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 5931860,
+      "timestamp_utc": "2022-12-18 16:38:21.865000",
+      "confidence_score": 0.34458242282066565,
+      "metadata": {
+        "distance_m": 0.26216703087173376,
+        "joint": "nose",
+        "player_id": "310116",
+        "team": "home",
+        "ball_z_m": 1.6355516332052946,
+        "dwell_frames": 5,
+        "velocity_change_mps": 19.838818916119187,
+        "angle_change_deg": 155.98784077582673,
+        "incoming_speed_mps": 12.385803443824575,
+        "accel_z_change_mps2": 52.12408493266098
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 6021040,
+      "timestamp_utc": "2022-12-18 16:39:51.045000",
+      "confidence_score": 0.6541305766286877,
+      "metadata": {
+        "distance_m": 0.13834776934852494,
+        "joint": "r_ear",
+        "player_id": "310116",
+        "team": "home",
+        "ball_z_m": 1.70137020522291,
+        "dwell_frames": 3,
+        "velocity_change_mps": 26.082725731329283,
+        "angle_change_deg": 157.30703980284864,
+        "incoming_speed_mps": 17.28970314512706,
+        "accel_z_change_mps2": 562.6925710014235
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 6193320,
+      "timestamp_utc": "2022-12-18 16:42:43.325000",
+      "confidence_score": 0.5804902520113583,
+      "metadata": {
+        "distance_m": 0.16780389919545668,
+        "joint": "l_ear",
+        "player_id": "430707",
+        "team": "away",
+        "ball_z_m": 1.947741290787807,
+        "dwell_frames": 4,
+        "velocity_change_mps": 13.438062477823072,
+        "angle_change_deg": 67.34879144499753,
+        "incoming_speed_mps": 14.147129487155762,
+        "accel_z_change_mps2": 493.03624913435976
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 6226200,
+      "timestamp_utc": "2022-12-18 16:43:16.205000",
+      "confidence_score": 0.4787531577469464,
+      "metadata": {
+        "distance_m": 0.20849873690122145,
+        "joint": "l_eye",
+        "player_id": "431196",
+        "team": "home",
+        "ball_z_m": 2.2611794592190315,
+        "dwell_frames": 3,
+        "velocity_change_mps": 21.55354554607353,
+        "angle_change_deg": 113.87537245871275,
+        "incoming_speed_mps": 14.78079851679613,
+        "accel_z_change_mps2": 84.52159530465408
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 6245860,
+      "timestamp_utc": "2022-12-18 16:43:35.865000",
+      "confidence_score": 0.5535995926248012,
+      "metadata": {
+        "distance_m": 0.17856016295007954,
+        "joint": "l_ear",
+        "player_id": "389867",
+        "team": "away",
+        "ball_z_m": 1.8686958299541785,
+        "dwell_frames": 4,
+        "velocity_change_mps": 15.165937647985068,
+        "angle_change_deg": 103.16612121183165,
+        "incoming_speed_mps": 13.076322028513584,
+        "accel_z_change_mps2": 116.29225443326673
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 6296080,
+      "timestamp_utc": "2022-12-18 16:44:26.085000",
+      "confidence_score": 0.9745894231586877,
+      "metadata": {
+        "distance_m": 0.010164230736524919,
+        "joint": "l_eye",
+        "player_id": null,
+        "team": "away",
+        "ball_z_m": 1.6444787588350511,
+        "dwell_frames": 6,
+        "velocity_change_mps": 13.566461667236029,
+        "angle_change_deg": 51.78026424873576,
+        "incoming_speed_mps": 2.002836758918724,
+        "accel_z_change_mps2": 127.21120384622863
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 6376780,
+      "timestamp_utc": "2022-12-18 16:45:46.785000",
+      "confidence_score": 0.6310757506988856,
+      "metadata": {
+        "distance_m": 0.1475696997204458,
+        "joint": "nose",
+        "player_id": "428882",
+        "team": "home",
+        "ball_z_m": 1.0683082241126112,
+        "dwell_frames": 5,
+        "velocity_change_mps": 4.999028243392267,
+        "angle_change_deg": 22.600553528385763,
+        "incoming_speed_mps": 12.988828029453028,
+        "accel_z_change_mps2": 33.99427831184991
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 6395560,
+      "timestamp_utc": "2022-12-18 16:46:05.565000",
+      "confidence_score": 0.4204962592862451,
+      "metadata": {
+        "distance_m": 0.23180149628550198,
+        "joint": "r_eye",
+        "player_id": "431196",
+        "team": "home",
+        "ball_z_m": 1.7638340915782336,
+        "dwell_frames": 3,
+        "velocity_change_mps": 22.840604100785615,
+        "angle_change_deg": 118.32165723178156,
+        "incoming_speed_mps": 13.34657568768601,
+        "accel_z_change_mps2": 11.236167205756203
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 6399500,
+      "timestamp_utc": "2022-12-18 16:46:09.505000",
+      "confidence_score": 0.5006254319884581,
+      "metadata": {
+        "distance_m": 0.19974982720461676,
+        "joint": "l_eye",
+        "player_id": "430691",
+        "team": "away",
+        "ball_z_m": 1.7981176256399398,
+        "dwell_frames": 2,
+        "velocity_change_mps": 22.45104498438202,
+        "angle_change_deg": 142.0370535578933,
+        "incoming_speed_mps": 13.270715763270077,
+        "accel_z_change_mps2": 636.1403706500595
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 6402080,
+      "timestamp_utc": "2022-12-18 16:46:12.085000",
+      "confidence_score": 0.15416356286120314,
+      "metadata": {
+        "distance_m": 0.33833457485551877,
+        "joint": "nose",
+        "player_id": "310116",
+        "team": "home",
+        "ball_z_m": 1.418954930344895,
+        "dwell_frames": 7,
+        "velocity_change_mps": 0.9536080711025504,
+        "angle_change_deg": 10.087969605027656,
+        "incoming_speed_mps": 5.292581037251194,
+        "accel_z_change_mps2": 9.69902274668949
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 6406420,
+      "timestamp_utc": "2022-12-18 16:46:16.425000",
+      "confidence_score": 0.3061335594051562,
+      "metadata": {
+        "distance_m": 0.27754657623793755,
+        "joint": "neck",
+        "player_id": "402925",
+        "team": "home",
+        "ball_z_m": 1.5561474600416614,
+        "dwell_frames": 2,
+        "velocity_change_mps": 22.82836288450377,
+        "angle_change_deg": 78.06040918479358,
+        "incoming_speed_mps": 22.333120508578844,
+        "accel_z_change_mps2": 69.06070686547164
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 6474580,
+      "timestamp_utc": "2022-12-18 16:47:24.585000",
+      "confidence_score": 0.5978445664069034,
+      "metadata": {
+        "distance_m": 0.16086217343723866,
+        "joint": "l_ear",
+        "player_id": "405893",
+        "team": "away",
+        "ball_z_m": 2.382292297794291,
+        "dwell_frames": 3,
+        "velocity_change_mps": 4.801962680829281,
+        "angle_change_deg": 15.612296160365682,
+        "incoming_speed_mps": 14.84848779216934,
+        "accel_z_change_mps2": 44.069737406811036
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 6499620,
+      "timestamp_utc": "2022-12-18 16:47:49.625000",
+      "confidence_score": 0.6186051699916415,
+      "metadata": {
+        "distance_m": 0.1525579320033434,
+        "joint": "l_eye",
+        "player_id": "403109",
+        "team": "away",
+        "ball_z_m": 1.8587597821029869,
+        "dwell_frames": 4,
+        "velocity_change_mps": 4.181814168853734,
+        "angle_change_deg": 16.514208345126683,
+        "incoming_speed_mps": 14.662315492024382,
+        "accel_z_change_mps2": 2.453395597407093
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 6531660,
+      "timestamp_utc": "2022-12-18 16:48:21.665000",
+      "confidence_score": 0.0826283876613183,
+      "metadata": {
+        "distance_m": 0.3669486449354727,
+        "joint": "nose",
+        "player_id": "401204",
+        "team": "home",
+        "ball_z_m": 0.8028148830736939,
+        "dwell_frames": 3,
+        "velocity_change_mps": 17.80070202111164,
+        "angle_change_deg": 119.38278733880773,
+        "incoming_speed_mps": 4.496832374211369,
+        "accel_z_change_mps2": 99.22863678773373
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 6565900,
+      "timestamp_utc": "2022-12-18 16:48:55.905000",
+      "confidence_score": 0.48800375057550216,
+      "metadata": {
+        "distance_m": 0.20479849976979914,
+        "joint": "r_ear",
+        "player_id": "430628",
+        "team": "home",
+        "ball_z_m": 2.0898325362950914,
+        "dwell_frames": 2,
+        "velocity_change_mps": 34.992667135037514,
+        "angle_change_deg": 111.87467311912495,
+        "incoming_speed_mps": 22.995827788157072,
+        "accel_z_change_mps2": 271.1091913172348
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 6568660,
+      "timestamp_utc": "2022-12-18 16:48:58.665000",
+      "confidence_score": 0.4842646423719249,
+      "metadata": {
+        "distance_m": 0.20629414305123003,
+        "joint": "r_ear",
+        "player_id": "430696",
+        "team": "away",
+        "ball_z_m": 2.658133266422574,
+        "dwell_frames": 3,
+        "velocity_change_mps": 18.372971044024546,
+        "angle_change_deg": 121.93686963234319,
+        "incoming_speed_mps": 12.429277502196811,
+        "accel_z_change_mps2": 91.41889446682427
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 6569740,
+      "timestamp_utc": "2022-12-18 16:48:59.745000",
+      "confidence_score": 0.6530998965327923,
+      "metadata": {
+        "distance_m": 0.13876004138688308,
+        "joint": "r_eye",
+        "player_id": "448252",
+        "team": "home",
+        "ball_z_m": 1.8736366113918805,
+        "dwell_frames": 4,
+        "velocity_change_mps": 16.51741312615928,
+        "angle_change_deg": 158.6022942001743,
+        "incoming_speed_mps": 8.575568177227904,
+        "accel_z_change_mps2": 304.50137727845106
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 6570940,
+      "timestamp_utc": "2022-12-18 16:49:00.945000",
+      "confidence_score": 0.5709896813559805,
+      "metadata": {
+        "distance_m": 0.17160412745760778,
+        "joint": "l_eye",
+        "player_id": "430696",
+        "team": "away",
+        "ball_z_m": 2.4835703418944206,
+        "dwell_frames": 5,
+        "velocity_change_mps": 13.316088268075356,
+        "angle_change_deg": 117.74277450317801,
+        "incoming_speed_mps": 6.580805422103481,
+        "accel_z_change_mps2": 144.21815775463142
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 6628360,
+      "timestamp_utc": "2022-12-18 16:49:58.365000",
+      "confidence_score": 0.5344684375455127,
+      "metadata": {
+        "distance_m": 0.18621262498179492,
+        "joint": "r_eye",
+        "player_id": "402047",
+        "team": "away",
+        "ball_z_m": 2.3856073669815525,
+        "dwell_frames": 4,
+        "velocity_change_mps": 14.781102290819652,
+        "angle_change_deg": 67.95015586812283,
+        "incoming_speed_mps": 15.670039088832763,
+        "accel_z_change_mps2": 556.4148650752526
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 6630600,
+      "timestamp_utc": "2022-12-18 16:50:00.605000",
+      "confidence_score": 0.5530190869180018,
+      "metadata": {
+        "distance_m": 0.1787923652327993,
+        "joint": "l_ear",
+        "player_id": "403109",
+        "team": "away",
+        "ball_z_m": 2.447717026470374,
+        "dwell_frames": 4,
+        "velocity_change_mps": 11.104916707902046,
+        "angle_change_deg": 66.52634516454293,
+        "incoming_speed_mps": 10.893618652601193,
+        "accel_z_change_mps2": 260.74942973204054
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 6650720,
+      "timestamp_utc": "2022-12-18 16:50:20.725000",
+      "confidence_score": 0.32809493992501504,
+      "metadata": {
+        "distance_m": 0.268762024029994,
+        "joint": "r_ear",
+        "player_id": "402047",
+        "team": "away",
+        "ball_z_m": 0.5948249318041218,
+        "dwell_frames": 7,
+        "velocity_change_mps": 12.04962938414791,
+        "angle_change_deg": 150.2474745707771,
+        "incoming_speed_mps": 1.010656706843105,
+        "accel_z_change_mps2": 56.509789294102774
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 6757260,
+      "timestamp_utc": "2022-12-18 16:52:07.265000",
+      "confidence_score": 0.5270677482572574,
+      "metadata": {
+        "distance_m": 0.18917290069709702,
+        "joint": "r_eye",
+        "player_id": "431196",
+        "team": "home",
+        "ball_z_m": 2.4402733594184842,
+        "dwell_frames": 3,
+        "velocity_change_mps": 18.4007553486064,
+        "angle_change_deg": 77.999299022495,
+        "incoming_speed_mps": 15.617341283838192,
+        "accel_z_change_mps2": 228.2103372349209
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 6775100,
+      "timestamp_utc": "2022-12-18 16:52:25.105000",
+      "confidence_score": 0.4939667458969842,
+      "metadata": {
+        "distance_m": 0.20241330164120636,
+        "joint": "l_eye",
+        "player_id": "310116",
+        "team": "home",
+        "ball_z_m": 2.1629929304100233,
+        "dwell_frames": 2,
+        "velocity_change_mps": 24.65672093211836,
+        "angle_change_deg": 164.66296705774857,
+        "incoming_speed_mps": 15.974196479386736,
+        "accel_z_change_mps2": 332.03497111703723
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 6777260,
+      "timestamp_utc": "2022-12-18 16:52:27.265000",
+      "confidence_score": 0.5351482640934931,
+      "metadata": {
+        "distance_m": 0.18594069436260274,
+        "joint": "r_eye",
+        "player_id": "428882",
+        "team": "home",
+        "ball_z_m": 1.7942834219337485,
+        "dwell_frames": 3,
+        "velocity_change_mps": 18.12912012429446,
+        "angle_change_deg": 97.51159832884038,
+        "incoming_speed_mps": 13.111158804570003,
+        "accel_z_change_mps2": 271.4395199622943
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 6778160,
+      "timestamp_utc": "2022-12-18 16:52:28.165000",
+      "confidence_score": 0.4684553782348746,
+      "metadata": {
+        "distance_m": 0.2126178487060502,
+        "joint": "r_ear",
+        "player_id": "402047",
+        "team": "away",
+        "ball_z_m": 1.6270211548907234,
+        "dwell_frames": 4,
+        "velocity_change_mps": 14.691800749793284,
+        "angle_change_deg": 99.3811071570255,
+        "incoming_speed_mps": 9.897277178255692,
+        "accel_z_change_mps2": 17.496018801036733
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 6806240,
+      "timestamp_utc": "2022-12-18 16:52:56.245000",
+      "confidence_score": 0.4732380927582349,
+      "metadata": {
+        "distance_m": 0.21070476289670603,
+        "joint": "nose",
+        "player_id": "416081",
+        "team": "home",
+        "ball_z_m": 1.5236197611580522,
+        "dwell_frames": 5,
+        "velocity_change_mps": 15.517773105488311,
+        "angle_change_deg": 67.05762429839633,
+        "incoming_speed_mps": 16.590467733307698,
+        "accel_z_change_mps2": 99.97106630406702
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 6844580,
+      "timestamp_utc": "2022-12-18 16:53:34.585000",
+      "confidence_score": 0.4091340995427406,
+      "metadata": {
+        "distance_m": 0.23634636018290375,
+        "joint": "r_ear",
+        "player_id": "430707",
+        "team": "away",
+        "ball_z_m": 1.9588929570893812,
+        "dwell_frames": 3,
+        "velocity_change_mps": 25.329086984693113,
+        "angle_change_deg": 143.64512390578255,
+        "incoming_speed_mps": 13.71629289256304,
+        "accel_z_change_mps2": 21.77187599399167
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 6880800,
+      "timestamp_utc": "2022-12-18 16:54:10.805000",
+      "confidence_score": 0.7096163593747651,
+      "metadata": {
+        "distance_m": 0.116153456250094,
+        "joint": "r_eye",
+        "player_id": "403109",
+        "team": "away",
+        "ball_z_m": 1.6837179813867296,
+        "dwell_frames": 7,
+        "velocity_change_mps": 3.134380983255559,
+        "angle_change_deg": 33.469129438543554,
+        "incoming_speed_mps": 5.6835020496379185,
+        "accel_z_change_mps2": 23.415543463888856
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 6926540,
+      "timestamp_utc": "2022-12-18 16:54:56.545000",
+      "confidence_score": 0.4053067671652182,
+      "metadata": {
+        "distance_m": 0.23787729313391276,
+        "joint": "r_eye",
+        "player_id": "402925",
+        "team": "home",
+        "ball_z_m": 2.232870654946307,
+        "dwell_frames": 2,
+        "velocity_change_mps": 18.32543267220083,
+        "angle_change_deg": 64.23176840296769,
+        "incoming_speed_mps": 20.106069774140344,
+        "accel_z_change_mps2": 430.3222864559708
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 7084980,
+      "timestamp_utc": "2022-12-18 16:57:34.985000",
+      "confidence_score": 0.42489067004002656,
+      "metadata": {
+        "distance_m": 0.2300437319839894,
+        "joint": "nose",
+        "player_id": "229397",
+        "team": "home",
+        "ball_z_m": 1.0914830098431954,
+        "dwell_frames": 6,
+        "velocity_change_mps": 1.9389419690921603,
+        "angle_change_deg": 10.241090058132587,
+        "incoming_speed_mps": 8.623904607879439,
+        "accel_z_change_mps2": 25.543689120799407
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 7167520,
+      "timestamp_utc": "2022-12-18 16:58:57.525000",
+      "confidence_score": 0.60548834009944,
+      "metadata": {
+        "distance_m": 0.157804663960224,
+        "joint": "l_eye",
+        "player_id": "403109",
+        "team": "away",
+        "ball_z_m": 2.4851415052312675,
+        "dwell_frames": 3,
+        "velocity_change_mps": 17.492187529947838,
+        "angle_change_deg": 77.8540574645206,
+        "incoming_speed_mps": 14.459727059549325,
+        "accel_z_change_mps2": 213.29703036404686
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 7169920,
+      "timestamp_utc": "2022-12-18 16:58:59.925000",
+      "confidence_score": 0.47316544515827785,
+      "metadata": {
+        "distance_m": 0.21073382193668885,
+        "joint": "r_eye",
+        "player_id": "448252",
+        "team": "home",
+        "ball_z_m": 1.865924722927971,
+        "dwell_frames": 4,
+        "velocity_change_mps": 12.315776596255706,
+        "angle_change_deg": 92.8960814482036,
+        "incoming_speed_mps": 9.792771333757475,
+        "accel_z_change_mps2": 101.20454783789867
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 7239660,
+      "timestamp_utc": "2022-12-18 17:00:09.665000",
+      "confidence_score": 0.4841865925698521,
+      "metadata": {
+        "distance_m": 0.2063253629720592,
+        "joint": "l_eye",
+        "player_id": "403109",
+        "team": "away",
+        "ball_z_m": 2.3128849000230494,
+        "dwell_frames": 3,
+        "velocity_change_mps": 15.20157805705278,
+        "angle_change_deg": 58.27317415321544,
+        "incoming_speed_mps": 17.80146304616426,
+        "accel_z_change_mps2": 119.28109230478044
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 7301220,
+      "timestamp_utc": "2022-12-18 17:01:11.225000",
+      "confidence_score": 0.357060747471877,
+      "metadata": {
+        "distance_m": 0.2571757010112492,
+        "joint": "r_ear",
+        "player_id": "430691",
+        "team": "away",
+        "ball_z_m": 1.8312892268162955,
+        "dwell_frames": 4,
+        "velocity_change_mps": 9.414555170604466,
+        "angle_change_deg": 64.98214820572136,
+        "incoming_speed_mps": 8.633205081275019,
+        "accel_z_change_mps2": 247.3763820258215
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 7303440,
+      "timestamp_utc": "2022-12-18 17:01:13.445000",
+      "confidence_score": 0.5689059180552544,
+      "metadata": {
+        "distance_m": 0.17243763277789825,
+        "joint": "r_eye",
+        "player_id": "428882",
+        "team": "home",
+        "ball_z_m": 2.148159277174576,
+        "dwell_frames": 6,
+        "velocity_change_mps": 5.994125054566637,
+        "angle_change_deg": 90.37255996849179,
+        "incoming_speed_mps": 4.050197658352027,
+        "accel_z_change_mps2": 197.5812012544098
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 7305180,
+      "timestamp_utc": "2022-12-18 17:01:15.185000",
+      "confidence_score": 0.5343046945307764,
+      "metadata": {
+        "distance_m": 0.18627812218768944,
+        "joint": "l_eye",
+        "player_id": "405893",
+        "team": "away",
+        "ball_z_m": 1.8959394942885943,
+        "dwell_frames": 5,
+        "velocity_change_mps": 8.642167700994069,
+        "angle_change_deg": 64.22484648219276,
+        "incoming_speed_mps": 8.839026217056245,
+        "accel_z_change_mps2": 196.6878898837187
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 7628760,
+      "timestamp_utc": "2022-12-18 17:06:38.765000",
+      "confidence_score": 0.5105911886126253,
+      "metadata": {
+        "distance_m": 0.19576352455494989,
+        "joint": "r_eye",
+        "player_id": "308322",
+        "team": "home",
+        "ball_z_m": 2.050060449122869,
+        "dwell_frames": 4,
+        "velocity_change_mps": 11.900960177434557,
+        "angle_change_deg": 59.54788433893192,
+        "incoming_speed_mps": 13.74774092357903,
+        "accel_z_change_mps2": 172.1701104789683
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 7642040,
+      "timestamp_utc": "2022-12-18 17:06:52.045000",
+      "confidence_score": 0.3676430803307881,
+      "metadata": {
+        "distance_m": 0.25294276786768477,
+        "joint": "r_eye",
+        "player_id": "431196",
+        "team": "home",
+        "ball_z_m": 2.0818623474952886,
+        "dwell_frames": 2,
+        "velocity_change_mps": 31.116076279026952,
+        "angle_change_deg": 167.34599483512963,
+        "incoming_speed_mps": 14.607370625014456,
+        "accel_z_change_mps2": 20.988220692331737
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 7643720,
+      "timestamp_utc": "2022-12-18 17:06:53.725000",
+      "confidence_score": 0.43832594487622356,
+      "metadata": {
+        "distance_m": 0.22466962204951058,
+        "joint": "r_eye",
+        "player_id": "405893",
+        "team": "away",
+        "ball_z_m": 2.496368244360827,
+        "dwell_frames": 3,
+        "velocity_change_mps": 15.419025518962831,
+        "angle_change_deg": 144.95632913993558,
+        "incoming_speed_mps": 13.869064329279324,
+        "accel_z_change_mps2": 405.7202485584449
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 7645980,
+      "timestamp_utc": "2022-12-18 17:06:55.985000",
+      "confidence_score": 0.5719738993849091,
+      "metadata": {
+        "distance_m": 0.17121044024603638,
+        "joint": "r_eye",
+        "player_id": "448252",
+        "team": "home",
+        "ball_z_m": 1.7783505466366378,
+        "dwell_frames": 7,
+        "velocity_change_mps": 8.889759707389688,
+        "angle_change_deg": 76.80126827273868,
+        "incoming_speed_mps": 7.950524993089167,
+        "accel_z_change_mps2": 122.65484138247129
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 7700000,
+      "timestamp_utc": "2022-12-18 17:07:50.005000",
+      "confidence_score": 0.7442221757749128,
+      "metadata": {
+        "distance_m": 0.10231112969003489,
+        "joint": "r_ear",
+        "player_id": "403109",
+        "team": "away",
+        "ball_z_m": 1.7887272723562297,
+        "dwell_frames": 7,
+        "velocity_change_mps": 7.26628221676942,
+        "angle_change_deg": 87.45890735707232,
+        "incoming_speed_mps": 7.20268440252538,
+        "accel_z_change_mps2": 168.01308320654408
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 7768120,
+      "timestamp_utc": "2022-12-18 17:08:58.125000",
+      "confidence_score": 0.6565569502207812,
+      "metadata": {
+        "distance_m": 0.13737721991168753,
+        "joint": "r_eye",
+        "player_id": "308322",
+        "team": "home",
+        "ball_z_m": 1.9223059068888446,
+        "dwell_frames": 5,
+        "velocity_change_mps": 15.778812538598729,
+        "angle_change_deg": 137.89420650416534,
+        "incoming_speed_mps": 8.825454603013972,
+        "accel_z_change_mps2": 172.23046948000197
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 7769500,
+      "timestamp_utc": "2022-12-18 17:08:59.505000",
+      "confidence_score": 0.2575625054607963,
+      "metadata": {
+        "distance_m": 0.2969749978156815,
+        "joint": "nose",
+        "player_id": "430628",
+        "team": "home",
+        "ball_z_m": 1.0806680348401665,
+        "dwell_frames": 7,
+        "velocity_change_mps": 0.9028797318150038,
+        "angle_change_deg": 11.192054056313811,
+        "incoming_speed_mps": 1.87054372185689,
+        "accel_z_change_mps2": 26.270388662678613
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 7831760,
+      "timestamp_utc": "2022-12-18 17:10:01.765000",
+      "confidence_score": 0.5704722212462878,
+      "metadata": {
+        "distance_m": 0.17181111150148487,
+        "joint": "l_ear",
+        "player_id": "403109",
+        "team": "away",
+        "ball_z_m": 2.5087267266957305,
+        "dwell_frames": 3,
+        "velocity_change_mps": 11.130669165999004,
+        "angle_change_deg": 47.43416992285661,
+        "incoming_speed_mps": 14.626327652795553,
+        "accel_z_change_mps2": 115.8907780901475
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 7832800,
+      "timestamp_utc": "2022-12-18 17:10:02.805000",
+      "confidence_score": 0.578074887120802,
+      "metadata": {
+        "distance_m": 0.1687700451516792,
+        "joint": "r_eye",
+        "player_id": "310116",
+        "team": "home",
+        "ball_z_m": 1.3280914131965176,
+        "dwell_frames": 3,
+        "velocity_change_mps": 18.971682470111652,
+        "angle_change_deg": 143.94900910782218,
+        "incoming_speed_mps": 8.517508377017995,
+        "accel_z_change_mps2": 92.0201828854239
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 7885700,
+      "timestamp_utc": "2022-12-18 17:10:55.705000",
+      "confidence_score": 0.6758166288714532,
+      "metadata": {
+        "distance_m": 0.12967334845141873,
+        "joint": "l_eye",
+        "player_id": "430707",
+        "team": "away",
+        "ball_z_m": 2.0188743082676908,
+        "dwell_frames": 4,
+        "velocity_change_mps": 19.810331475545848,
+        "angle_change_deg": 104.21404103887268,
+        "incoming_speed_mps": 15.349819682227716,
+        "accel_z_change_mps2": 443.25918958460323
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 8033480,
+      "timestamp_utc": "2022-12-18 17:13:23.485000",
+      "confidence_score": 0.6822422014176858,
+      "metadata": {
+        "distance_m": 0.1271031194329257,
+        "joint": "l_ear",
+        "player_id": "403109",
+        "team": "away",
+        "ball_z_m": 1.5205897256974765,
+        "dwell_frames": 5,
+        "velocity_change_mps": 14.178208604648596,
+        "angle_change_deg": 93.14025311892802,
+        "incoming_speed_mps": 9.647480072773394,
+        "accel_z_change_mps2": 273.51379431124536
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 8035400,
+      "timestamp_utc": "2022-12-18 17:13:25.405000",
+      "confidence_score": 0.17839380572746022,
+      "metadata": {
+        "distance_m": 0.32864247770901595,
+        "joint": "r_eye",
+        "player_id": "430691",
+        "team": "away",
+        "ball_z_m": 1.9671452611482294,
+        "dwell_frames": 4,
+        "velocity_change_mps": 5.260126791144976,
+        "angle_change_deg": 37.39769692539859,
+        "incoming_speed_mps": 8.63461176293338,
+        "accel_z_change_mps2": 116.39758126592875
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 8076980,
+      "timestamp_utc": "2022-12-18 17:14:06.985000",
+      "confidence_score": 0.6310940232713451,
+      "metadata": {
+        "distance_m": 0.14756239069146193,
+        "joint": "l_eye",
+        "player_id": "310116",
+        "team": "home",
+        "ball_z_m": 2.1670907772275942,
+        "dwell_frames": 5,
+        "velocity_change_mps": 14.182608225305717,
+        "angle_change_deg": 90.01451090857161,
+        "incoming_speed_mps": 8.65805525000496,
+        "accel_z_change_mps2": 110.53350136477957
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 8085180,
+      "timestamp_utc": "2022-12-18 17:14:15.185000",
+      "confidence_score": 0.5647523730378508,
+      "metadata": {
+        "distance_m": 0.17409905078485974,
+        "joint": "l_ear",
+        "player_id": "431196",
+        "team": "home",
+        "ball_z_m": 0.9863014487421852,
+        "dwell_frames": 3,
+        "velocity_change_mps": 17.37843091049792,
+        "angle_change_deg": 81.64871424741118,
+        "incoming_speed_mps": 15.052823903610788,
+        "accel_z_change_mps2": 70.12888741309644
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 8202540,
+      "timestamp_utc": "2022-12-18 17:16:12.545000",
+      "confidence_score": 0.32474288157745057,
+      "metadata": {
+        "distance_m": 0.2701028473690198,
+        "joint": "r_eye",
+        "player_id": "428882",
+        "team": "home",
+        "ball_z_m": 2.010782882162067,
+        "dwell_frames": 2,
+        "velocity_change_mps": 16.872598360400715,
+        "angle_change_deg": 71.50759446133327,
+        "incoming_speed_mps": 17.548053247482542,
+        "accel_z_change_mps2": 225.83210389417349
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 8209080,
+      "timestamp_utc": "2022-12-18 17:16:19.085000",
+      "confidence_score": 0.6298082069954818,
+      "metadata": {
+        "distance_m": 0.1480767172018073,
+        "joint": "l_ear",
+        "player_id": "229397",
+        "team": "home",
+        "ball_z_m": 2.0819628943992647,
+        "dwell_frames": 7,
+        "velocity_change_mps": 6.295774985678295,
+        "angle_change_deg": 53.71696474234083,
+        "incoming_speed_mps": 5.0713766831141145,
+        "accel_z_change_mps2": 160.4559555911178
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 8232500,
+      "timestamp_utc": "2022-12-18 17:16:42.505000",
+      "confidence_score": 0.5498630976058376,
+      "metadata": {
+        "distance_m": 0.18005476095766493,
+        "joint": "l_ear",
+        "player_id": "448252",
+        "team": "home",
+        "ball_z_m": 2.1660818121528695,
+        "dwell_frames": 2,
+        "velocity_change_mps": 16.499232413658522,
+        "angle_change_deg": 56.210776023645124,
+        "incoming_speed_mps": 19.68952590696589,
+        "accel_z_change_mps2": 241.87377076906103
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 8239200,
+      "timestamp_utc": "2022-12-18 17:16:49.205000",
+      "confidence_score": 0.5262243402840208,
+      "metadata": {
+        "distance_m": 0.1895102638863917,
+        "joint": "l_eye",
+        "player_id": "431196",
+        "team": "home",
+        "ball_z_m": 2.441180464240702,
+        "dwell_frames": 3,
+        "velocity_change_mps": 22.934493863362622,
+        "angle_change_deg": 174.2129984088074,
+        "incoming_speed_mps": 13.073686051056997,
+        "accel_z_change_mps2": 102.01676854733499
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 8241300,
+      "timestamp_utc": "2022-12-18 17:16:51.305000",
+      "confidence_score": 0.7841222251632707,
+      "metadata": {
+        "distance_m": 0.08635110993469171,
+        "joint": "l_ear",
+        "player_id": "401204",
+        "team": "home",
+        "ball_z_m": 1.8173690900947292,
+        "dwell_frames": 6,
+        "velocity_change_mps": 11.956523814023173,
+        "angle_change_deg": 111.95187896516047,
+        "incoming_speed_mps": 4.580591401429174,
+        "accel_z_change_mps2": 78.94737694502162
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 8242600,
+      "timestamp_utc": "2022-12-18 17:16:52.605000",
+      "confidence_score": 0.3410137203169117,
+      "metadata": {
+        "distance_m": 0.26359451187323535,
+        "joint": "nose",
+        "player_id": "229397",
+        "team": "home",
+        "ball_z_m": 1.1314518308206434,
+        "dwell_frames": 7,
+        "velocity_change_mps": 2.505842100845827,
+        "angle_change_deg": 15.667118103106802,
+        "incoming_speed_mps": 5.935966981766609,
+        "accel_z_change_mps2": 38.02134449059496
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 8306220,
+      "timestamp_utc": "2022-12-18 17:17:56.225000",
+      "confidence_score": 0.147905874105978,
+      "metadata": {
+        "distance_m": 0.3408376503576088,
+        "joint": "nose",
+        "player_id": "389867",
+        "team": "away",
+        "ball_z_m": 1.3375969742442912,
+        "dwell_frames": 7,
+        "velocity_change_mps": 0.47507104144245,
+        "angle_change_deg": 41.50625567319692,
+        "incoming_speed_mps": 0.623935548128746,
+        "accel_z_change_mps2": 0.31368736950421194
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 8396180,
+      "timestamp_utc": "2022-12-18 17:19:26.185000",
+      "confidence_score": 0.47957717869999916,
+      "metadata": {
+        "distance_m": 0.20816912852000036,
+        "joint": "r_eye",
+        "player_id": "430707",
+        "team": "away",
+        "ball_z_m": 1.9570981657755002,
+        "dwell_frames": 2,
+        "velocity_change_mps": 22.058913361252444,
+        "angle_change_deg": 133.30498857996054,
+        "incoming_speed_mps": 15.92584678527911,
+        "accel_z_change_mps2": 421.31009303387424
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 8456620,
+      "timestamp_utc": "2022-12-18 17:20:26.625000",
+      "confidence_score": 0.6566366703590424,
+      "metadata": {
+        "distance_m": 0.13734533185638306,
+        "joint": "l_ear",
+        "player_id": "430628",
+        "team": "home",
+        "ball_z_m": 2.5011514493363975,
+        "dwell_frames": 3,
+        "velocity_change_mps": 26.36137086232275,
+        "angle_change_deg": 172.0119136533438,
+        "incoming_speed_mps": 15.35762558386485,
+        "accel_z_change_mps2": 288.4618432525765
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 8482180,
+      "timestamp_utc": "2022-12-18 17:20:52.185000",
+      "confidence_score": 0.2770637718273894,
+      "metadata": {
+        "distance_m": 0.28917449126904426,
+        "joint": "r_eye",
+        "player_id": "359440",
+        "team": "away",
+        "ball_z_m": 2.0380167157423674,
+        "dwell_frames": 2,
+        "velocity_change_mps": 14.413100515013511,
+        "angle_change_deg": 37.49965394782833,
+        "incoming_speed_mps": 23.639755152910503,
+        "accel_z_change_mps2": 443.03099624599776
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 8546800,
+      "timestamp_utc": "2022-12-18 17:21:56.805000",
+      "confidence_score": 0.15319659349455017,
+      "metadata": {
+        "distance_m": 0.33872136260217994,
+        "joint": "neck",
+        "player_id": "401460",
+        "team": "away",
+        "ball_z_m": 0.9931872300688644,
+        "dwell_frames": 7,
+        "velocity_change_mps": 3.4386448204999343,
+        "angle_change_deg": 88.06129288526023,
+        "incoming_speed_mps": 3.1711392467164385,
+        "accel_z_change_mps2": 12.612507208802636
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 8551540,
+      "timestamp_utc": "2022-12-18 17:22:01.545000",
+      "confidence_score": 0.1856532509833625,
+      "metadata": {
+        "distance_m": 0.325738699606655,
+        "joint": "neck",
+        "player_id": "402920",
+        "team": "home",
+        "ball_z_m": 1.1150252147880655,
+        "dwell_frames": 6,
+        "velocity_change_mps": 7.211471116146735,
+        "angle_change_deg": 39.430062377650984,
+        "incoming_speed_mps": 11.33427224257744,
+        "accel_z_change_mps2": 20.57717350256643
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 8588600,
+      "timestamp_utc": "2022-12-18 17:22:38.605000",
+      "confidence_score": 0.8877807450349611,
+      "metadata": {
+        "distance_m": 0.044887701986015556,
+        "joint": "nose",
+        "player_id": null,
+        "team": "away",
+        "ball_z_m": 1.6542736374134723,
+        "dwell_frames": 0,
+        "velocity_change_mps": 7.659918811704327,
+        "angle_change_deg": 114.3101605152608,
+        "incoming_speed_mps": 2.310625981065242,
+        "accel_z_change_mps2": 32.05944851968345
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 8597620,
+      "timestamp_utc": "2022-12-18 17:22:47.625000",
+      "confidence_score": 0.2201915870995763,
+      "metadata": {
+        "distance_m": 0.3119233651601695,
+        "joint": "r_ear",
+        "player_id": "401204",
+        "team": "home",
+        "ball_z_m": 1.721637265929189,
+        "dwell_frames": 7,
+        "velocity_change_mps": 5.043595280275672,
+        "angle_change_deg": 36.03646131057122,
+        "incoming_speed_mps": 5.560182750979206,
+        "accel_z_change_mps2": 5.252233494632563
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 8783280,
+      "timestamp_utc": "2022-12-18 17:25:53.285000",
+      "confidence_score": 0.5725621520176175,
+      "metadata": {
+        "distance_m": 0.170975139192953,
+        "joint": "r_eye",
+        "player_id": "431196",
+        "team": "home",
+        "ball_z_m": 2.1046294509829337,
+        "dwell_frames": 4,
+        "velocity_change_mps": 15.239658132169241,
+        "angle_change_deg": 125.85027205418343,
+        "incoming_speed_mps": 8.246758940400742,
+        "accel_z_change_mps2": 281.44215194627395
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 8875800,
+      "timestamp_utc": "2022-12-18 17:27:25.805000",
+      "confidence_score": 0.4763132600602157,
+      "metadata": {
+        "distance_m": 0.20947469597591376,
+        "joint": "r_eye",
+        "player_id": "402920",
+        "team": "home",
+        "ball_z_m": 2.4296356764609057,
+        "dwell_frames": 2,
+        "velocity_change_mps": 18.762655118547517,
+        "angle_change_deg": 120.96633676077175,
+        "incoming_speed_mps": 15.206096716319681,
+        "accel_z_change_mps2": 597.9672748684411
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 8878440,
+      "timestamp_utc": "2022-12-18 17:27:28.445000",
+      "confidence_score": 0.3648521867446157,
+      "metadata": {
+        "distance_m": 0.25405912530215374,
+        "joint": "l_ear",
+        "player_id": "389876",
+        "team": "away",
+        "ball_z_m": 1.8018182341778282,
+        "dwell_frames": 3,
+        "velocity_change_mps": 16.46371118758389,
+        "angle_change_deg": 90.84940765465299,
+        "incoming_speed_mps": 12.527378158896731,
+        "accel_z_change_mps2": 144.202616882374
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9069380,
+      "timestamp_utc": "2022-12-18 17:30:39.385000",
+      "confidence_score": 0.4662460246915967,
+      "metadata": {
+        "distance_m": 0.2135015901233613,
+        "joint": "l_eye",
+        "player_id": "403109",
+        "team": "away",
+        "ball_z_m": 2.5092071048671203,
+        "dwell_frames": 2,
+        "velocity_change_mps": 15.046504957029741,
+        "angle_change_deg": 69.67778193154328,
+        "incoming_speed_mps": 15.623751036539616,
+        "accel_z_change_mps2": 380.418586641505
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9077960,
+      "timestamp_utc": "2022-12-18 17:30:47.965000",
+      "confidence_score": 0.45036972325875113,
+      "metadata": {
+        "distance_m": 0.21985211069649954,
+        "joint": "r_eye",
+        "player_id": "403109",
+        "team": "away",
+        "ball_z_m": 1.9325309553922239,
+        "dwell_frames": 3,
+        "velocity_change_mps": 16.57361341013228,
+        "angle_change_deg": 111.6744093494052,
+        "incoming_speed_mps": 8.996635262125471,
+        "accel_z_change_mps2": 409.7191179819332
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9093900,
+      "timestamp_utc": "2022-12-18 17:31:03.905000",
+      "confidence_score": 0.4992277832665035,
+      "metadata": {
+        "distance_m": 0.2003088866933986,
+        "joint": "r_eye",
+        "player_id": "359440",
+        "team": "away",
+        "ball_z_m": 2.0932315656873186,
+        "dwell_frames": 4,
+        "velocity_change_mps": 17.66418310738724,
+        "angle_change_deg": 153.7759030689425,
+        "incoming_speed_mps": 8.449527855309814,
+        "accel_z_change_mps2": 118.45011753449985
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9096540,
+      "timestamp_utc": "2022-12-18 17:31:06.545000",
+      "confidence_score": 0.5773209972256739,
+      "metadata": {
+        "distance_m": 0.1690716011097305,
+        "joint": "r_eye",
+        "player_id": "389876",
+        "team": "away",
+        "ball_z_m": 1.793471521933121,
+        "dwell_frames": 5,
+        "velocity_change_mps": 10.9447406165022,
+        "angle_change_deg": 121.59777981707383,
+        "incoming_speed_mps": 3.3072500717160622,
+        "accel_z_change_mps2": 176.25096356445795
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9190100,
+      "timestamp_utc": "2022-12-18 17:32:40.105000",
+      "confidence_score": 0.5867625150879051,
+      "metadata": {
+        "distance_m": 0.16529499396483796,
+        "joint": "neck",
+        "player_id": "402920",
+        "team": "home",
+        "ball_z_m": 1.0350676626021595,
+        "dwell_frames": 7,
+        "velocity_change_mps": 15.960306200484634,
+        "angle_change_deg": 140.5457123952624,
+        "incoming_speed_mps": 4.795112452393169,
+        "accel_z_change_mps2": 0.0841802053523697
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9274340,
+      "timestamp_utc": "2022-12-18 17:34:04.345000",
+      "confidence_score": 0.41820359657196127,
+      "metadata": {
+        "distance_m": 0.2327185613712155,
+        "joint": "l_ear",
+        "player_id": "401204",
+        "team": "home",
+        "ball_z_m": 2.182156533135039,
+        "dwell_frames": 3,
+        "velocity_change_mps": 25.75359393528337,
+        "angle_change_deg": 152.56593752845987,
+        "incoming_speed_mps": 14.068775790667255,
+        "accel_z_change_mps2": 0.6412894624796479
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9276560,
+      "timestamp_utc": "2022-12-18 17:34:06.565000",
+      "confidence_score": 0.42349800120211145,
+      "metadata": {
+        "distance_m": 0.23060079951915544,
+        "joint": "neck",
+        "player_id": "419162",
+        "team": "away",
+        "ball_z_m": 1.6886358850871692,
+        "dwell_frames": 7,
+        "velocity_change_mps": 4.910158478309548,
+        "angle_change_deg": 45.850631833272296,
+        "incoming_speed_mps": 5.647486810698437,
+        "accel_z_change_mps2": 58.657413203112576
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9285360,
+      "timestamp_utc": "2022-12-18 17:34:15.365000",
+      "confidence_score": 0.5001690423123948,
+      "metadata": {
+        "distance_m": 0.19993238307504207,
+        "joint": "l_eye",
+        "player_id": "419162",
+        "team": "away",
+        "ball_z_m": 1.9387138913278528,
+        "dwell_frames": 6,
+        "velocity_change_mps": 8.58625170243242,
+        "angle_change_deg": 109.44469073247028,
+        "incoming_speed_mps": 3.2862859281555346,
+        "accel_z_change_mps2": 60.01406756272864
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9351600,
+      "timestamp_utc": "2022-12-18 17:35:21.605000",
+      "confidence_score": 0.5712898131761972,
+      "metadata": {
+        "distance_m": 0.17148407472952115,
+        "joint": "l_ear",
+        "player_id": "389876",
+        "team": "away",
+        "ball_z_m": 2.4813439663898293,
+        "dwell_frames": 3,
+        "velocity_change_mps": 9.455354010507332,
+        "angle_change_deg": 33.056557270877725,
+        "incoming_speed_mps": 17.306238271766162,
+        "accel_z_change_mps2": 180.79578034900123
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9371540,
+      "timestamp_utc": "2022-12-18 17:35:41.545000",
+      "confidence_score": 0.6029100901637926,
+      "metadata": {
+        "distance_m": 0.15883596393448296,
+        "joint": "nose",
+        "player_id": "389876",
+        "team": "away",
+        "ball_z_m": 1.5398761220729047,
+        "dwell_frames": 6,
+        "velocity_change_mps": 2.6697869475350946,
+        "angle_change_deg": 41.779954473057856,
+        "incoming_speed_mps": 1.0660646622552528,
+        "accel_z_change_mps2": 77.88168594386025
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9373160,
+      "timestamp_utc": "2022-12-18 17:35:43.165000",
+      "confidence_score": 0.8141077775607046,
+      "metadata": {
+        "distance_m": 0.07435688897571813,
+        "joint": "r_ear",
+        "player_id": "419162",
+        "team": "away",
+        "ball_z_m": 1.750429029877059,
+        "dwell_frames": 7,
+        "velocity_change_mps": 0.21113230306981642,
+        "angle_change_deg": 16.55520174756633,
+        "incoming_speed_mps": 0.6968925517936029,
+        "accel_z_change_mps2": 5.862342540936261
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9373620,
+      "timestamp_utc": "2022-12-18 17:35:43.625000",
+      "confidence_score": 0.8240784882986594,
+      "metadata": {
+        "distance_m": 0.07036860468053628,
+        "joint": "r_ear",
+        "player_id": "419162",
+        "team": "away",
+        "ball_z_m": 1.734717488729345,
+        "dwell_frames": 7,
+        "velocity_change_mps": 0.22143107534924358,
+        "angle_change_deg": 14.736169447586038,
+        "incoming_speed_mps": 0.8704641862614545,
+        "accel_z_change_mps2": 4.823924069675133
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9373680,
+      "timestamp_utc": "2022-12-18 17:35:43.685000",
+      "confidence_score": 0.8055524835069907,
+      "metadata": {
+        "distance_m": 0.0777790065972037,
+        "joint": "r_ear",
+        "player_id": "419162",
+        "team": "away",
+        "ball_z_m": 1.729857294095701,
+        "dwell_frames": 7,
+        "velocity_change_mps": 0.21106204263477643,
+        "angle_change_deg": 13.561302614230474,
+        "incoming_speed_mps": 0.8085037943796065,
+        "accel_z_change_mps2": 4.5444190193183465
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9373700,
+      "timestamp_utc": "2022-12-18 17:35:43.705000",
+      "confidence_score": 0.7897576002219326,
+      "metadata": {
+        "distance_m": 0.08409695991122695,
+        "joint": "r_ear",
+        "player_id": "419162",
+        "team": "away",
+        "ball_z_m": 1.7304198844336427,
+        "dwell_frames": 7,
+        "velocity_change_mps": 0.3024848400563529,
+        "angle_change_deg": 15.6676307546938,
+        "incoming_speed_mps": 0.8882583945798094,
+        "accel_z_change_mps2": 2.0389113841509654
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9373800,
+      "timestamp_utc": "2022-12-18 17:35:43.805000",
+      "confidence_score": 0.7771830337027464,
+      "metadata": {
+        "distance_m": 0.08912678651890144,
+        "joint": "r_ear",
+        "player_id": "419162",
+        "team": "away",
+        "ball_z_m": 1.737685925289379,
+        "dwell_frames": 7,
+        "velocity_change_mps": 0.14733869891572537,
+        "angle_change_deg": 13.757927286911668,
+        "incoming_speed_mps": 0.5829346257775028,
+        "accel_z_change_mps2": 5.81143642386761
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9374040,
+      "timestamp_utc": "2022-12-18 17:35:44.045000",
+      "confidence_score": 0.7756736531838766,
+      "metadata": {
+        "distance_m": 0.08973053872644936,
+        "joint": "r_eye",
+        "player_id": "419162",
+        "team": "away",
+        "ball_z_m": 1.7186980619586747,
+        "dwell_frames": 7,
+        "velocity_change_mps": 0.28817556686044343,
+        "angle_change_deg": 24.24948066389527,
+        "incoming_speed_mps": 0.7008458588998204,
+        "accel_z_change_mps2": 0.7309369068639322
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9452720,
+      "timestamp_utc": "2022-12-18 17:37:02.725000",
+      "confidence_score": 0.7521187421834002,
+      "metadata": {
+        "distance_m": 0.09915250312663991,
+        "joint": "nose",
+        "player_id": null,
+        "team": "away",
+        "ball_z_m": 1.5007894965918025,
+        "dwell_frames": 7,
+        "velocity_change_mps": 1.484259078514803,
+        "angle_change_deg": 24.332354513196325,
+        "incoming_speed_mps": 3.5754411473892698,
+        "accel_z_change_mps2": 5.336803486649666
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9464180,
+      "timestamp_utc": "2022-12-18 17:37:14.185000",
+      "confidence_score": 0.9196282555412499,
+      "metadata": {
+        "distance_m": 0.03214869778350003,
+        "joint": "r_ear",
+        "player_id": null,
+        "team": "away",
+        "ball_z_m": 1.7129560893767706,
+        "dwell_frames": 0,
+        "velocity_change_mps": 29.376981089033045,
+        "angle_change_deg": 119.58169667553746,
+        "incoming_speed_mps": 4.498720152646559,
+        "accel_z_change_mps2": 74.3046384288995
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9562260,
+      "timestamp_utc": "2022-12-18 17:38:52.265000",
+      "confidence_score": 0.13469571296289906,
+      "metadata": {
+        "distance_m": 0.3461217148148404,
+        "joint": "l_eye",
+        "player_id": "419166",
+        "team": "away",
+        "ball_z_m": 1.3158209345376044,
+        "dwell_frames": 2,
+        "velocity_change_mps": 10.338332114838574,
+        "angle_change_deg": 36.67075408418698,
+        "incoming_speed_mps": 17.109259746574025,
+        "accel_z_change_mps2": 55.02827803305995
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9577400,
+      "timestamp_utc": "2022-12-18 17:39:07.405000",
+      "confidence_score": 0.4595169237911251,
+      "metadata": {
+        "distance_m": 0.21619323048355,
+        "joint": "nose",
+        "player_id": "430691",
+        "team": "away",
+        "ball_z_m": 1.2406779326695605,
+        "dwell_frames": 6,
+        "velocity_change_mps": 8.948682964636236,
+        "angle_change_deg": 73.33183388800981,
+        "incoming_speed_mps": 7.462993270942846,
+        "accel_z_change_mps2": 8.693993720150505
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9680280,
+      "timestamp_utc": "2022-12-18 17:40:50.285000",
+      "confidence_score": 0.39628904331398096,
+      "metadata": {
+        "distance_m": 0.24148438267440764,
+        "joint": "l_ear",
+        "player_id": "405893",
+        "team": "away",
+        "ball_z_m": 1.4393147141191411,
+        "dwell_frames": 5,
+        "velocity_change_mps": 1.381952037238768,
+        "angle_change_deg": 10.958125635123917,
+        "incoming_speed_mps": 6.976046673312723,
+        "accel_z_change_mps2": 98.8321271092507
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9739640,
+      "timestamp_utc": "2022-12-18 17:41:49.645000",
+      "confidence_score": 0.1718683412214983,
+      "metadata": {
+        "distance_m": 0.3312526635114007,
+        "joint": "r_eye",
+        "player_id": "389876",
+        "team": "away",
+        "ball_z_m": 0.6788666421976686,
+        "dwell_frames": 4,
+        "velocity_change_mps": 4.917821485843852,
+        "angle_change_deg": 11.318789549055603,
+        "incoming_speed_mps": 8.328079905205962,
+        "accel_z_change_mps2": 216.8485864044946
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9741560,
+      "timestamp_utc": "2022-12-18 17:41:51.565000",
+      "confidence_score": 0.5392783934648641,
+      "metadata": {
+        "distance_m": 0.1842886426140544,
+        "joint": "r_eye",
+        "player_id": "448252",
+        "team": "home",
+        "ball_z_m": 1.7595544677695192,
+        "dwell_frames": 5,
+        "velocity_change_mps": 13.179535659217088,
+        "angle_change_deg": 99.71811082323767,
+        "incoming_speed_mps": 9.542431223296978,
+        "accel_z_change_mps2": 61.55925444892102
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9772760,
+      "timestamp_utc": "2022-12-18 17:42:22.765000",
+      "confidence_score": 0.5988009726244936,
+      "metadata": {
+        "distance_m": 0.16047961095020255,
+        "joint": "r_eye",
+        "player_id": "310116",
+        "team": "home",
+        "ball_z_m": 2.5947421628158978,
+        "dwell_frames": 3,
+        "velocity_change_mps": 28.15836955652269,
+        "angle_change_deg": 165.6289521278267,
+        "incoming_speed_mps": 15.149252000194517,
+        "accel_z_change_mps2": 263.3411524213953
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9775200,
+      "timestamp_utc": "2022-12-18 17:42:25.205000",
+      "confidence_score": 0.4060315579574748,
+      "metadata": {
+        "distance_m": 0.2375873768170101,
+        "joint": "nose",
+        "player_id": "419166",
+        "team": "away",
+        "ball_z_m": 1.6852990052628385,
+        "dwell_frames": 7,
+        "velocity_change_mps": 5.0845132651456275,
+        "angle_change_deg": 86.32505305812454,
+        "incoming_speed_mps": 3.6989747877133605,
+        "accel_z_change_mps2": 121.721703374299
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9780040,
+      "timestamp_utc": "2022-12-18 17:42:30.045000",
+      "confidence_score": 0.6565283631011647,
+      "metadata": {
+        "distance_m": 0.13738865475953416,
+        "joint": "r_ear",
+        "player_id": "431196",
+        "team": "home",
+        "ball_z_m": 1.5185015786062017,
+        "dwell_frames": 4,
+        "velocity_change_mps": 14.885361455802583,
+        "angle_change_deg": 111.16318130137283,
+        "incoming_speed_mps": 7.828892033812605,
+        "accel_z_change_mps2": 108.14625932171111
+      }
+    },
+    {
+      "head": "action",
+      "label": "header",
+      "position_ms": 9794540,
+      "timestamp_utc": "2022-12-18 17:42:44.545000",
+      "confidence_score": 0.7374923906890176,
+      "metadata": {
+        "distance_m": 0.10500304372439298,
+        "joint": "neck",
+        "player_id": "402920",
+        "team": "home",
+        "ball_z_m": 2.0635449456081822,
+        "dwell_frames": 3,
+        "velocity_change_mps": 38.569564280062096,
+        "angle_change_deg": 142.00747348071368,
+        "incoming_speed_mps": 13.07386767369871,
+        "accel_z_change_mps2": 224.71096815829262
+      }
+    }
+  ]
+}

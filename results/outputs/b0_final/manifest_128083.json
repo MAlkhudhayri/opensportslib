@@ -1,0 +1,28 @@
+{
+  "version": "2.0",
+  "task": "action_spotting",
+  "labels": {
+    "action": {
+      "type": "single_label",
+      "labels": [
+        "header"
+      ]
+    }
+  },
+  "data": [
+    {
+      "id": "128083",
+      "inputs": [
+        {
+          "type": "player_joints_h5",
+          "path": "live_joints.h5",
+          "ball_path": "live_ball.h5"
+        }
+      ],
+      "metadata": {
+        "start_utc": "2022-12-18 14:59:30.005000",
+        "end_utc": "2022-12-18 17:57:34.445000"
+      }
+    }
+  ]
+}

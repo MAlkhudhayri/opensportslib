@@ -1,0 +1,36 @@
+all_field_b1: Submitted batch job 54934345
+all_field_b2: Submitted batch job 54934346
+all_field_b3: Submitted batch job 54934347
+all_field_b4: Submitted batch job 54934348
+all_field_b5: Submitted batch job 54934349
+all_field_b6: Submitted batch job 54934350
+all_field_b8: Submitted batch job 54934351
+all_skel_b4: Submitted batch job 54934352
+all_skel_b5: Submitted batch job 54934353
+all_skel_b6: Submitted batch job 54934354
+all_skel_b8: Submitted batch job 54934355
+all_skelk_b7: Submitted batch job 54934356
+sbatch: The requested memory (200.00 GB) exceeds the limit of 120 GB per GPU for A100 GPUs.
+sbatch: Please update your code to ensure that the requested memory per GPU is 120 GB or less.
+all_hier_b9_s0: Submitted batch job 54934357
+sbatch: The requested memory (200.00 GB) exceeds the limit of 120 GB per GPU for A100 GPUs.
+sbatch: Please update your code to ensure that the requested memory per GPU is 120 GB or less.
+all_hier_b9_s1: Submitted batch job 54934358
+sbatch: The requested memory (200.00 GB) exceeds the limit of 120 GB per GPU for A100 GPUs.
+sbatch: Please update your code to ensure that the requested memory per GPU is 120 GB or less.
+all_hier_b9_noframe: Submitted batch job 54934359
+all_hier_b9_s0: Submitted batch job 54934362
+all_hier_b9_s1: Submitted batch job 54934363
+all_hier_b9_noframe: Submitted batch job 54934364
+all_hier_b9_s0 (resubmit, NaN fix): Submitted batch job 54992259
+all_hier_b9_s1 (resubmit, NaN fix): Submitted batch job 54992260
+all_hier_b9_noframe (resubmit, NaN fix): Submitted batch job 54992261
+Submitted batch job 54992533
+fdp_field_b2: Submitted batch job 54996241
+fdp_field_b4: Submitted batch job 54996242
+fdp_field_b5: Submitted batch job 54996243
+fdp_field_b8: Submitted batch job 54996244
+fdp_skel_b4: Submitted batch job 54996245
+fdp_skel_b5: Submitted batch job 54996246
+fdp_skelk_b7: Submitted batch job 54996247
+fdp_hier_b9_s0: Submitted batch job 54996248

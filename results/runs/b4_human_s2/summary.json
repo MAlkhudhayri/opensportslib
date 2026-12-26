@@ -1,0 +1,40 @@
+{
+  "model": "b4",
+  "protocol": "human",
+  "params": 233921,
+  "iters": 3000,
+  "best_val_iter": null,
+  "best_val_ap1s_pseudo": -1.0,
+  "val_f1_pseudo": NaN,
+  "threshold": 0.5,
+  "train_time_s": 4876.839106559753,
+  "history": [],
+  "test": {
+    "b4_human_s2": {
+      "num_predictions": 76,
+      "mAP_per_delta": {
+        "1s": 0.5120470438652258,
+        "2s": 0.5779444797626616,
+        "3s": 0.5779444797626616,
+        "4s": 0.5779444797626616,
+        "5s": 0.5396694214876033
+      },
+      "tight_avg_mAP": 0.5571099809281628,
+      "recall_at_1s": 0.8070175438596491,
+      "precision_at_1s": 0.6052631578947368
+    },
+    "b4_human_s2@thr": {
+      "num_predictions": 64,
+      "mAP_per_delta": {
+        "1s": 0.5115225683407503,
+        "2s": 0.5216842816274635,
+        "3s": 0.5216842816274635,
+        "4s": 0.5216842816274635,
+        "5s": 0.5391667991099809
+      },
+      "tight_avg_mAP": 0.5231484424666244,
+      "recall_at_1s": 0.7192982456140351,
+      "precision_at_1s": 0.640625
+    }
+  }
+}

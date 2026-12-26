@@ -1,0 +1,504 @@
+Tesla P100-PCIE-16GB
+/ibex/user/alkhudmk/envs/osl/lib/python3.12/site-packages/torch/cuda/__init__.py:228: UserWarning: CUDA initialization: The NVIDIA driver on your system is too old (found version 12080). Please update your GPU driver by downloading and installing a new version from the URL: http://www.nvidia.com/Download/index.aspx Alternatively, go to: https://pytorch.org to install a PyTorch version that has been compiled with your version of the CUDA driver. (Triggered internally at /__w/pytorch/pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+[data] train 44 games, 3854 headers | val 9 games | load 17s
+[val] it 100 AP@1s vs pseudo-labels 0.8430
+[train] it 200 loss 0.1623 (927s)
+[val] it 200 AP@1s vs pseudo-labels 0.8603
+[test] 133030: 1468 peaks, 140 above 0.85
+[test] 133031: 1169 peaks, 73 above 0.85
+[test] 133034: 1315 peaks, 74 above 0.85
+[test] 133035: 1051 peaks, 64 above 0.85
+[test] 133036: 1123 peaks, 75 above 0.85
+[test] 133037: 1300 peaks, 85 above 0.85
+[test] 133038: 1131 peaks, 95 above 0.85
+[test] 133039: 1392 peaks, 110 above 0.85
+[test] 133040: 1247 peaks, 110 above 0.85
+[test] 133041: 1203 peaks, 106 above 0.85
+[eval] ground truth headers: 126 total | in play: 126 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s] 60%|██████    | 3/5 [00:00<00:00, 28.84it/s]100%|██████████| 5/5 [00:00<00:00, 28.68it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+skel_smoke                 1468    84.24%    84.29%    84.29%    83.56%    84.09%      84.09%   100.0%     8.6%
+
+(126 in-play headers of 126 annotated; 50 fps bins)
+[eval] results saved -> runs/skel_smoke/eval/all/133030/map_results.json
+[eval] ground truth headers: 75 total | in play: 75 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s] 80%|████████  | 4/5 [00:00<00:00, 36.78it/s]100%|██████████| 5/5 [00:00<00:00, 36.82it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+skel_smoke                 1169    89.44%    89.44%    89.44%    89.34%    90.73%      89.68%   100.0%     6.4%
+
+(75 in-play headers of 75 annotated; 50 fps bins)
+[eval] results saved -> runs/skel_smoke/eval/all/133031/map_results.json
+[eval] ground truth headers: 74 total | in play: 74 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s] 80%|████████  | 4/5 [00:00<00:00, 36.27it/s]100%|██████████| 5/5 [00:00<00:00, 35.81it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+skel_smoke                 1315    77.92%    78.53%    81.15%    81.15%    81.30%      80.01%   100.0%     5.6%
+
+(74 in-play headers of 74 annotated; 50 fps bins)
+[eval] results saved -> runs/skel_smoke/eval/all/133034/map_results.json
+[eval] ground truth headers: 63 total | in play: 63 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 40.04it/s]100%|██████████| 5/5 [00:00<00:00, 39.96it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+skel_smoke                 1051    83.64%    83.64%    86.20%    83.39%    83.69%      84.11%   100.0%     6.0%
+
+(63 in-play headers of 63 annotated; 50 fps bins)
+[eval] results saved -> runs/skel_smoke/eval/all/133035/map_results.json
+[eval] ground truth headers: 76 total | in play: 76 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s] 80%|████████  | 4/5 [00:00<00:00, 35.41it/s]100%|██████████| 5/5 [00:00<00:00, 35.43it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+skel_smoke                 1123    86.20%    86.66%    88.20%    88.20%    88.20%      87.49%   100.0%     6.8%
+
+(76 in-play headers of 76 annotated; 50 fps bins)
+[eval] results saved -> runs/skel_smoke/eval/all/133036/map_results.json
+[eval] ground truth headers: 80 total | in play: 80 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s] 80%|████████  | 4/5 [00:00<00:00, 34.28it/s]100%|██████████| 5/5 [00:00<00:00, 34.12it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+skel_smoke                 1300    82.39%    82.39%    83.21%    80.94%    80.35%      81.86%   100.0%     6.2%
+
+(80 in-play headers of 80 annotated; 50 fps bins)
+[eval] results saved -> runs/skel_smoke/eval/all/133037/map_results.json
+[eval] ground truth headers: 84 total | in play: 84 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s] 80%|████████  | 4/5 [00:00<00:00, 35.83it/s]100%|██████████| 5/5 [00:00<00:00, 35.68it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+skel_smoke                 1131    87.35%    87.35%    87.35%    85.89%    86.20%      86.83%   100.0%     7.4%
+
+(84 in-play headers of 84 annotated; 50 fps bins)
+[eval] results saved -> runs/skel_smoke/eval/all/133038/map_results.json
+[eval] ground truth headers: 108 total | in play: 108 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s] 60%|██████    | 3/5 [00:00<00:00, 29.62it/s]100%|██████████| 5/5 [00:00<00:00, 29.29it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+skel_smoke                 1392    77.23%    78.36%    78.44%    78.65%    78.98%      78.33%    93.5%     7.3%
+
+(108 in-play headers of 108 annotated; 50 fps bins)
+[eval] results saved -> runs/skel_smoke/eval/all/133039/map_results.json
+[eval] ground truth headers: 92 total | in play: 92 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s] 80%|████████  | 4/5 [00:00<00:00, 33.84it/s]100%|██████████| 5/5 [00:00<00:00, 33.09it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+skel_smoke                 1247    77.98%    79.16%    78.84%    82.27%    85.88%      80.83%   100.0%     7.4%
+
+(92 in-play headers of 92 annotated; 50 fps bins)
+[eval] results saved -> runs/skel_smoke/eval/all/133040/map_results.json
+[eval] ground truth headers: 89 total | in play: 89 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s] 80%|████████  | 4/5 [00:00<00:00, 33.65it/s]100%|██████████| 5/5 [00:00<00:00, 33.32it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+skel_smoke                 1203    85.58%    85.58%    84.45%    86.08%    85.64%      85.47%   100.0%     7.4%
+
+(89 in-play headers of 89 annotated; 50 fps bins)
+[eval] results saved -> runs/skel_smoke/eval/all/133041/map_results.json
+[eval] ground truth headers: 126 total | in play: 126 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 50.05it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+skel_smoke                  140    76.32%    76.32%    76.32%    75.62%    75.62%      76.04%    85.7%    77.1%
+
+(126 in-play headers of 126 annotated; 50 fps bins)
+[eval] results saved -> runs/skel_smoke/eval/thr/133030/map_results.json
+[eval] ground truth headers: 75 total | in play: 75 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 53.00it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+skel_smoke                   73    80.11%    80.11%    80.11%    79.50%    80.78%      80.12%    86.7%    89.0%
+
+(75 in-play headers of 75 annotated; 50 fps bins)
+[eval] results saved -> runs/skel_smoke/eval/thr/133031/map_results.json
+[eval] ground truth headers: 74 total | in play: 74 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 52.51it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+skel_smoke                   74    66.79%    66.79%    67.99%    67.99%    67.99%      67.51%    77.0%    77.0%
+
+(74 in-play headers of 74 annotated; 50 fps bins)
+[eval] results saved -> runs/skel_smoke/eval/thr/133034/map_results.json
+[eval] ground truth headers: 63 total | in play: 63 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 54.58it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+skel_smoke                   64    75.08%    75.08%    75.08%    75.08%    75.08%      75.08%    84.1%    82.8%
+
+(63 in-play headers of 63 annotated; 50 fps bins)
+[eval] results saved -> runs/skel_smoke/eval/thr/133035/map_results.json
+[eval] ground truth headers: 76 total | in play: 76 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 54.01it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+skel_smoke                   75    76.84%    76.84%    77.54%    77.54%    77.54%      77.26%    86.8%    88.0%
+
+(76 in-play headers of 76 annotated; 50 fps bins)
+[eval] results saved -> runs/skel_smoke/eval/thr/133036/map_results.json
+[eval] ground truth headers: 80 total | in play: 80 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 53.12it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+skel_smoke                   85    73.74%    73.74%    74.15%    74.05%    73.23%      73.78%    82.5%    77.6%
+
+(80 in-play headers of 80 annotated; 50 fps bins)
+[eval] results saved -> runs/skel_smoke/eval/thr/133037/map_results.json
+[eval] ground truth headers: 84 total | in play: 84 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 53.66it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+skel_smoke                   95    77.85%    77.85%    77.85%    76.48%    77.95%      77.59%    86.9%    76.8%
+
+(84 in-play headers of 84 annotated; 50 fps bins)
+[eval] results saved -> runs/skel_smoke/eval/thr/133038/map_results.json
+[eval] ground truth headers: 108 total | in play: 108 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 49.61it/s]100%|██████████| 5/5 [00:00<00:00, 49.49it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+skel_smoke                  110    68.69%    68.69%    68.69%    76.27%    76.19%      71.71%    79.6%    78.2%
+
+(108 in-play headers of 108 annotated; 50 fps bins)
+[eval] results saved -> runs/skel_smoke/eval/thr/133039/map_results.json
+[eval] ground truth headers: 92 total | in play: 92 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 50.38it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+skel_smoke                  110    77.98%    77.98%    77.66%    80.83%    82.13%      79.32%    92.4%    77.3%
+
+(92 in-play headers of 92 annotated; 50 fps bins)
+[eval] results saved -> runs/skel_smoke/eval/thr/133040/map_results.json
+[eval] ground truth headers: 89 total | in play: 89 | excluded: 0
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 51.31it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+skel_smoke                  106    75.17%    75.17%    74.05%    75.68%    75.23%      75.06%    89.9%    75.5%
+
+(89 in-play headers of 89 annotated; 50 fps bins)
+[eval] results saved -> runs/skel_smoke/eval/thr/133041/map_results.json
+[test:all] mean tight 83.9 +- 3.4 | pooled AP 86.0 R 99.2 P 6.9
+[test:thr] mean tight 75.3 +- 3.5 | pooled AP 78.0 R 84.9 P 79.0
+{
+ "model": "b4",
+ "protocol": "pff",
+ "label": "HEADER",
+ "identity": false,
+ "slots": 0,
+ "graph": "skeleton",
+ "params": 233345,
+ "iters": 200,
+ "best_val_iter": 200,
+ "best_val_ap1s_pseudo": 0.8603389123821142,
+ "val_f1_pseudo": 0.8109313998884551,
+ "threshold": 0.85,
+ "train_time_s": 1299.2067317962646,
+ "test": {
+  "all": {
+   "per_game": {
+    "133030": {
+     "num_predictions": 1468,
+     "mAP_per_delta": {
+      "1s": 0.8424016926234437,
+      "2s": 0.8429151032634367,
+      "3s": 0.8429151032634367,
+      "4s": 0.8356109907170551,
+      "5s": 0.840879817013981
+     },
+     "tight_avg_mAP": 0.8409445413762706,
+     "recall_at_1s": 1.0,
+     "precision_at_1s": 0.08583106267029973
+    },
+    "133031": {
+     "num_predictions": 1169,
+     "mAP_per_delta": {
+      "1s": 0.8944348681993339,
+      "2s": 0.8944348681993339,
+      "3s": 0.8944348681993339,
+      "4s": 0.8934007862897203,
+      "5s": 0.907340316049233
+     },
+     "tight_avg_mAP": 0.8968091413873911,
+     "recall_at_1s": 1.0,
+     "precision_at_1s": 0.0641573994867408
+    },
+    "133034": {
+     "num_predictions": 1315,
+     "mAP_per_delta": {
+      "1s": 0.7792270203725061,
+      "2s": 0.78525107672551,
+      "3s": 0.8115165899414365,
+      "4s": 0.8115165899414365,
+      "5s": 0.8129792598251591
+     },
+     "tight_avg_mAP": 0.8000981073612096,
+     "recall_at_1s": 1.0,
+     "precision_at_1s": 0.05627376425855513
+    },
+    "133035": {
+     "num_predictions": 1051,
+     "mAP_per_delta": {
+      "1s": 0.836388317895787,
+      "2s": 0.836388317895787,
+      "3s": 0.8620284777046989,
+      "4s": 0.8339180421673169,
+      "5s": 0.8369365597067708
+     },
+     "tight_avg_mAP": 0.8411319430740722,
+     "recall_at_1s": 1.0,
+     "precision_at_1s": 0.05994291151284491
+    },
+    "133036": {
+     "num_predictions": 1123,
+     "mAP_per_delta": {
+      "1s": 0.861967212049379,
+      "2s": 0.8666002498374972,
+      "3s": 0.8820019408738354,
+      "4s": 0.8820019408738354,
+      "5s": 0.8820019408738354
+     },
+     "tight_avg_mAP": 0.8749146569016766,
+     "recall_at_1s": 1.0,
+     "precision_at_1s": 0.06767586821015138
+    },
+    "133037": {
+     "num_predictions": 1300,
+     "mAP_per_delta": {
+      "1s": 0.8239401922371328,
+      "2s": 0.8239401922371328,
+      "3s": 0.8320877910024774,
+      "4s": 0.8093539025005392,
+      "5s": 0.8034537988311988
+     },
+     "tight_avg_mAP": 0.8185551753616961,
+     "recall_at_1s": 1.0,
+     "precision_at_1s": 0.06153846153846154
+    },
+    "133038": {
+     "num_predictions": 1131,
+     "mAP_per_delta": {
+      "1s": 0.873476131084911,
+      "2s": 0.873476131084911,
+      "3s": 0.873476131084911,
+      "4s": 0.8589476773821858,
+      "5s": 0.8620293779126079
+     },
+     "tight_avg_mAP": 0.8682810897099053,
+     "recall_at_1s": 1.0,
+     "precision_at_1s": 0.07427055702917772
+    },
+    "133039": {
+     "num_predictions": 1392,
+     "mAP_per_delta": {
+      "1s": 0.7722692114730818,
+      "2s": 0.7836339582784945,
+      "3s": 0.7844244721124866,
+      "4s": 0.786489210394755,
+      "5s": 0.7898257909482116
+     },
+     "tight_avg_mAP": 0.7833285286414059,
+     "recall_at_1s": 0.9351851851851852,
+     "precision_at_1s": 0.07255747126436782
+    },
+    "133040": {
+     "num_predictions": 1247,
+     "mAP_per_delta": {
+      "1s": 0.7798101342534438,
+      "2s": 0.7915899037796923,
+      "3s": 0.7883889737407744,
+      "4s": 0.8227375342281451,
+      "5s": 0.8587599330438391
+     },
+     "tight_avg_mAP": 0.8082572958091788,
+     "recall_at_1s": 1.0,
+     "precision_at_1s": 0.07377706495589414
+    },
+    "133041": {
+     "num_predictions": 1203,
+     "mAP_per_delta": {
+      "1s": 0.8557999227776146,
+      "2s": 0.8557999227776146,
+      "3s": 0.8445383362682201,
+      "4s": 0.860829592227293,
+      "5s": 0.8563586533301247
+     },
+     "tight_avg_mAP": 0.8546652854761734,
+     "recall_at_1s": 1.0,
+     "precision_at_1s": 0.0739817123857024
+    }
+   },
+   "n_games": 10,
+   "mean_tight_avg_mAP": 0.8386985765098981,
+   "sd_tight_avg_mAP": 0.03423117781023519,
+   "pooled": {
+    "AP": 0.8601260063066719,
+    "recall": 0.9919261822376009,
+    "precision": 0.06936043229292685,
+    "n_gt": 867,
+    "n_pred": 12399
+   }
+  },
+  "thr": {
+   "per_game": {
+    "133030": {
+     "num_predictions": 140,
+     "mAP_per_delta": {
+      "1s": 0.7632355757214778,
+      "2s": 0.7632355757214778,
+      "3s": 0.7632355757214778,
+      "4s": 0.7561653781239144,
+      "5s": 0.7561653781239144
+     },
+     "tight_avg_mAP": 0.7604074966824526,
+     "recall_at_1s": 0.8571428571428571,
+     "precision_at_1s": 0.7714285714285715
+    },
+    "133031": {
+     "num_predictions": 73,
+     "mAP_per_delta": {
+      "1s": 0.8011041589988959,
+      "2s": 0.8011041589988959,
+      "3s": 0.8011041589988959,
+      "4s": 0.7949976041833042,
+      "5s": 0.8078418436909002
+     },
+     "tight_avg_mAP": 0.8012303849741784,
+     "recall_at_1s": 0.8666666666666667,
+     "precision_at_1s": 0.8904109589041096
+    },
+    "133034": {
+     "num_predictions": 74,
+     "mAP_per_delta": {
+      "1s": 0.6678951699641354,
+      "2s": 0.6678951699641354,
+      "3s": 0.6799178529586052,
+      "4s": 0.6799178529586052,
+      "5s": 0.6799178529586052
+     },
+     "tight_avg_mAP": 0.6751087797608173,
+     "recall_at_1s": 0.7702702702702703,
+     "precision_at_1s": 0.7702702702702703
+    },
+    "133035": {
+     "num_predictions": 64,
+     "mAP_per_delta": {
+      "1s": 0.7508005067644977,
+      "2s": 0.7508005067644977,
+      "3s": 0.7508005067644977,
+      "4s": 0.7508005067644977,
+      "5s": 0.7508005067644977
+     },
+     "tight_avg_mAP": 0.7508005067644977,
+     "recall_at_1s": 0.8412698412698413,
+     "precision_at_1s": 0.828125
+    },
+    "133036": {
+     "num_predictions": 75,
+     "mAP_per_delta": {
+      "1s": 0.7684464939941594,
+      "2s": 0.7684464939941594,
+      "3s": 0.7754444430472254,
+      "4s": 0.7754444430472254,
+      "5s": 0.7754444430472254
+     },
+     "tight_avg_mAP": 0.772645263425999,
+     "recall_at_1s": 0.868421052631579,
+     "precision_at_1s": 0.88
+    },
+    "133037": {
+     "num_predictions": 85,
+     "mAP_per_delta": {
+      "1s": 0.7374240779391357,
+      "2s": 0.7374240779391357,
+      "3s": 0.7414786358214447,
+      "4s": 0.7404543809694387,
+      "5s": 0.7323341868700026
+     },
+     "tight_avg_mAP": 0.7378230719078316,
+     "recall_at_1s": 0.825,
+     "precision_at_1s": 0.7764705882352941
+    },
+    "133038": {
+     "num_predictions": 95,
+     "mAP_per_delta": {
+      "1s": 0.7784780607903979,
+      "2s": 0.7784780607903979,
+      "3s": 0.7784780607903979,
+      "4s": 0.7647913579294237,
+      "5s": 0.7794555778969474
+     },
+     "tight_avg_mAP": 0.7759362236395131,
+     "recall_at_1s": 0.8690476190476191,
+     "precision_at_1s": 0.7684210526315789
+    },
+    "133039": {
+     "num_predictions": 110,
+     "mAP_per_delta": {
+      "1s": 0.6869310700531857,
+      "2s": 0.6869310700531857,
+      "3s": 0.6869310700531857,
+      "4s": 0.7627316346371792,
+      "5s": 0.7618976062802151
+     },
+     "tight_avg_mAP": 0.7170844902153902,
+     "recall_at_1s": 0.7962962962962963,
+     "precision_at_1s": 0.7818181818181819
+    },
+    "133040": {
+     "num_predictions": 110,
+     "mAP_per_delta": {
+      "1s": 0.7798101342534438,
+      "2s": 0.7798101342534438,
+      "3s": 0.776609204214526,
+      "4s": 0.8082675751215078,
+      "5s": 0.8212548372427793
+     },
+     "tight_avg_mAP": 0.7931503770171401,
+     "recall_at_1s": 0.9239130434782609,
+     "precision_at_1s": 0.7727272727272727
+    },
+    "133041": {
+     "num_predictions": 106,
+     "mAP_per_delta": {
+      "1s": 0.75174351213238,
+      "2s": 0.75174351213238,
+      "3s": 0.7404819256229854,
+      "4s": 0.7567731815820585,
+      "5s": 0.7523022426848901
+     },
+     "tight_avg_mAP": 0.7506088748309389,
+     "recall_at_1s": 0.898876404494382,
+     "precision_at_1s": 0.7547169811320755
+    }
+   },
+   "n_games": 10,
+   "mean_tight_avg_mAP": 0.7534795469218759,
+   "sd_tight_avg_mAP": 0.03535627429991966,
+   "pooled": {
+    "AP": 0.7796430317948795,
+    "recall": 0.8489042675893888,
+    "precision": 0.7896995708154506,
+    "n_gt": 867,
+    "n_pred": 932
+   }
+  }
+ }
+}

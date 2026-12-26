@@ -1,0 +1,15 @@
+# large binaries live in the zip and on Ibex, not in git
+results/runs/*/best.pt
+results/runs/*/preds/
+results/runs/*/prob.npy
+results/video_runs/*/best_checkpoint.pt
+results/video_runs/*/latest_checkpoint.pt
+results/video_runs/*/*.high_recall.json
+results/video_runs/*/*.recall.json.gz
+labels/clips/
+labels/events_all.pkl
+labels/FDP-2022-original-event-data.zip
+labels/release/*.h5
+labels/annotations/
+notes/*.pdf
+MANIFEST.sha256

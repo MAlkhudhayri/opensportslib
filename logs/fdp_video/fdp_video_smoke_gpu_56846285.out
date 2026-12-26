@@ -1,0 +1,138 @@
+Tesla V100-SXM2-32GB, 32768 MiB
+torch 2.9.1+cu128 cuda True cv2 5.0.0
+2026-12-01 13:02:27,035 | INFO | Save directory: /ibex/user/alkhudmk/fdp_video_runs/smoke/rny008_gsm/smoke_gpu2
+wandb: WARNING `resume` will be ignored since W&B syncing is set to `offline`. Starting a new run with run id smoke_gpu2.
+wandb: Tracking run with wandb version 0.30.0
+wandb: W&B syncing is set to `offline` in this directory. Run `wandb online` or set WANDB_MODE=online to enable cloud syncing.
+wandb: Run data is saved locally in /ibex/user/alkhudmk/fdp_video_runs/wandb/wandb/offline-run-20261201_130234-smoke_gpu2
+wandb: View this run in the terminal with `wandb leet`
+2026-12-01 13:02:35,545 | INFO | Wandb initialised
+2026-12-01 13:02:35,545 | INFO | Configuration:
+2026-12-01 13:02:35,545 | INFO | namespace(TASK='localization', VERSION=2, SYSTEM=namespace(paths=namespace(log_dir='/ibex/user/alkhudmk/fdp_video_runs/smoke/logs', save_dir='/ibex/user/alkhudmk/fdp_video_runs/smoke/rny008_gsm/smoke_gpu2', work_dir='/ibex/user/alkhudmk/fdp_video_runs/smoke/rny008_gsm/smoke_gpu2'), device='cuda', gpu=namespace(count=1, id=0), reproducibility=namespace(use_seed=True, seed=42)), DATA=namespace(common=namespace(dataset_name='FDP-2022-GAR10-video', data_root='/ibex/scratch/alkhudmk/fdp_video', classes={'PASS': 1, 'HEADER': 2, 'HIGH PASS': 3, 'OUT': 4, 'CROSS': 5, 'THROW IN': 6, 'SHOT': 7, 'PLAYER SUCCESSFUL TACKLE': 8, 'FREE KICK': 9, 'GOAL': 10}, runtime=namespace(loader_backend='opencv', inference_class_source='local', inference_model_classes_authoritative=False), splits=namespace(train=namespace(type='VideoGameWithOpencv', annotation_path='/ibex/scratch/alkhudmk/fdp_video/smoke/annotations_train.json', source_path='/ibex/scratch/alkhudmk/fdp_video', output_map=['data', 'label'], dataloader=namespace(batch_size=8, shuffle=True, num_workers=8, pin_memory=True, prefetch_factor=2)), valid=namespace(type='VideoGameWithOpencv', annotation_path='/ibex/scratch/alkhudmk/fdp_video/smoke/annotations_valid.json', source_path='/ibex/scratch/alkhudmk/fdp_video', output_map=['data', 'label'], dataloader=namespace(batch_size=8, shuffle=False, num_workers=8, pin_memory=True, prefetch_factor=2)), valid_data_frames=namespace(type='VideoGameWithOpencvVideo', annotation_path='/ibex/scratch/alkhudmk/fdp_video/smoke/annotations_valid.json', source_path='/ibex/scratch/alkhudmk/fdp_video', output_map=['data', 'label'], overlap_len=0, dataloader=namespace(batch_size=8, shuffle=False, num_workers=8, pin_memory=True, prefetch_factor=2)), test=namespace(type='VideoGameWithOpencvVideo', annotation_path='/ibex/scratch/alkhudmk/fdp_video/smoke/annotations_test.json', source_path='/ibex/scratch/alkhudmk/fdp_video', output_map=['data', 'label'], results='results_spotting_test', metric='tight', nms_window=2, overlap_len=50, dataloader=namespace(batch_size=8, shuffle=False, num_workers=8, pin_memory=True))), num_classes=10), inputs=namespace(video=namespace(modality='video', representation='raw', source=namespace(format='mp4'), sampling=namespace(epoch_num_frames=16000, clip_len=100, input_fps=25, extract_fps=2), transform=namespace(resize=namespace(height=224, width=398), normalization=namespace(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])), augmentations=namespace(), params=namespace(color_mode='rgb', crop_dim=-1, mixup=True, dilate_len=0)))), MODEL=namespace(metadata=namespace(family='E2E', runner=namespace(type='runner_e2e')), runtime=namespace(dtype='fp32', device='auto', compile=False, freeze=False), load=namespace(checkpoint_path=None, pretrained=False, strict=True, map_location=None, format='auto'), components=namespace(video_encoder=namespace(kind='encoder', source=namespace(provider='opensportslib', registry='backbone', name='rny008_gsm'), params=namespace(), overrides=namespace()), task_head=namespace(kind='head', source=namespace(provider='opensportslib', registry='head', name='gru'), params=namespace(), overrides=namespace())), topology=[namespace(from='video_encoder', to='task_head')]), IO=namespace(inputs=namespace(video='video_encoder', label='task_head'), outputs=namespace(logits='task_head')), TRAIN=namespace(trainer=namespace(type='trainer_e2e'), epochs=2, criterion=namespace(type='CrossEntropyLoss'), optimizer=namespace(type='AdamWithScaler', lr=0.01), scheduler=namespace(type='ChainedSchedulerE2E', acc_grad_iter=1, num_epochs=2, warm_up_epochs=1), execution=namespace(enabled=True, multi_gpu=False, acc_grad_iter=1, base_num_valid_epochs=2, start_valid_epoch=0, valid_map_every=1, criterion_valid='map'), sampling=namespace(), selection=namespace(monitor='valid_loss', mode='min'), checkpoint=namespace(save_best=True)))
+2026-12-01 13:02:36,227 | INFO | Processing /ibex/scratch/alkhudmk/fdp_video/smoke/annotations_train.json to e2e format
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 18.84it/s]
+2026-12-01 13:02:36,410 | INFO | Processing /ibex/scratch/alkhudmk/fdp_video/smoke/annotations_valid.json to e2e format
+=> Deferring some RGB transforms to the GPU!
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 22.11it/s]
+2026-12-01 13:02:45,266 | INFO | Loading pretrained weights from Hugging Face hub (timm/regnety_008.pycls_in1k)
+2026-12-01 13:02:46,011 | INFO | [timm/regnety_008.pycls_in1k] Safe alternative available for 'pytorch_model.bin' (as 'model.safetensors'). Loading weights using safetensors.
+2026-12-01 13:02:47,052 | INFO | Build criterion
+2026-12-01 13:02:47,053 | INFO | CELoss()
+2026-12-01 13:02:47,166 | INFO | Checkpoint directory: /ibex/user/alkhudmk/fdp_video_runs/smoke/rny008_gsm/smoke_gpu2
+2026-12-01 13:02:47,167 | INFO | Building optimizer...
+2026-12-01 13:02:47,168 | INFO | Building scheduler...
+2026-12-01 13:02:47,168 | INFO | Using Linear Warmup (1) + Cosine Annealing LR (1)
+2026-12-01 13:02:47,171 | INFO | Start training
+2026-12-01 13:02:47,174 | INFO | Processing /ibex/scratch/alkhudmk/fdp_video/smoke/annotations_valid.json to e2e format
+Using device: cuda:0
+GPU: Tesla V100-SXM2-32GB
+=> Processing stage with 1 blocks residual
+=> Using GSM, fold dim: 8 / 32
+=> Processing stage with 3 blocks residual
+=> Using GSM, fold dim: 16 / 64
+=> Using GSM, fold dim: 32 / 128
+=> Using GSM, fold dim: 32 / 128
+=> Processing stage with 8 blocks residual
+=> Using GSM, fold dim: 32 / 128
+=> Using GSM, fold dim: 80 / 320
+=> Using GSM, fold dim: 80 / 320
+=> Using GSM, fold dim: 80 / 320
+=> Using GSM, fold dim: 80 / 320
+=> Using GSM, fold dim: 80 / 320
+=> Using GSM, fold dim: 80 / 320
+=> Using GSM, fold dim: 80 / 320
+=> Processing stage with 2 blocks residual
+=> Using GSM, fold dim: 80 / 320
+=> Using GSM, fold dim: 192 / 768
+Model params: 12625815
+  Backbone features: 5521804
+  Temporal: 7104011
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 23.39it/s]
+  0%|          | 0/20 [00:00<?, ?it/s]  0%|          | 0/20 [00:30<?, ?it/s]
+Traceback (most recent call last):
+  File "/home/alkhudmk/ai4sports_semester2/opensportslib/tools/training/localization.py", line 43, in <module>
+    main()
+  File "/home/alkhudmk/ai4sports_semester2/opensportslib/tools/training/localization.py", line 24, in main
+    my_model.train(
+  File "/home/alkhudmk/ai4sports_semester2/opensportslib/opensportslib/apis/localization.py", line 405, in train
+    self.trainer.train(
+  File "/home/alkhudmk/ai4sports_semester2/opensportslib/opensportslib/core/trainer/localization_trainer.py", line 338, in train
+    train_loss = self.model.epoch(
+                 ^^^^^^^^^^^^^^^^^
+  File "/home/alkhudmk/ai4sports_semester2/opensportslib/opensportslib/models/base/e2e.py", line 238, in epoch
+    pred = self._model(frame)
+           ^^^^^^^^^^^^^^^^^^
+  File "/ibex/user/alkhudmk/envs/osl_gpu/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/ibex/user/alkhudmk/envs/osl_gpu/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/alkhudmk/ai4sports_semester2/opensportslib/opensportslib/models/base/e2e.py", line 93, in forward
+    im_feat = self.backbone(x)
+              ^^^^^^^^^^^^^^^^
+  File "/ibex/user/alkhudmk/envs/osl_gpu/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/ibex/user/alkhudmk/envs/osl_gpu/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/alkhudmk/ai4sports_semester2/opensportslib/opensportslib/models/backbones/builder.py", line 172, in forward
+    im_feat = self._features(inputs.view(-1, channels, height, width)).reshape(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/ibex/user/alkhudmk/envs/osl_gpu/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/ibex/user/alkhudmk/envs/osl_gpu/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/ibex/user/alkhudmk/envs/osl/lib/python3.12/site-packages/timm/models/regnet.py", line 848, in forward
+    x = self.forward_features(x)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/ibex/user/alkhudmk/envs/osl/lib/python3.12/site-packages/timm/models/regnet.py", line 822, in forward_features
+    x = self.s3(x)
+        ^^^^^^^^^^
+  File "/ibex/user/alkhudmk/envs/osl_gpu/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/ibex/user/alkhudmk/envs/osl_gpu/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/ibex/user/alkhudmk/envs/osl/lib/python3.12/site-packages/timm/models/regnet.py", line 549, in forward
+    x = block(x)
+        ^^^^^^^^
+  File "/ibex/user/alkhudmk/envs/osl_gpu/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/ibex/user/alkhudmk/envs/osl_gpu/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/ibex/user/alkhudmk/envs/osl/lib/python3.12/site-packages/timm/models/regnet.py", line 367, in forward
+    x = self.conv2(x)
+        ^^^^^^^^^^^^^
+  File "/ibex/user/alkhudmk/envs/osl_gpu/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/ibex/user/alkhudmk/envs/osl_gpu/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/ibex/user/alkhudmk/envs/osl/lib/python3.12/site-packages/timm/layers/conv_bn_act.py", line 94, in forward
+    x = self.bn(x)
+        ^^^^^^^^^^
+  File "/ibex/user/alkhudmk/envs/osl_gpu/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/ibex/user/alkhudmk/envs/osl_gpu/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/ibex/user/alkhudmk/envs/osl/lib/python3.12/site-packages/timm/layers/norm_act.py", line 136, in forward
+    x = F.batch_norm(
+        ^^^^^^^^^^^^^
+  File "/ibex/user/alkhudmk/envs/osl_gpu/lib/python3.12/site-packages/torch/nn/functional.py", line 2813, in batch_norm
+    return torch.batch_norm(
+           ^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 172.00 MiB. GPU 0 has a total capacity of 31.73 GiB of which 150.44 MiB is free. Including non-PyTorch memory, this process has 31.57 GiB memory in use. Of the allocated memory 30.79 GiB is allocated by PyTorch, and 417.81 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+[1;34mwandb[0m: 
+[1;34mwandb[0m: You can sync this run to the cloud by running:
+[1;34mwandb[0m: [1mwandb sync /ibex/user/alkhudmk/fdp_video_runs/wandb/wandb/offline-run-20261201_130234-smoke_gpu2[0m
+[1;34mwandb[0m: Find logs at: [1;35m../../../../ibex/user/alkhudmk/fdp_video_runs/wandb/wandb/offline-run-20261201_130234-smoke_gpu2/logs[0m

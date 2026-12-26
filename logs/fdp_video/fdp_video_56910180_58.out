@@ -1,0 +1,13 @@
+GNU 12.2.0 is now loaded
+Loading module for FFmpeg
+FFmpeg 7.0.1 and GCC 12.2.0 are now loaded
+
+Loading ffmpeg/7.0.1/gnu-12.2.0
+  Loading requirement: gcc/12.2.0
+task 58: M59 -> 128078  Wed Dec  2 10:47:47 AM +03 2026
+-rw-r--r-- 1 alkhudmk g-alkhudmk 6061108766 Dec  2 10:49 /ibex/scratch/alkhudmk/fdp_video/raw/games/M59/FeedProgram.mp4
+transcode start Wed Dec  2 10:49:08 AM +03 2026
+transcode end Wed Dec  2 10:58:53 AM +03 2026
+source frames 197697 fps 25.0 | 224p frames 197697 fps 25.0 | width 398 height 224
+stripe fraction at 25/50/75%: [np.float64(0.0), np.float64(0.0), np.float64(0.0)]
+done 128078 Wed Dec  2 10:58:53 AM +03 2026

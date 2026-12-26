@@ -1,0 +1,12 @@
+GNU 12.2.0 is now loaded
+Loading module for FFmpeg
+FFmpeg 7.0.1 and GCC 12.2.0 are now loaded
+
+Loading ffmpeg/7.0.1/gnu-12.2.0
+  Loading requirement: gcc/12.2.0
+task 3: M04 -> 132995  Tue Dec  1 11:48:17 AM +03 2026
+-rw-r--r-- 1 alkhudmk g-alkhudmk 6304383383 Dec  1 11:38 /ibex/scratch/alkhudmk/fdp_video/raw/games/M04/FeedProgram.mp4
+transcode start Tue Dec  1 11:48:17 AM +03 2026
+transcode end Tue Dec  1 11:57:55 AM +03 2026
+source frames 205538 fps 25.0 | 224p frames 205538 fps 25.0 | width 398 height 224
+done 132995 Tue Dec  1 11:57:56 AM +03 2026

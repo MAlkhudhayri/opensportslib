@@ -1,0 +1,92 @@
+NVIDIA GeForce GTX 1080 Ti
+/ibex/user/alkhudmk/envs/osl/lib/python3.12/site-packages/torch/cuda/__init__.py:228: UserWarning: CUDA initialization: The NVIDIA driver on your system is too old (found version 12080). Please update your GPU driver by downloading and installing a new version from the URL: http://www.nvidia.com/Download/index.aspx Alternatively, go to: https://pytorch.org to install a PyTorch version that has been compiled with your version of the CUDA driver. (Triggered internally at /__w/pytorch/pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+[data] train 56 games, 9888 headers | val 7 games | load 133s
+/ibex/user/alkhudmk/envs/osl/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[train] it 200 loss 0.2441 (243s)
+[train] it 400 loss 0.1498 (337s)
+[train] it 600 loss 0.1802 (431s)
+[train] it 800 loss 0.1533 (525s)
+[train] it 1000 loss 0.1622 (619s)
+[val] it 1000 AP@1s vs pseudo-labels 0.8168
+[train] it 1200 loss 0.1964 (767s)
+[train] it 1400 loss 0.1524 (861s)
+[train] it 1600 loss 0.1289 (955s)
+[train] it 1800 loss 0.1058 (1050s)
+[train] it 2000 loss 0.1502 (1146s)
+[val] it 2000 AP@1s vs pseudo-labels 0.8292
+[train] it 2200 loss 0.0946 (1292s)
+[train] it 2400 loss 0.1806 (1387s)
+[train] it 2600 loss 0.1396 (1482s)
+[train] it 2800 loss 0.1025 (1576s)
+[train] it 3000 loss 0.1368 (1671s)
+[val] it 3000 AP@1s vs pseudo-labels 0.8370
+[train] it 3200 loss 0.1090 (1817s)
+[train] it 3400 loss 0.1575 (1911s)
+[train] it 3600 loss 0.1504 (2005s)
+[train] it 3800 loss 0.1583 (2100s)
+[train] it 4000 loss 0.1390 (2195s)
+[val] it 4000 AP@1s vs pseudo-labels 0.8479
+[train] it 4200 loss 0.1240 (2342s)
+[train] it 4400 loss 0.0959 (2436s)
+[train] it 4600 loss 0.1196 (2532s)
+[train] it 4800 loss 0.1001 (2626s)
+[train] it 5000 loss 0.1191 (2720s)
+[val] it 5000 AP@1s vs pseudo-labels 0.8546
+[train] it 5200 loss 0.1298 (2866s)
+[train] it 5400 loss 0.1388 (2960s)
+[train] it 5600 loss 0.0834 (3054s)
+[train] it 5800 loss 0.0901 (3149s)
+[train] it 6000 loss 0.1136 (3245s)
+[val] it 6000 AP@1s vs pseudo-labels 0.8573
+[eval] ground truth headers: 139 total | in play: 105 | excluded: 34
+  0%|          | 0/5 [00:00<?, ?it/s] 80%|████████  | 4/5 [00:00<00:00, 37.76it/s]100%|██████████| 5/5 [00:00<00:00, 37.66it/s]
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 54.48it/s]
+
+variant                   #pred    mAP@1s    mAP@2s    mAP@3s    mAP@4s    mAP@5s   tight avg   rec@1s  prec@1s
+---------------------------------------------------------------------------------------------------------------
+abl_b3_edge_ball_distance   1071    79.71%    79.71%    78.78%    77.47%    76.28%      78.39%   100.0%     9.8%
+abl_b3_edge_ball_distance@thr    143    78.77%    78.77%    77.67%    77.47%    76.28%      77.79%    96.2%    70.6%
+
+(105 in-play headers of 139 annotated; 50 fps bins)
+[eval] results saved -> runs/abl_b3_edge_ball_distance/eval/map_results.json
+{
+ "model": "b3",
+ "protocol": "pseudo",
+ "params": 159489,
+ "iters": 6000,
+ "best_val_iter": 6000,
+ "best_val_ap1s_pseudo": 0.8572747126172191,
+ "val_f1_pseudo": 0.7596412556053812,
+ "threshold": 0.9,
+ "train_time_s": 3296.974810361862,
+ "test": {
+  "abl_b3_edge_ball_distance": {
+   "num_predictions": 1071,
+   "mAP_per_delta": {
+    "1s": 0.7970584758026974,
+    "2s": 0.7970584758026974,
+    "3s": 0.7877702658209492,
+    "4s": 0.7746655908081074,
+    "5s": 0.7627748398764331
+   },
+   "tight_avg_mAP": 0.7838655296221769,
+   "recall_at_1s": 1.0,
+   "precision_at_1s": 0.09803921568627451
+  },
+  "abl_b3_edge_ball_distance@thr": {
+   "num_predictions": 143,
+   "mAP_per_delta": {
+    "1s": 0.7876540870879638,
+    "2s": 0.7876540870879638,
+    "3s": 0.7766837913198406,
+    "4s": 0.7746655908081074,
+    "5s": 0.7627748398764331
+   },
+   "tight_avg_mAP": 0.7778864792360618,
+   "recall_at_1s": 0.9619047619047619,
+   "precision_at_1s": 0.7062937062937062
+  }
+ }
+}

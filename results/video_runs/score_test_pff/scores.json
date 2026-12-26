@@ -1,0 +1,104 @@
+{
+ "PASS": {
+  "mean_tight_avg_mAP": 0.8111135930498923,
+  "sd": 0.02837723238818688,
+  "pooled": {
+   "AP": 0.8839877578460048,
+   "recall": 0.9983288770053476,
+   "precision": 0.14052943574945895,
+   "n_gt": 8976,
+   "n_pred": 63766
+  },
+  "n_games": 10
+ },
+ "HEADER": {
+  "mean_tight_avg_mAP": 0.5899874311196943,
+  "sd": 0.072680951545173,
+  "pooled": {
+   "AP": 0.5701392315986359,
+   "recall": 0.9838523644752019,
+   "precision": 0.08805615773717353,
+   "n_gt": 867,
+   "n_pred": 9687
+  },
+  "n_games": 10
+ },
+ "HIGH PASS": {
+  "error": "ValueError('max() iterable argument is empty')"
+ },
+ "OUT": {
+  "mean_tight_avg_mAP": 0.4618684833643301,
+  "sd": 0.03232630563323345,
+  "pooled": {
+   "AP": 0.4249052719442138,
+   "recall": 0.9830316742081447,
+   "precision": 0.062058130400628436,
+   "n_gt": 884,
+   "n_pred": 14003
+  },
+  "n_games": 10
+ },
+ "CROSS": {
+  "mean_tight_avg_mAP": 0.6650288458396727,
+  "sd": 0.06306686003432033,
+  "pooled": {
+   "AP": 0.6751746800759012,
+   "recall": 0.9596541786743515,
+   "precision": 0.12763510923725566,
+   "n_gt": 347,
+   "n_pred": 2609
+  },
+  "n_games": 10
+ },
+ "THROW IN": {
+  "mean_tight_avg_mAP": 0.5958841054386468,
+  "sd": 0.07213310035466519,
+  "pooled": {
+   "AP": 0.5998836780837463,
+   "recall": 0.9795918367346939,
+   "precision": 0.041903099083369706,
+   "n_gt": 392,
+   "n_pred": 9164
+  },
+  "n_games": 10
+ },
+ "SHOT": {
+  "mean_tight_avg_mAP": 0.5709652558438839,
+  "sd": 0.13269701918213725,
+  "pooled": {
+   "AP": 0.5230851409759594,
+   "recall": 0.9731182795698925,
+   "precision": 0.07529118136439268,
+   "n_gt": 186,
+   "n_pred": 2404
+  },
+  "n_games": 10
+ },
+ "PLAYER SUCCESSFUL TACKLE": {
+  "mean_tight_avg_mAP": 0.39896123487276636,
+  "sd": 0.02530017742521634,
+  "pooled": {
+   "AP": 0.36242128479621577,
+   "recall": 0.9692307692307692,
+   "precision": 0.08223717240686816,
+   "n_gt": 1690,
+   "n_pred": 19918
+  },
+  "n_games": 10
+ },
+ "FREE KICK": {
+  "mean_tight_avg_mAP": 0.45569717442052216,
+  "sd": 0.11057896095665287,
+  "pooled": {
+   "AP": 0.4343939441992221,
+   "recall": 0.9154411764705882,
+   "precision": 0.04232534421213666,
+   "n_gt": 272,
+   "n_pred": 5883
+  },
+  "n_games": 10
+ },
+ "GOAL": {
+  "error": "ValueError('max() iterable argument is empty')"
+ }
+}
